@@ -1,0 +1,171 @@
+spec_key,target,exclude_covid,model,model_label,cv_scheme,rmse,mae,r2,fold_rmse_mean,fold_rmse_std,n_oof
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,11.423692525688084,7.977693002014342,0.39190215870810285,9.024460425214498,7.004274762971478,300
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,4.837134682344213,3.3252907836859573,0.09220705988943101,,,200
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,4.398416694464954,2.981387695627919,0.8164884746080804,4.368095938956163,1.2432162269188514,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,4.23411262764881,2.8708527586043413,0.8299426467089905,3.7059220801359776,2.0478894695700096,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window,14.062919298972755,9.952180435048858,0.07846587914879644,10.97813027073788,8.788990554559096,300
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window_2022_2025,5.409471303169008,3.9502671110098735,-0.13532469314240014,,,200
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,random_forest,Random Forest,spatial_block_bea,4.672804878821946,3.0673136401584444,0.7928781594357925,4.626997060150246,1.0873593029985555,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,random_forest,Random Forest,loso_state,4.493136002445209,2.9584127946259566,0.8084995793613872,3.8859917884573116,2.2555130140417425,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window,13.964462926253097,9.4882149896143,0.09132427581127167,10.576986689824038,9.117761643187563,300
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window_2022_2025,4.646777692892527,3.2290729930180726,0.1622503925719293,,,200
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,xgboost,XGBoost,spatial_block_bea,4.4872993349087364,3.011946659165324,0.8089967814560477,4.4180323728538005,1.1007117567835092,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,xgboost,XGBoost,loso_state,4.2190021877917605,2.8191130357312355,0.8311542612529964,3.665114181519641,2.089717085400622,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window,13.976954335512595,9.73284378284948,0.08969790219862173,10.83429800254425,8.830245709439234,300
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,5.304114420623212,3.718457921262436,-0.09153133973807637,,,200
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,lightgbm,LightGBM,spatial_block_bea,4.505419344447802,2.9706099399758217,0.8074510998708532,4.4445204752936185,1.173444862424119,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,lightgbm,LightGBM,loso_state,4.2229501111949075,2.775584288481859,0.8308381192393024,3.617875665734766,2.1781375780527057,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,catboost,CatBoost,expanding_window,13.875132612752783,9.70938977637192,0.10291264254079724,10.838171230842413,8.663333618903051,300
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,catboost,CatBoost,expanding_window_2022_2025,5.170369057974539,3.7202665180232306,-0.037178556224016335,,,200
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,catboost,CatBoost,spatial_block_bea,4.463306217328977,2.9904726157328083,0.8110338690512777,4.446810489255603,1.0794489814965844,650
+orsa_real_va_yoy_pct,orsa_real_va_yoy_pct,False,catboost,CatBoost,loso_state,4.4259004479371855,2.8964594086724453,0.814187945377597,3.802096048411237,2.265537555130401,650
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,5.469057274972595,3.47747639991883,-0.16047391922602117,4.373730184926966,3.283454240032803,200
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,3.345320501064579,2.3723653523149513,0.35274987516697476,3.324455846845943,0.6074187365787918,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,elastic_net_fe,Elastic Net (State + Year FE),loso_state,3.2610332103786885,2.306267507474368,0.38495467436386166,2.9598250563536,1.368858369216532,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,random_forest,Random Forest,expanding_window,6.007764042026423,4.252447248466604,-0.4003486456950238,5.0473399513959425,3.2584640859932854,200
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,random_forest,Random Forest,spatial_block_bea,3.4879082909124404,2.4048530508213384,0.2963984403726697,3.448875260480894,0.6791741653977763,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,random_forest,Random Forest,loso_state,3.4789446198548917,2.368696427657412,0.3000102032595725,3.1240168776587685,1.5308736773883256,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,xgboost,XGBoost,expanding_window,5.675525764867979,3.9402393455102938,-0.249748546825598,4.81013738292574,3.0123364793894742,200
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,xgboost,XGBoost,spatial_block_bea,3.4222887743103407,2.388661801091855,0.3226237206517377,3.393134055049968,0.6500382209761904,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,xgboost,XGBoost,loso_state,3.387163676809634,2.332242538221382,0.33645704019019573,3.0561731314215437,1.4603710365094182,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,lightgbm,LightGBM,expanding_window,5.71765326216811,3.9617880252621784,-0.26837031957729196,4.867759318924466,2.9994129491294856,200
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,lightgbm,LightGBM,spatial_block_bea,3.42955266178134,2.421796392497878,0.31974517520488754,3.393935354902289,0.6582509858934066,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,lightgbm,LightGBM,loso_state,3.37238597317981,2.3495888823062767,0.3422342932812371,3.053897623491477,1.430627994040744,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,catboost,CatBoost,expanding_window,5.5897931915538654,3.7949445859569564,-0.21227715770653477,4.64479861330417,3.1099250418924256,200
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,catboost,CatBoost,spatial_block_bea,3.4991747014489705,2.379032085379844,0.2918456447705624,3.440891920308295,0.738523361890703,550
+orsa_real_va_yoy_pct_nocovid,orsa_real_va_yoy_pct,True,catboost,CatBoost,loso_state,3.4841364097474625,2.363230871821601,0.2979193900438839,3.1072291141868584,1.576176942375916,550
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,0.3830787624282062,0.20774763259137777,0.1019650621765662,0.27857678694225746,0.262953060450823,300
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,0.1646445685806595,0.10049935050140171,0.20746313856933674,,,200
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,0.18498245130524568,0.10105085495573068,0.577602422611098,0.16742052592443707,0.09251030054851998,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,0.18370350019896572,0.0998790761798348,0.58342306462311,0.13674235129868234,0.12267234956035995,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,random_forest,Random Forest,expanding_window,0.40996784240514755,0.2591613913172976,-0.028529295710041813,0.32050207925376856,0.2556404682368247,300
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,random_forest,Random Forest,expanding_window_2022_2025,0.1700520057747965,0.12424159735732321,0.15454952698062685,,,200
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,random_forest,Random Forest,spatial_block_bea,0.18719351677992102,0.0941028303992269,0.5674443739682618,0.15923068429637016,0.10560107035483401,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,random_forest,Random Forest,loso_state,0.18071601883752744,0.09133689311352236,0.5968620720297182,0.12136219850559503,0.13390106884701897,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,xgboost,XGBoost,expanding_window,0.4164070846176832,0.24692580846699694,-0.06109263804245768,0.3177431320950378,0.2691359547259224,300
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,xgboost,XGBoost,expanding_window_2022_2025,0.16246212648826375,0.09596032881531551,0.22833479014419666,,,200
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,xgboost,XGBoost,spatial_block_bea,0.18915289142989758,0.09468543969699637,0.5583417706151144,0.1604977773646469,0.10814259566886077,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,xgboost,XGBoost,loso_state,0.18082836247880185,0.08920621183764524,0.5963606880294974,0.12241340792085115,0.1330934041865646,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,lightgbm,LightGBM,expanding_window,0.41027301989098947,0.2443832983454936,-0.03006112713062503,0.312533926573175,0.2657940849440136,300
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,lightgbm,LightGBM,expanding_window_2022_2025,0.15773342898860504,0.09809782491198646,0.2726019323461889,,,200
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,lightgbm,LightGBM,spatial_block_bea,0.18838206047955233,0.09286842194123167,0.5619341042684236,0.15907966096272186,0.10806435937950944,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,lightgbm,LightGBM,loso_state,0.1789779493025446,0.08851148572501386,0.6045792881094889,0.11977606331212332,0.13299173280318768,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,catboost,CatBoost,expanding_window,0.42133974010231384,0.2507051137156126,-0.08638041520619266,0.32945885868158314,0.26264812397143444,300
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,catboost,CatBoost,expanding_window_2022_2025,0.1932490727319127,0.1075678627940556,-0.0918412329249747,,,200
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,catboost,CatBoost,spatial_block_bea,0.1865145839753261,0.0929102366450923,0.5705763588975904,0.15819982622976406,0.10427480498700532,650
+orsa_gdp_share_chg_pp,orsa_gdp_share_chg_pp,False,catboost,CatBoost,loso_state,0.181486364456587,0.09077544170649342,0.5934178013155755,0.12216172510171672,0.13421554829393548,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,13.408450374338504,8.883930834346007,0.16729822412683826,9.519371266874268,9.442886853314874,300
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,3.457931313649647,2.6958295532519507,0.43843924782497656,,,200
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,3.5005785919604504,2.525666121535681,0.8801098559024332,3.494778891489039,0.8441606664042918,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,3.2913087187783687,2.307217794642263,0.894015816673446,2.8453470037334894,1.6543015174542288,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,random_forest,Random Forest,expanding_window,14.289731325494168,9.926901614514666,0.05424109432128488,10.535243728032844,9.654276821479375,300
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,random_forest,Random Forest,expanding_window_2022_2025,4.489827131917315,3.544485751126625,0.05327627162583537,,,200
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,random_forest,Random Forest,spatial_block_bea,3.6254906927166117,2.289737181164399,0.871401054837849,3.531426508602962,1.2196949940685622,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,random_forest,Random Forest,loso_state,3.50736873594534,2.197947183840339,0.8796442980783131,2.849983329587311,2.0443166268856774,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,xgboost,XGBoost,expanding_window,14.383300644587386,9.626152171368261,0.04181486394509837,10.342998299123916,9.99508497297085,300
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,xgboost,XGBoost,expanding_window_2022_2025,3.7604531825082583,2.8295752749352108,0.335883310474972,,,200
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,xgboost,XGBoost,spatial_block_bea,3.514336293255003,2.361486990478073,0.8791656382857896,3.46683203133015,1.0228217509003292,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,xgboost,XGBoost,loso_state,3.3822773741668493,2.244374446602732,0.8880762486555089,2.843900724053914,1.830854693176557,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,lightgbm,LightGBM,expanding_window,14.447908937701737,9.90507669113288,0.03318739422735262,10.572895988433668,9.8466208970329,300
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,4.304047195829104,3.288934313838629,0.13000236503369733,,,200
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,lightgbm,LightGBM,spatial_block_bea,3.521968557898483,2.3758323610266463,0.8786402239899511,3.5060398211313992,0.8411993159421602,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,lightgbm,LightGBM,loso_state,3.2413399841621704,2.1933831952734195,0.8972094972226436,2.7959688340202775,1.6397692435570645,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,catboost,CatBoost,expanding_window,14.239579251168552,9.537705903793919,0.0608680259547274,10.156488486685856,9.980549026487852,300
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,catboost,CatBoost,expanding_window_2022_2025,3.641546690122052,2.8812363781704406,0.377218379153042,,,200
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,catboost,CatBoost,spatial_block_bea,3.4907359045015194,2.3496253000018723,0.8807831058850915,3.4339016139938514,1.212982218665236,650
+orsa_emp_yoy_pct,orsa_emp_yoy_pct,False,catboost,CatBoost,loso_state,3.4874131780697546,2.278495528223968,0.8810099558137192,2.8601957937587126,1.9953272152555714,650
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,6.181399578334766,4.151026124869239,-0.34030936531752287,4.718377491907055,3.9933212481469744,300
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,3.082932356976441,2.283788170682749,-0.7370050359276783,,,200
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,2.319072078207186,1.5852471288023955,0.649507521374018,2.354038590566847,0.4730594121128623,650
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,random_forest,Random Forest,expanding_window,5.551562905281858,3.8384567026510292,-0.08109023917027702,4.373745394667672,3.4190937269874406,300
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,random_forest,Random Forest,expanding_window_2022_2025,3.069459978172324,2.4483843311633597,-0.7218568232611513,,,200
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,random_forest,Random Forest,spatial_block_bea,2.4983852681669805,1.806563274604297,0.5932111603033476,2.517211623534469,0.4117666953009835,650
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,xgboost,XGBoost,expanding_window,5.774509742463345,3.9134071440132887,-0.16966542546493968,4.535677706398921,3.5738761183734256,300
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,xgboost,XGBoost,expanding_window_2022_2025,3.1133734506666824,2.407348127639368,-0.7714770121020866,,,200
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,xgboost,XGBoost,spatial_block_bea,2.4208796596492133,1.7377668049685493,0.6180587090491213,2.420150387193651,0.4464580384273963,650
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,lightgbm,LightGBM,expanding_window,5.71453861839478,3.925046574332037,-0.1454964821870286,4.557260859912576,3.447800034200679,300
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,3.1602111956345493,2.4481471747073598,-0.8251783153308061,,,200
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,lightgbm,LightGBM,spatial_block_bea,2.4788533099157455,1.7557976118024354,0.5995467122283872,2.4931621940770716,0.44708358214198196,650
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,catboost,CatBoost,expanding_window,5.662563773965032,3.867362069464389,-0.12475421230730399,4.488600106558215,3.4521149427020377,300
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,catboost,CatBoost,expanding_window_2022_2025,3.099867494345913,2.4624648380159546,-0.756140852409104,,,200
+orsa_real_comp_per_worker_yoy_pct,orsa_real_comp_per_worker_yoy_pct,False,catboost,CatBoost,spatial_block_bea,2.4716732641254966,1.7809825403626949,0.6018631936354715,2.4950236311010325,0.43333212395134596,650
+orsa_real_va_pc,orsa_real_va_pc,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,308.4808230514212,234.3455193720011,0.7269010018520852,307.6670606271446,22.391918085219146,300
+orsa_real_va_pc,orsa_real_va_pc,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,304.9670626788549,227.5798224226793,0.7612905587845575,,,200
+orsa_real_va_pc,orsa_real_va_pc,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,435.80274024350155,316.1145925189565,0.4040842873457977,407.5139279580494,170.5828769630241,650
+orsa_real_va_pc,orsa_real_va_pc,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,390.2165950942377,274.3548773143878,0.5222327311538787,292.7735511405163,257.97798130753665,650
+orsa_real_va_pc,orsa_real_va_pc,False,random_forest,Random Forest,expanding_window,292.9195517567892,217.5122299054886,0.7537589316129195,289.324498929487,45.751482168336004,300
+orsa_real_va_pc,orsa_real_va_pc,False,random_forest,Random Forest,expanding_window_2022_2025,297.25618711344805,211.91203772846958,0.773209150296621,,,200
+orsa_real_va_pc,orsa_real_va_pc,False,random_forest,Random Forest,spatial_block_bea,480.61532927911605,331.5740309187777,0.2752300801824239,440.1764832125381,229.64013981291552,650
+orsa_real_va_pc,orsa_real_va_pc,False,random_forest,Random Forest,loso_state,428.2443191510589,273.2304174233512,0.42457577097393717,302.0937759299271,303.53343708651425,650
+orsa_real_va_pc,orsa_real_va_pc,False,xgboost,XGBoost,expanding_window,230.2198302997399,155.2132636225825,0.8478929919098874,217.54414787063038,75.33733463882537,300
+orsa_real_va_pc,orsa_real_va_pc,False,xgboost,XGBoost,expanding_window_2022_2025,192.86737713118453,128.4210084345275,0.9045268456929567,,,200
+orsa_real_va_pc,orsa_real_va_pc,False,xgboost,XGBoost,spatial_block_bea,444.16866421196,295.1175459215103,0.380985594908138,382.1802046961168,237.41411098289166,650
+orsa_real_va_pc,orsa_real_va_pc,False,xgboost,XGBoost,loso_state,358.68742946801143,225.05540601198803,0.596319996675736,245.33701347129417,261.6608910008443,650
+orsa_real_va_pc,orsa_real_va_pc,False,lightgbm,LightGBM,expanding_window,228.86205361220283,148.6206117533102,0.8496818762733997,211.24798561727303,88.04617059383791,300
+orsa_real_va_pc,orsa_real_va_pc,False,lightgbm,LightGBM,expanding_window_2022_2025,180.39509324450975,116.84148592906713,0.9164756386513921,,,200
+orsa_real_va_pc,orsa_real_va_pc,False,lightgbm,LightGBM,spatial_block_bea,444.33858308114856,292.7318721622528,0.3805118904116893,389.29990913968265,228.53761071212236,650
+orsa_real_va_pc,orsa_real_va_pc,False,lightgbm,LightGBM,loso_state,372.8266960215199,231.96386000606788,0.5638670211699234,250.5703524128017,276.0692734768707,650
+orsa_real_va_pc,orsa_real_va_pc,False,catboost,CatBoost,expanding_window,254.34485367306002,178.45649161687663,0.8143437070963868,241.53312027977006,79.70606249143442,300
+orsa_real_va_pc,orsa_real_va_pc,False,catboost,CatBoost,expanding_window_2022_2025,220.0525621937022,156.52473089348985,0.8757156109349253,,,200
+orsa_real_va_pc,orsa_real_va_pc,False,catboost,CatBoost,spatial_block_bea,447.45122032152085,287.491050511709,0.37180233603596957,384.24236968961645,245.62754740112476,650
+orsa_real_va_pc,orsa_real_va_pc,False,catboost,CatBoost,loso_state,389.90447279178,238.6336352840038,0.5229967282922731,256.83092855965316,293.36559450321073,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,0.49539747423911135,0.3819953790562378,0.7113952903886167,0.4922422883992845,0.05582281786085975,300
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,0.5105756176686416,0.40073834163819155,0.7227851885933316,,,200
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,0.8506210302996607,0.6573314803611633,0.14507444893641164,0.8041670423353362,0.26511422619925035,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,0.7008483739484959,0.5176899206201994,0.4196310017251317,0.5462308047104261,0.43911314174327665,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,random_forest,Random Forest,expanding_window,0.4399004206295729,0.327076374650177,0.7724354585375559,0.4232764310362617,0.11978916060846247,300
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,random_forest,Random Forest,expanding_window_2022_2025,0.3960137107691926,0.2839459648845894,0.833230459389012,,,200
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,random_forest,Random Forest,spatial_block_bea,0.8544733910082787,0.5793502036717266,0.13731320303283645,0.7884461406444017,0.3801004916125495,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,random_forest,Random Forest,loso_state,0.7091064089985949,0.46575291922595596,0.4058735507967369,0.5086677014328759,0.494053710442374,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,xgboost,XGBoost,expanding_window,0.35589392618846727,0.24781297444209457,0.8510512063033546,0.32122721438464646,0.1532108463409904,300
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,xgboost,XGBoost,expanding_window_2022_2025,0.25433526646931254,0.18297619457704048,0.9312125110220403,,,200
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,xgboost,XGBoost,spatial_block_bea,0.8068254682791274,0.5635030200292085,0.23084252889819812,0.7326953415166864,0.3272439495988407,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,xgboost,XGBoost,loso_state,0.6336507019894465,0.4071551678836517,0.5255877374283062,0.4364375306387002,0.45938599671922076,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,lightgbm,LightGBM,expanding_window,0.3758123242296071,0.268285921793815,0.8339121458906019,0.3576519660313131,0.11541219275620679,300
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,0.3150959687776436,0.2199647296881725,0.8944199211938146,,,200
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,lightgbm,LightGBM,spatial_block_bea,0.7805097428127493,0.5472093279493064,0.2801985410627734,0.7149234387459266,0.3269128479828077,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,lightgbm,LightGBM,loso_state,0.6526690030033392,0.42223891693028226,0.49668248908767154,0.4566636123898533,0.4662994452070715,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,catboost,CatBoost,expanding_window,0.38027908685225004,0.2564945277955089,0.8299405686265254,0.33598201168778846,0.1781243153514082,300
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,catboost,CatBoost,expanding_window_2022_2025,0.27294985243735587,0.19171894094192232,0.9207750423838247,,,200
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,catboost,CatBoost,spatial_block_bea,0.8011992471769588,0.5670337889669048,0.24153223045293815,0.7432467942066325,0.3203987150505971,650
+orsa_gdp_share_pct,orsa_gdp_share_pct,False,catboost,CatBoost,loso_state,0.6654375421280798,0.4206619295244916,0.4767964726735322,0.450261254414621,0.4899713514547886,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,7.097769199709108,4.94930325680193,-1.2072179978637476,5.830048480834294,4.048315986118302,300
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,3.979888864558284,3.058155971239883,-0.7424315659934855,,,200
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,3.6624874063037383,2.5641173411249016,0.3607368143900519,3.6924240057992757,0.9014529369439483,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,3.59630479907705,2.5085422059763447,0.38363155095698576,3.3041905485558942,1.419765130822178,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window,5.0961247346370495,3.744448301914342,-0.13784100669602184,4.659201587442474,2.0645405974582003,300
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window_2022_2025,4.07302348265749,3.096181387043984,-0.8249361256021492,,,200
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,random_forest,Random Forest,spatial_block_bea,4.007042973483533,2.9263018648093277,0.23479920120134778,3.982062473756519,0.7724523709811308,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,random_forest,Random Forest,loso_state,3.8197727542346422,2.767452160129766,0.30465158678128557,3.5529238113327035,1.402639042968075,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window,5.302274565005242,3.765527866950646,-0.23175946493343047,4.796772487336904,2.2594444599124945,300
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window_2022_2025,4.0338611228830805,2.9052918922358595,-0.7900111039116806,,,200
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,xgboost,XGBoost,spatial_block_bea,3.8729451412835463,2.809566951394443,0.28515792716566923,3.871141080485634,0.7379367275983496,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,xgboost,XGBoost,loso_state,3.6503940026565687,2.6260900802780953,0.36495149330001464,3.417360570285103,1.2833639808299593,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window,5.476897530709965,3.851513338894043,-0.3142279939130106,4.976860100500265,2.286322396764154,300
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,4.009937528039069,2.8810705738117672,-0.7688420489625734,,,200
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,lightgbm,LightGBM,spatial_block_bea,3.897770354465385,2.831972369736873,0.2759644159560649,3.8942587655627525,0.6845245377156994,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,lightgbm,LightGBM,loso_state,3.6417258708141915,2.6115827261060596,0.3679638522604666,3.4135917774005757,1.2686837649393017,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,catboost,CatBoost,expanding_window,5.515798484761428,3.8794509992435384,-0.33296352263388784,4.863469449890858,2.602056462583927,300
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,catboost,CatBoost,expanding_window_2022_2025,3.836928501095531,2.8132948607961032,-0.6195011222932651,,,200
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,catboost,CatBoost,spatial_block_bea,3.9184447981387147,2.8343043744193652,0.26826322748361164,3.8893999244571766,0.6946011579000327,650
+orsa_conv_real_va_yoy_pct,orsa_conv_real_va_yoy_pct,False,catboost,CatBoost,loso_state,3.7134511290627423,2.6858437090017295,0.3428222666724434,3.478177526170991,1.3007691510703994,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window,24.64451741511899,16.711731193942047,0.12358225108257348,17.679849063665507,17.169017901735348,300
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),expanding_window_2022_2025,6.3139271366580205,4.670536941276189,0.1363424427696055,,,200
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),spatial_block_bea,6.153657229773863,4.289666802437266,0.888038293265683,6.171681817245819,1.6322822742481076,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,elastic_net_fe,Elastic Net (State + Year FE),loso_state,5.863957511953212,4.057649172958432,0.8983319399267512,5.322790474885846,2.460467285386463,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window,26.44415305682116,18.885939767058236,-0.009089882735060284,20.32064970097565,16.92230559418019,300
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,random_forest,Random Forest,expanding_window_2022_2025,9.257336623485728,6.723684469740706,-0.8565838077955379,,,200
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,random_forest,Random Forest,spatial_block_bea,7.044772845675327,4.8075360471553745,0.853263925944872,7.059675287110783,1.2975663716851253,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,random_forest,Random Forest,loso_state,6.835058971791054,4.642733301658536,0.8618701822058966,6.109790092716961,3.0640653013274766,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window,26.019129880879788,18.325964601648806,0.023086602544510004,19.542899810651882,17.17760713105624,300
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,xgboost,XGBoost,expanding_window_2022_2025,8.115931269584193,6.048081035180326,-0.4269842083260731,,,200
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,xgboost,XGBoost,spatial_block_bea,6.7338066871106435,4.539222879867859,0.8659322884788657,6.790868545418346,1.4663439259354798,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,xgboost,XGBoost,loso_state,6.642266794979626,4.442520579068726,0.8695525667135076,5.9277856975206,2.9968424883465508,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window,26.75259644322706,19.79460614408942,-0.032767123287063216,21.199125730159388,16.31865450124671,300
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,lightgbm,LightGBM,expanding_window_2022_2025,11.99144274120559,8.504584485617688,-2.1151956095373348,,,200
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,lightgbm,LightGBM,spatial_block_bea,6.9989983776884355,4.682671587709911,0.8551646101187284,7.040604233651576,1.5224143329890663,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,lightgbm,LightGBM,loso_state,6.416278212123394,4.373124518916835,0.8782779436190504,5.772095407842533,2.802060081106847,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,catboost,CatBoost,expanding_window,25.92251927488704,18.632121131511713,0.030327811306645525,20.02162604647048,16.46546373510886,300
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,catboost,CatBoost,expanding_window_2022_2025,9.342767933555225,6.849220709019208,-0.8910088830051781,,,200
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,catboost,CatBoost,spatial_block_bea,6.696647759242933,4.51285472495646,0.8674078481950214,6.749726562405362,1.535356129525458,650
+orsa_supp_real_va_yoy_pct,orsa_supp_real_va_yoy_pct,False,catboost,CatBoost,loso_state,6.620035775852476,4.364321188273391,0.8704242951459122,5.799239973548556,3.19275576935713,650

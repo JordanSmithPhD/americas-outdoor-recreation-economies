@@ -1,0 +1,86 @@
+# USU x Economist (2017-inspired): declarative defaults only.
+# See layout.py for chrome, right-side scales, direct labels and facet handling.
+# Hex strings are quoted: an unquoted # is an mplstyle comment delimiter.
+# Portable font default; set_theme() discovers installed USU-priority families.
+font.family: sans-serif
+font.sans-serif: DejaVu Sans
+font.size: 10
+font.weight: normal
+font.style: normal
+font.variant: normal
+text.color: "#1A1F24"
+text.usetex: False
+# Fighting White canvas for every chart and figure, including print mode.
+axes.facecolor: "#FFFFFF"
+figure.facecolor: "#FFFFFF"
+savefig.facecolor: auto
+savefig.edgecolor: auto
+axes.edgecolor: "#0F2439"
+axes.labelcolor: "#1A1F24"
+axes.labelsize: 10
+axes.titlesize: 11
+axes.titleweight: bold
+axes.titlelocation: left
+axes.titlepad: 8
+axes.linewidth: 1.0
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.spines.bottom: True
+axes.grid: True
+axes.grid.axis: y
+axes.grid.which: major
+axes.axisbelow: True
+axes.unicode_minus: True
+axes.formatter.useoffset: False
+axes.prop_cycle: cycler('color', ['0F2439', '288DC2', 'F58220', '6B9E85', 'F16278', '124734', '01ADD8', 'F6BD17'])
+grid.color: "#D5D9DB"
+grid.linewidth: 0.7
+grid.linestyle: -
+grid.alpha: 1.0
+xtick.color: "#1A1F24"
+ytick.color: "#1A1F24"
+xtick.labelsize: 9
+ytick.labelsize: 9
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 3.5
+xtick.major.width: 0.8
+ytick.major.size: 0
+ytick.major.width: 0
+xtick.minor.visible: False
+ytick.minor.visible: False
+xtick.top: False
+xtick.bottom: True
+ytick.right: True
+ytick.left: False
+ytick.labelright: True
+ytick.labelleft: False
+xtick.major.pad: 5
+ytick.major.pad: 6
+lines.linewidth: 2.2
+lines.markersize: 5
+lines.solid_capstyle: round
+patch.edgecolor: none
+patch.linewidth: 0
+patch.force_edgecolor: False
+scatter.edgecolors: white
+legend.frameon: False
+legend.fontsize: 9
+legend.title_fontsize: 9
+legend.handlelength: 1.6
+legend.handleheight: 0.8
+legend.labelspacing: 0.4
+legend.columnspacing: 1.2
+figure.figsize: 8, 5.5
+figure.dpi: 120
+figure.autolayout: False
+figure.constrained_layout.use: False
+savefig.dpi: 300
+savefig.transparent: False
+savefig.bbox: standard
+savefig.pad_inches: 0.08
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: path
+image.cmap: Blues

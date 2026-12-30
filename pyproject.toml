@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "americas-outdoor-recreation-economies"
+version = "1.0.0"
+description = "Reproducible econometric, machine learning, TreeSHAP, and DoubleML pipeline for The Forces Driving America's Outdoor Recreation Economies (BEA ORSA, 2012-2025)."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [
+    { name = "Jordan W. Smith", email = "jordan.smith@usu.edu" },
+]
+keywords = [
+    "outdoor recreation",
+    "BEA ORSA",
+    "regional economics",
+    "panel econometrics",
+    "double machine learning",
+    "TreeSHAP",
+    "public lands",
+    "wildfire smoke",
+]
+
+dependencies = [
+    # Core data engineering & IO
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "polars>=1.0",
+    "pyarrow>=16.0",
+    "openpyxl>=3.1",
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "scipy>=1.13",
+    # Machine learning & tuning
+    "scikit-learn>=1.5",
+    "xgboost>=2.1",
+    "lightgbm>=4.5",
+    "catboost>=1.2",
+    "optuna>=4.0",
+    # Explainability & causal / panel econometrics
+    "shap>=0.46",
+    "econml>=0.15",
+    "linearmodels>=6.0",
+    "statsmodels>=0.14",
+    # Visualization & spatial mapping
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "geopandas>=1.0",
+    "pillow>=10.0",
+    "jinja2>=3.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/JordanSmithPhD/americas-outdoor-recreation-economies"
+Repository = "https://github.com/JordanSmithPhD/americas-outdoor-recreation-economies"
+Issues = "https://github.com/JordanSmithPhD/americas-outdoor-recreation-economies/issues"
+"Companion Report" = "https://extension.usu.edu/iort/research/drivers-of-americas-outdoor-recreation-economy"
+
+[project.optional-dependencies]
+reporting = [
+    "markdown>=3.7",
+    "weasyprint>=62.0",
+]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=5.0",
+    "ruff>=0.7",
+    "mypy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.setuptools.package-data]
+"src.visualization.usu_economist_viz" = ["*.mplstyle"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --strict-markers"
+markers = [
+    "integration: marks tests requiring live external API calls (deselect with '-m \"not integration\"')",
+    "panel_data: marks tests validating generated processed panel artifacts",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

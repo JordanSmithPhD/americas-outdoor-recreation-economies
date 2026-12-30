@@ -1,0 +1,991 @@
+spec_key,feature_1,feature_2,label_1,label_2,domain_1,domain_2,mean_abs_interaction,is_theoretical_pair
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,unemployment_rate_pct_chg_pp,"Remote Work / WFH Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.14976979322392833,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,broadband_adoption_pct_lag1,Unemployment Rate Change (pp),"Household Broadband Share (t-1, %)",economic,economic,0.11920103210812985,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,unemployment_rate_pct_chg_pp,Unemployment Rate (%),Unemployment Rate Change (pp),economic,economic,0.11514988344183869,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,unemployment_rate_pct_chg_pp,"LWCF Grants (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.09286094872280955,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,winter_temp_anomaly_f,Unemployment Rate Change (pp),Winter Temp Anomaly (°F),economic,environmental,0.08960266465300017,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,rpp_all_items_lag1,Unemployment Rate Change (pp),Regional Price Parity: All Items (t-1),economic,economic,0.07084510507940484,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,broadband_adoption_pct_lag1,Non-ORSA Real GDP Growth (%),"Household Broadband Share (t-1, %)",economic,economic,0.059356555172072896,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,faa_enplanements_pc_yoy_pct,Unemployment Rate Change (pp),FAA Air Enplanements Growth (%),economic,economic,0.05372857250791805,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,unemployment_rate_pct_chg_pp,"Physical Inactivity Rate (t-1, %)",Unemployment Rate Change (pp),social,economic,0.04666585188295523,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,non_orsa_real_gdp_yoy_pct,"Physical Inactivity Rate (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.04527206264774908,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,unemployment_rate_pct_chg_pp,Non-ORSA Real GDP Growth (%),Unemployment Rate Change (pp),economic,economic,0.04199611916566606,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,non_orsa_real_gdp_yoy_pct,Median Age (t-1),Non-ORSA Real GDP Growth (%),social,economic,0.04114300290948119,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,log1p_wildfire_acres_burned_per_1000sqmi,Non-ORSA Real GDP Growth (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.04051838813836432,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,faa_enplanements_pc_yoy_pct,Non-ORSA Real GDP Growth (%),FAA Air Enplanements Growth (%),economic,economic,0.03902323554947295,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,unemployment_rate_pct_chg_pp,"Adult Obesity Rate (t-1, %)",Unemployment Rate Change (pp),social,economic,0.03681835667314855,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,log1p_wildfire_acres_burned_per_1000sqmi,Unemployment Rate Change (pp),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.03574026281569703,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,unemployment_rate_pct_chg_pp,"Bachelor's Degree+ (t-1, %)",Unemployment Rate Change (pp),social,economic,0.034333887954073196,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,unemployment_rate_pct_chg_pp,"Population Growth (t-1, %)",Unemployment Rate Change (pp),social,economic,0.03404105501376431,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,rpp_housing_lag1,Non-ORSA Real GDP Growth (%),Regional Price Parity: Housing (t-1),economic,economic,0.031625268574465404,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,non_orsa_real_gdp_yoy_pct,"Age 65+ Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.030102389225820925,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,temp_anomaly_f,"FHFA House Price Growth (t-1, %)",Annual Temp Anomaly (°F),economic,environmental,0.028280473348938608,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,unemployment_rate_pct_chg_pp,"RTP Trail Grants (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.02594288605162133,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,faa_enplanements_pc_yoy_pct,Median Age (t-1),FAA Air Enplanements Growth (%),social,economic,0.025352718090553852,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,unemployment_rate_pct_chg_pp,"Net Domestic Migration (t-1, /1k)",Unemployment Rate Change (pp),social,economic,0.023470800163605334,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,unemployment_rate_pct_chg_pp,Median Age (t-1),Unemployment Rate Change (pp),social,economic,0.02336845189465252,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,non_orsa_real_gdp_yoy_pct,"Net Domestic Migration (t-1, /1k)",Non-ORSA Real GDP Growth (%),social,economic,0.02329676256927831,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,unemployment_rate_pct_chg_pp,State Population (log),Unemployment Rate Change (pp),social,economic,0.022958176664013247,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,unemployment_rate_pct_chg_pp,"Natural Res. Spending (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.021867332785781898,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,poor_air_quality_days,Unemployment Rate Change (pp),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.021848177708875895,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,faa_enplanements_pc_yoy_pct,"Population Growth (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.02120602122486823,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,hdd_annual,Unemployment Rate Change (pp),Heating Degree Days (HDD),economic,environmental,0.021167426820545437,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,unemployment_rate_pct_chg_pp,"Age 65+ Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.020908718496158888,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,public_land_share_pct,Non-ORSA Real GDP Growth (%),Public Protected Land Share (%),economic,environmental,0.02006727681071921,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,faa_enplanements_pc_yoy_pct,"LWCF Grants (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.01923953424504196,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,temp_mean_f,Unemployment Rate Change (pp),Annual Mean Temp (°F),economic,environmental,0.018486154222945597,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,winter_temp_anomaly_f,"FHFA House Price Growth (t-1, %)",Winter Temp Anomaly (°F),economic,environmental,0.018342079737922175,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,broadband_adoption_pct_lag1,FAA Air Enplanements Growth (%),"Household Broadband Share (t-1, %)",economic,economic,0.01811188140037385,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,faa_enplanements_pc_yoy_pct,FAA Air Enplanements/Capita (t-1),FAA Air Enplanements Growth (%),economic,economic,0.016592202845495195,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,poor_air_quality_days,Non-ORSA Real GDP Growth (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.015808743832643482,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,non_orsa_real_gdp_yoy_pct,"Real Per-Capita Income (t-1, $)",Non-ORSA Real GDP Growth (%),economic,economic,0.015693098607033874,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,drought_pdsi_mean,Unemployment Rate Change (pp),Palmer Drought Severity Index (PDSI),economic,environmental,0.01566417849823748,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,usdm_severe_drought_pct,Unemployment Rate Change (pp),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.015604954801489261,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,winter_temp_anomaly_f,State Population (log),Winter Temp Anomaly (°F),social,environmental,0.01558074101911519,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,broadband_adoption_pct_lag1,State Population (log),"Household Broadband Share (t-1, %)",social,economic,0.014939107298851013,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,drought_pdsi_mean,"Parks & Rec Spending (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.01470611239661759,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,unemployment_rate_pct_chg_pp,"Parks & Rec Spending (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.014450589756015687,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,winter_temp_anomaly_f,Annual Temp Anomaly (°F),Winter Temp Anomaly (°F),environmental,environmental,0.014118325807662173,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,winter_temp_anomaly_f,Non-ORSA Real GDP Growth (%),Winter Temp Anomaly (°F),economic,environmental,0.014038463682782922,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,nps_usfs_land_share_pct,"Adult Obesity Rate (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.013978274079801683,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,usdm_severe_drought_pct,Annual Temp Anomaly (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.01386806530539285,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,rpp_housing_lag1,Unemployment Rate Change (pp),Regional Price Parity: Housing (t-1),economic,economic,0.01357030070656699,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,pm25_annual_mean,"Adult Obesity Rate (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.013413766805209558,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"Parks & Rec Spending (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.01330013195359656,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,fhwa_vmt_pc_lag1,Unemployment Rate Change (pp),Highway VMT/Capita (t-1),economic,economic,0.012867473480423955,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,faa_enplanements_pc_lag1,"FHFA House Price Growth (t-1, %)",FAA Air Enplanements/Capita (t-1),economic,economic,0.012806145513366738,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,temp_anomaly_f,Unemployment Rate Change (pp),Annual Temp Anomaly (°F),economic,environmental,0.01272415581423874,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,urbanization_rate_pct,"Age 65+ Share (t-1, %)",Urban Population Share (%),social,social,0.012598659616249444,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,drought_pdsi_mean,Non-ORSA Real GDP Growth (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.012462743771770462,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,broadband_adoption_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.01245803761930967,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,non_orsa_real_gdp_yoy_pct,"State & Local Tax Burden (t-1, %)",Non-ORSA Real GDP Growth (%),political,economic,0.012347243359035929,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,poor_air_quality_days,"FHFA House Price Growth (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.012250048385414464,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,faa_enplanements_pc_lag1,Unemployment Rate Change (pp),FAA Air Enplanements/Capita (t-1),economic,economic,0.012055258460379926,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,cdd_annual,Annual Temp Anomaly (°F),Cooling Degree Days (CDD),environmental,environmental,0.012010346499949016,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Physical Inactivity Rate (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.01172612686281685,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,temp_anomaly_f,State Population (log),Annual Temp Anomaly (°F),social,environmental,0.011621047611856325,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,broadband_adoption_pct_lag1,FAA Air Enplanements/Capita (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.011524021678964014,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,physical_inactivity_pct_lag1,"Net Domestic Migration (t-1, /1k)","Physical Inactivity Rate (t-1, %)",social,social,0.010795937436474064,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,faa_enplanements_pc_lag1,Non-ORSA Real GDP Growth (%),FAA Air Enplanements/Capita (t-1),economic,economic,0.010752662301793779,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Physical Inactivity Rate (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.010675379343288527,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,unemployment_rate_pct_chg_pp,"Real Per-Capita Income (t-1, $)",Unemployment Rate Change (pp),economic,economic,0.01067373648611961,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,non_orsa_real_gdp_yoy_pct,"Adult Obesity Rate (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.01064085727705705,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,rpp_all_items_lag1,Non-ORSA Real GDP Growth (%),Regional Price Parity: All Items (t-1),economic,economic,0.010520848360928621,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,unemployment_rate_pct_chg_pp,"State & Local Tax Burden (t-1, %)",Unemployment Rate Change (pp),political,economic,0.010483483350756367,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,pm25_annual_mean,"Parks & Rec Spending (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.010420515922887716,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,unemployment_rate_pct_chg_pp,"Age 25–44 Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.010257361047525509,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,poor_air_quality_days,FAA Air Enplanements/Capita (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.010205871737773785,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,winter_temp_anomaly_f,"Age 65+ Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.010172766735936006,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,pm25_annual_mean,Unemployment Rate Change (pp),Annual Mean PM2.5 (µg/m³),economic,environmental,0.01015271178098787,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,non_orsa_real_gdp_yoy_pct,"Population Growth (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.010127655348094943,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,faa_enplanements_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.010016909651087851,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,faa_enplanements_pc_yoy_pct,"Physical Inactivity Rate (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.00992324549826497,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,natural_res_exp_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.009834723037201912,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,state_local_tax_burden_pct_lag1,"Net Domestic Migration (t-1, /1k)","State & Local Tax Burden (t-1, %)",social,political,0.009813270579483783,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,poor_air_quality_days,"Adult Obesity Rate (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.009710868771759454,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,obesity_prevalence_pct_lag1,"Physical Inactivity Rate (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.009655871588779105,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,fhfa_hpi_yoy_pct_lag1,Unemployment Rate Change (pp),"FHFA House Price Growth (t-1, %)",economic,economic,0.009620900173057717,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,faa_enplanements_pc_yoy_pct,"RTP Trail Grants (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.009320217600695535,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,land_use_reg_index,"Adult Obesity Rate (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.008867307546315715,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"RTP Trail Grants (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.008763170566473326,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,faa_enplanements_pc_yoy_pct,"Net Domestic Migration (t-1, /1k)",FAA Air Enplanements Growth (%),social,economic,0.008711899380326609,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,nps_usfs_land_share_pct,Non-ORSA Real GDP Growth (%),NPS & USFS Land Share (%),economic,environmental,0.008604702465977011,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,broadband_adoption_pct_lag1,Regional Price Parity: Housing (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.008496964613864707,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,temp_anomaly_f,"Parks & Rec Spending (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.008439562329652041,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,pm25_annual_mean,"FHFA House Price Growth (t-1, %)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.008408987538661511,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,temp_anomaly_f,"Age 65+ Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.008408691045108505,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,unemployment_rate_pct_chg_pp,Land-Use Regulatory Index (WRLURI),Unemployment Rate Change (pp),political,economic,0.008397565160253593,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,lwcf_apportionment_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.008312427572567355,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,faa_enplanements_pc_yoy_pct,"Remote Work / WFH Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.008229648467809469,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,physical_inactivity_pct_lag1,"Population Growth (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.008137325352184813,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,usdm_severe_drought_pct,"Net Domestic Migration (t-1, /1k)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.008108906163463624,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,log1p_wildfire_acres_burned_per_1000sqmi,Annual Temp Anomaly (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.007831702407512983,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,fhwa_vmt_pc_lag1,"LWCF Grants (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.007830444238524333,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,physical_inactivity_pct_lag1,"Bachelor's Degree+ (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0078021566356024285,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,cdd_annual,Winter Temp Anomaly (°F),Cooling Degree Days (CDD),environmental,environmental,0.007773679371880875,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,faa_enplanements_pc_yoy_pct,"FHFA House Price Growth (t-1, %)",FAA Air Enplanements Growth (%),economic,economic,0.00753991037781816,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,faa_enplanements_pc_yoy_pct,"Age 65+ Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.00753030880163847,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,temp_anomaly_f,"Population Growth (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.007527040141973306,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,winter_temp_anomaly_f,FAA Air Enplanements Growth (%),Winter Temp Anomaly (°F),economic,environmental,0.007354600117171437,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,parks_rec_exp_real_pc_lag1,Urban Population Share (%),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.007317564795269969,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,winter_temp_anomaly_f,"Remote Work / WFH Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.007232023773566735,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,public_land_share_pct,Regional Price Parity: All Items (t-1),Public Protected Land Share (%),economic,environmental,0.007044158985584297,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"FHFA House Price Growth (t-1, %)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.007030232244446366,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,non_orsa_real_gdp_yoy_pct,"Remote Work / WFH Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.006907164721157063,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,pm25_annual_mean,"RTP Trail Grants (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.006885441724814221,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"LWCF Grants (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.006770725665370595,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,public_land_share_pct,FAA Air Enplanements Growth (%),Public Protected Land Share (%),economic,environmental,0.0066226059767756276,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,parks_rec_exp_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0065762407127344475,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,rtp_apportionment_real_pc_lag1,"Age 65+ Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0065676913611506195,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,natural_res_exp_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","Natural Res. Spending (t-1, real $/pc)",political,political,0.006518846079812977,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,non_orsa_real_gdp_yoy_pct,"Bachelor's Degree+ (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0064825815695274455,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,cdd_annual,FAA Air Enplanements Growth (%),Cooling Degree Days (CDD),economic,environmental,0.006446989822242441,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,median_age_lag1,"Net Domestic Migration (t-1, /1k)",Median Age (t-1),social,social,0.00643893729175695,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,pm25_annual_mean,State Population (log),Annual Mean PM2.5 (µg/m³),social,environmental,0.006377446564253081,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,wfh_share_pct_lag1,"Age 65+ Share (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.006302960933059115,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,cdd_annual,Unemployment Rate Change (pp),Cooling Degree Days (CDD),economic,environmental,0.006239119977134661,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,broadband_adoption_pct_lag1,"FHFA House Price Growth (t-1, %)","Household Broadband Share (t-1, %)",economic,economic,0.006162361170546237,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,cdd_annual,"Population Growth (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.006161284527783705,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,public_land_share_pct,Unemployment Rate Change (pp),Public Protected Land Share (%),economic,environmental,0.00608415084679357,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,temp_anomaly_f,Non-ORSA Real GDP Growth (%),Annual Temp Anomaly (°F),economic,environmental,0.005949975636821447,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,faa_enplanements_pc_yoy_pct,Unemployment Rate (%),FAA Air Enplanements Growth (%),economic,economic,0.005856830934353638,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,drought_pdsi_mean,Annual Temp Anomaly (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.005841378645378758,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,poor_air_quality_days,"Net Domestic Migration (t-1, /1k)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.005793691711203957,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,parks_rec_exp_real_pc_lag1,"Population Growth (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.005773425906981257,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,poor_air_quality_days,"Parks & Rec Spending (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.005745679955633188,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,winter_temp_anomaly_f,FAA Air Enplanements/Capita (t-1),Winter Temp Anomaly (°F),economic,environmental,0.005726094202254899,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,cdd_annual,Non-ORSA Real GDP Growth (%),Cooling Degree Days (CDD),economic,environmental,0.005699943237665469,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,temp_mean_f,"Remote Work / WFH Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.005688144767905628,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,fhfa_hpi_yoy_pct_lag1,"Net Domestic Migration (t-1, /1k)","FHFA House Price Growth (t-1, %)",social,economic,0.005672345668585463,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,rpp_housing_lag1,Regional Price Parity: All Items (t-1),Regional Price Parity: Housing (t-1),economic,economic,0.005669000019023026,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,precip_anomaly_pct,Unemployment Rate Change (pp),Precipitation Anomaly (%),economic,environmental,0.005629121302071409,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,faa_enplanements_pc_lag1,"Age 65+ Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.005626308483717201,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,faa_enplanements_pc_lag1,"Remote Work / WFH Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.005560979462567378,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,winter_temp_anomaly_f,"Parks & Rec Spending (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.005476990664081478,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,faa_enplanements_pc_yoy_pct,Regional Price Parity: All Items (t-1),FAA Air Enplanements Growth (%),economic,economic,0.005468233131157996,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,land_use_reg_index,"Age 65+ Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.005440606088906696,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,pm25_annual_mean,Cooling Degree Days (CDD),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.005387487005897459,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,fhwa_vmt_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.005387448695043779,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,state_local_tax_burden_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0053641439548862925,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,drought_pdsi_mean,Winter Temp Anomaly (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.005342244453389536,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,winter_temp_anomaly_f,"Net Domestic Migration (t-1, /1k)",Winter Temp Anomaly (°F),social,environmental,0.005294643362867646,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,median_age_lag1,"Population Growth (t-1, %)",Median Age (t-1),social,social,0.0052148674062283875,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,nps_usfs_land_share_pct,Unemployment Rate Change (pp),NPS & USFS Land Share (%),economic,environmental,0.005161440681602636,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,usdm_severe_drought_pct,FAA Air Enplanements Growth (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.005150521576896691,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,usdm_severe_drought_pct,Regional Price Parity: All Items (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.005073221084365452,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,broadband_adoption_pct_lag1,"LWCF Grants (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.004988248113288798,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,rpp_all_items_lag1,"Natural Res. Spending (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.004986015850762752,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,lwcf_apportionment_real_pc_lag1,"Adult Obesity Rate (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.004981669299621982,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,drought_pdsi_mean,"LWCF Grants (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.004955813539643052,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,pm25_annual_mean,FAA Air Enplanements Growth (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.004918532220921902,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,drought_pdsi_mean,"RTP Trail Grants (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.004904101376933713,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,faa_enplanements_pc_yoy_pct,"Natural Res. Spending (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.004867726402590051,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,temp_anomaly_f,"Net Domestic Migration (t-1, /1k)",Annual Temp Anomaly (°F),social,environmental,0.004834155460226942,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,drought_pdsi_mean,"Natural Res. Spending (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.004813965096625245,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,winter_temp_anomaly_f,Unemployment Rate (%),Winter Temp Anomaly (°F),economic,environmental,0.004806523678826951,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,lwcf_apportionment_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.004737457346319305,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Household Broadband Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.004640766255232103,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,drought_pdsi_mean,"Remote Work / WFH Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.004588786187708717,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,pm25_annual_mean,"Household Broadband Share (t-1, %)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.004553818253652108,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,unemployment_rate_pct,"Bachelor's Degree+ (t-1, %)",Unemployment Rate (%),social,economic,0.004541419520762495,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,hdd_annual,FAA Air Enplanements Growth (%),Heating Degree Days (HDD),economic,environmental,0.004536962431633252,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"LWCF Grants (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.0045282877886943015,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,non_orsa_real_gdp_yoy_pct,State Population (log),Non-ORSA Real GDP Growth (%),social,economic,0.004503483954626559,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,usdm_severe_drought_pct,Winter Temp Anomaly (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0044948827355983665,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,fhfa_hpi_yoy_pct_lag1,Non-ORSA Real GDP Growth (%),"FHFA House Price Growth (t-1, %)",economic,economic,0.004485801212510771,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,temp_anomaly_f,Median Age (t-1),Annual Temp Anomaly (°F),social,environmental,0.004482006885598159,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,broadband_adoption_pct_lag1,"Adult Obesity Rate (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.004456778560892086,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,rtp_apportionment_real_pc_lag1,"Adult Obesity Rate (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.004438683728115972,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,faa_enplanements_pc_lag1,"LWCF Grants (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.004436567700891333,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,winter_temp_anomaly_f,"Physical Inactivity Rate (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.004418022001998245,False
+orsa_real_va_yoy_pct_nocovid,usdm_severe_drought_pct,poor_air_quality_days,"Severe Drought Area (USDM D2–D4, %)",Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.004411177065181122,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,faa_enplanements_pc_yoy_pct,State Population (log),FAA Air Enplanements Growth (%),social,economic,0.004405742472233462,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,non_orsa_real_gdp_yoy_pct,"Age 25–44 Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.004302493885730986,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,temp_anomaly_f,"Physical Inactivity Rate (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.004295749834484675,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,rpp_housing_lag1,"Net Domestic Migration (t-1, /1k)",Regional Price Parity: Housing (t-1),social,economic,0.0042728575638664714,True
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,share_age_65_plus_pct_lag1,"Net Domestic Migration (t-1, /1k)","Age 65+ Share (t-1, %)",social,social,0.004272347900206858,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,wfh_share_pct_lag1,State Population (log),"Remote Work / WFH Share (t-1, %)",social,social,0.00416013099972836,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,public_land_share_pct,"FHFA House Price Growth (t-1, %)",Public Protected Land Share (%),economic,environmental,0.0041426333974496545,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"Natural Res. Spending (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.004122326387044847,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,unemployment_rate_pct_chg_pp,Urban Population Share (%),Unemployment Rate Change (pp),social,economic,0.004081062993275489,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,drought_pdsi_mean,Median Age (t-1),Palmer Drought Severity Index (PDSI),social,environmental,0.004025104407813738,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,faa_enplanements_pc_yoy_pct,"Parks & Rec Spending (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.003939449439798905,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,parks_rec_exp_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0039214145989072595,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Remote Work / WFH Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0038807114330120383,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,faa_enplanements_pc_lag1,Regional Price Parity: All Items (t-1),FAA Air Enplanements/Capita (t-1),economic,economic,0.0038753844385924327,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,pm25_annual_mean,"Physical Inactivity Rate (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.003848530418922151,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,precip_anomaly_pct,"Physical Inactivity Rate (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0038440825456795705,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,rpp_housing_lag1,"Parks & Rec Spending (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.003827782092954625,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,rpp_all_items_lag1,"LWCF Grants (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.003825086477670332,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,state_local_tax_burden_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0038006472471269347,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,unemployment_rate_pct,"Age 65+ Share (t-1, %)",Unemployment Rate (%),social,economic,0.0037896096041764725,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,obesity_prevalence_pct_lag1,"Net Domestic Migration (t-1, /1k)","Adult Obesity Rate (t-1, %)",social,social,0.0037147673370253125,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,physical_inactivity_pct_lag1,"Remote Work / WFH Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.003709491313572719,False
+orsa_real_va_yoy_pct_nocovid,poor_air_quality_days,pm25_annual_mean,Poor Air Quality / Smoke Days (AQI>100),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0036943125397242097,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,public_land_share_pct,"Net Domestic Migration (t-1, /1k)",Public Protected Land Share (%),social,environmental,0.0036459449053720823,True
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,unemployment_rate_pct,"Adult Obesity Rate (t-1, %)",Unemployment Rate (%),social,economic,0.0036089744832663033,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,usdm_severe_drought_pct,Public Protected Land Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0036062787495426494,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,poor_air_quality_days,"State & Local Tax Burden (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.003561683172434145,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,rpp_housing_lag1,"Adult Obesity Rate (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0035492678077835905,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,poor_air_quality_days,"Natural Res. Spending (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.003516361381228886,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,public_land_share_pct,"Household Broadband Share (t-1, %)",Public Protected Land Share (%),economic,environmental,0.003498663498956541,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,log1p_wildfire_acres_burned_per_1000sqmi,FAA Air Enplanements Growth (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0034829092073381286,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,usdm_severe_drought_pct,Non-ORSA Real GDP Growth (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0034719174956394866,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,log1p_wildfire_acres_burned_per_1000sqmi,Winter Temp Anomaly (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0034585205366073008,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,faa_enplanements_pc_lag1,"Net Domestic Migration (t-1, /1k)",FAA Air Enplanements/Capita (t-1),social,economic,0.003435105860698968,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,fhfa_hpi_yoy_pct_lag1,"Real Per-Capita Income (t-1, $)","FHFA House Price Growth (t-1, %)",economic,economic,0.0034100156390658495,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,temp_mean_f,FAA Air Enplanements Growth (%),Annual Mean Temp (°F),economic,environmental,0.0034089889266926384,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,poor_air_quality_days,"LWCF Grants (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0033903506261412984,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,precip_anomaly_pct,FAA Air Enplanements Growth (%),Precipitation Anomaly (%),economic,environmental,0.003376201646566518,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,winter_temp_anomaly_f,"State & Local Tax Burden (t-1, %)",Winter Temp Anomaly (°F),political,environmental,0.003356637360464612,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,parks_rec_exp_real_pc_lag1,"Adult Obesity Rate (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.003344623050387864,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,fhwa_vmt_pc_lag1,"Age 25–44 Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.003302428956852633,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,state_local_tax_burden_pct_lag1,"LWCF Grants (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.00328707933108407,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,faa_enplanements_pc_lag1,"State & Local Tax Burden (t-1, %)",FAA Air Enplanements/Capita (t-1),political,economic,0.0032823506245337987,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,faa_enplanements_pc_yoy_pct,"Bachelor's Degree+ (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0032756251660016875,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,faa_enplanements_pc_lag1,"Age 25–44 Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0032742554508546494,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,drought_pdsi_mean,Land-Use Regulatory Index (WRLURI),Palmer Drought Severity Index (PDSI),political,environmental,0.0032611784598239784,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,rpp_housing_lag1,"FHFA House Price Growth (t-1, %)",Regional Price Parity: Housing (t-1),economic,economic,0.0032486144059591673,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,drought_pdsi_mean,Urban Population Share (%),Palmer Drought Severity Index (PDSI),social,environmental,0.003234797149423023,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,poor_air_quality_days,Annual Temp Anomaly (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.003228857764836655,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,pm25_annual_mean,Non-ORSA Real GDP Growth (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.003219462871678512,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,water_area_share_pct,Non-ORSA Real GDP Growth (%),Water Area Share (%),economic,environmental,0.003211298656215976,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,unemployment_rate_pct,"LWCF Grants (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.0031932358549833723,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,log1p_wildfire_acres_burned_per_1000sqmi,Heating Degree Days (HDD),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.003169991050804542,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,drought_pdsi_mean,State Population (log),Palmer Drought Severity Index (PDSI),social,environmental,0.003166628820445939,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,temp_mean_f,Non-ORSA Real GDP Growth (%),Annual Mean Temp (°F),economic,environmental,0.003151304273262874,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,broadband_adoption_pct_lag1,Regional Price Parity: All Items (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.003140229787412946,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,urbanization_rate_pct,Median Age (t-1),Urban Population Share (%),social,social,0.0031121279186018826,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Adult Obesity Rate (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.003107657923617146,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,precip_anomaly_pct,"Parks & Rec Spending (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0031050243584798986,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,non_orsa_real_gdp_yoy_pct,Land-Use Regulatory Index (WRLURI),Non-ORSA Real GDP Growth (%),political,economic,0.0031009576183913105,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,real_pc_personal_income_lag1,Land-Use Regulatory Index (WRLURI),"Real Per-Capita Income (t-1, $)",political,economic,0.003095633505409668,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,broadband_adoption_pct_lag1,"Remote Work / WFH Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0030892050757326864,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,lwcf_apportionment_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","LWCF Grants (t-1, real $/pc)",social,political,0.00308269579314087,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,real_pc_personal_income_lag1,"Net Domestic Migration (t-1, /1k)","Real Per-Capita Income (t-1, $)",social,economic,0.0030784486002944918,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,pct_bachelors_plus_lag1,State Population (log),"Bachelor's Degree+ (t-1, %)",social,social,0.003066386649893089,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,public_land_share_pct,"Physical Inactivity Rate (t-1, %)",Public Protected Land Share (%),social,environmental,0.003062536224487386,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,faa_enplanements_pc_yoy_pct,"Real Per-Capita Income (t-1, $)",FAA Air Enplanements Growth (%),economic,economic,0.003061956746797395,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,precip_anomaly_pct,"Natural Res. Spending (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.003059652606607415,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,obesity_prevalence_pct_lag1,"Remote Work / WFH Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.003058494254205884,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,poor_air_quality_days,"Physical Inactivity Rate (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0030464803913161052,False
+orsa_real_va_yoy_pct_nocovid,precip_anomaly_pct,drought_pdsi_mean,Precipitation Anomaly (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0030460137397643515,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,public_land_share_pct,"State & Local Tax Burden (t-1, %)",Public Protected Land Share (%),political,environmental,0.003036896806548942,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,temp_anomaly_f,FAA Air Enplanements Growth (%),Annual Temp Anomaly (°F),economic,environmental,0.003033411298178676,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Net Domestic Migration (t-1, /1k)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.003025967915309593,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,broadband_adoption_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.003024663255941546,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,rpp_all_items_lag1,Land-Use Regulatory Index (WRLURI),Regional Price Parity: All Items (t-1),political,economic,0.003018938921794126,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,poor_air_quality_days,FAA Air Enplanements Growth (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.002997668750123756,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,non_orsa_real_gdp_yoy_pct,Urban Population Share (%),Non-ORSA Real GDP Growth (%),social,economic,0.0029814912291211922,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,winter_temp_anomaly_f,"RTP Trail Grants (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0029627424565842374,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,pm25_annual_mean,Heating Degree Days (HDD),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0029565866967393296,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,cdd_annual,"State & Local Tax Burden (t-1, %)",Cooling Degree Days (CDD),political,environmental,0.002954815936179578,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Natural Res. Spending (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.002938195952976292,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,lwcf_apportionment_real_pc_lag1,"Natural Res. Spending (t-1, real $/pc)","LWCF Grants (t-1, real $/pc)",political,political,0.002932256914950399,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,faa_enplanements_pc_yoy_pct,Regional Price Parity: Housing (t-1),FAA Air Enplanements Growth (%),economic,economic,0.002924546769936569,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,rpp_all_items_lag1,"Bachelor's Degree+ (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.002901318516788623,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,FAA Air Enplanements/Capita (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.002848473469837865,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,pct_bachelors_plus_lag1,"Age 65+ Share (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0028225523031538947,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,hdd_annual,Winter Temp Anomaly (°F),Heating Degree Days (HDD),environmental,environmental,0.0027402750910683112,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,rtp_apportionment_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.002717995019920636,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,faa_enplanements_pc_yoy_pct,"Adult Obesity Rate (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.00270284654882165,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,precip_anomaly_pct,Cooling Degree Days (CDD),Precipitation Anomaly (%),environmental,environmental,0.002702403864823282,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,usdm_severe_drought_pct,FAA Air Enplanements/Capita (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.002691037616777149,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,poor_air_quality_days,"RTP Trail Grants (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0026780021599353693,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,drought_pdsi_mean,"Adult Obesity Rate (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0026711009348615667,False
+orsa_real_va_yoy_pct_nocovid,precip_anomaly_pct,usdm_severe_drought_pct,Precipitation Anomaly (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0026640590613665567,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,faa_enplanements_pc_yoy_pct,Urban Population Share (%),FAA Air Enplanements Growth (%),social,economic,0.0026537000526547093,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,pm25_annual_mean,Winter Temp Anomaly (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.002647206702558006,False
+orsa_real_va_yoy_pct_nocovid,drought_pdsi_mean,log1p_wildfire_acres_burned_per_1000sqmi,Palmer Drought Severity Index (PDSI),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0026231152107092466,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,precip_anomaly_pct,State Population (log),Precipitation Anomaly (%),social,environmental,0.0026099298139028674,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Parks & Rec Spending (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0026043572919231587,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,precip_anomaly_pct,Public Protected Land Share (%),Precipitation Anomaly (%),environmental,environmental,0.0025924770890692755,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,hdd_annual,"Net Domestic Migration (t-1, /1k)",Heating Degree Days (HDD),social,environmental,0.002587422873528505,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,usdm_severe_drought_pct,Unemployment Rate (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0025795550068671053,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,state_local_tax_burden_pct_lag1,"Physical Inactivity Rate (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.002578387044433674,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,obesity_prevalence_pct_lag1,"Population Growth (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0025643879783720795,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,state_local_tax_burden_pct_lag1,"Adult Obesity Rate (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0025534174482626524,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,pm25_annual_mean,Public Protected Land Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0025505700800038705,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,drought_pdsi_mean,FAA Air Enplanements Growth (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.002532374553795142,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,winter_temp_anomaly_f,"Household Broadband Share (t-1, %)",Winter Temp Anomaly (°F),economic,environmental,0.002524884181832683,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,drought_pdsi_mean,"State & Local Tax Burden (t-1, %)",Palmer Drought Severity Index (PDSI),political,environmental,0.002515226431040157,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,pm25_annual_mean,Annual Temp Anomaly (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0025136909748173573,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,pm25_annual_mean,"Net Domestic Migration (t-1, /1k)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0025095985232937066,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,temp_anomaly_f,"Adult Obesity Rate (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0025046871664976193,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,precip_anomaly_pct,Non-ORSA Real GDP Growth (%),Precipitation Anomaly (%),economic,environmental,0.0025016956858929587,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,pm25_annual_mean,"State & Local Tax Burden (t-1, %)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0024966882297832687,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0024900180558589374,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"LWCF Grants (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.002485095453660258,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Age 65+ Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0024806405121291226,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,rpp_housing_lag1,"Age 65+ Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0024764381811573084,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,share_age_65_plus_pct_lag1,"Population Growth (t-1, %)","Age 65+ Share (t-1, %)",social,social,0.002473328378982842,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,drought_pdsi_mean,Heating Degree Days (HDD),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0024724370853403924,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,cdd_annual,"Real Per-Capita Income (t-1, $)",Cooling Degree Days (CDD),economic,environmental,0.002467031470309435,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,winter_temp_anomaly_f,"Adult Obesity Rate (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.002464605162412309,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,precip_anomaly_pct,Winter Temp Anomaly (°F),Precipitation Anomaly (%),environmental,environmental,0.002461462919798743,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,public_land_share_pct,Urban Population Share (%),Public Protected Land Share (%),social,environmental,0.002458362414049175,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,rpp_all_items_lag1,"Age 65+ Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0024448177237486974,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,hdd_annual,Highway VMT/Capita (t-1),Heating Degree Days (HDD),economic,environmental,0.0024301206777983513,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,lwcf_apportionment_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.002420105632627383,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,temp_mean_f,"State & Local Tax Burden (t-1, %)",Annual Mean Temp (°F),political,environmental,0.0024183949567271735,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,public_land_share_pct,FAA Air Enplanements/Capita (t-1),Public Protected Land Share (%),economic,environmental,0.0024152601504200985,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,precip_anomaly_pct,"Household Broadband Share (t-1, %)",Precipitation Anomaly (%),economic,environmental,0.0024004058402285655,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,faa_enplanements_pc_lag1,Unemployment Rate (%),FAA Air Enplanements/Capita (t-1),economic,economic,0.0023798599615904754,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,temp_mean_f,"Household Broadband Share (t-1, %)",Annual Mean Temp (°F),economic,environmental,0.0023783793158575215,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,drought_pdsi_mean,"Age 65+ Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0023781428085468096,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,precip_anomaly_pct,"Adult Obesity Rate (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0023706911715139127,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,public_land_share_pct,"Age 65+ Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0023682762566022576,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,water_area_share_pct,"Parks & Rec Spending (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0023602410152935506,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,poor_air_quality_days,"Household Broadband Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.002357214383717457,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,broadband_adoption_pct_lag1,"Real Per-Capita Income (t-1, $)","Household Broadband Share (t-1, %)",economic,economic,0.002353836183796044,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,poor_air_quality_days,Median Age (t-1),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0023318753318877002,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,temp_mean_f,"LWCF Grants (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0023053240797757594,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,wfh_share_pct_lag1,Median Age (t-1),"Remote Work / WFH Share (t-1, %)",social,social,0.002298534493258392,False
+orsa_real_va_yoy_pct_nocovid,winter_temp_anomaly_f,poor_air_quality_days,Winter Temp Anomaly (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0022804234248575417,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,faa_enplanements_pc_lag1,"Physical Inactivity Rate (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.002280309833718506,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Regional Price Parity: All Items (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0022792665078304707,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,public_land_share_pct,"Adult Obesity Rate (t-1, %)",Public Protected Land Share (%),social,environmental,0.0022402146787366788,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,winter_temp_anomaly_f,Public Protected Land Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.002238237551434643,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,rpp_all_items_lag1,"Net Domestic Migration (t-1, /1k)",Regional Price Parity: All Items (t-1),social,economic,0.0022291618028380485,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,fhfa_hpi_yoy_pct_lag1,"State & Local Tax Burden (t-1, %)","FHFA House Price Growth (t-1, %)",political,economic,0.0022279163034611637,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,precip_anomaly_pct,"Population Growth (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0022207913848317482,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,fhfa_hpi_yoy_pct_lag1,Urban Population Share (%),"FHFA House Price Growth (t-1, %)",social,economic,0.002215604608116502,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,temp_anomaly_f,"LWCF Grants (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.002206166991540654,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,rpp_all_items_lag1,"FHFA House Price Growth (t-1, %)",Regional Price Parity: All Items (t-1),economic,economic,0.0022041846747213804,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,rpp_housing_lag1,State Population (log),Regional Price Parity: Housing (t-1),social,economic,0.0021919630555203183,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,hdd_annual,"Population Growth (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0021826475102253344,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,faa_enplanements_pc_yoy_pct,"State & Local Tax Burden (t-1, %)",FAA Air Enplanements Growth (%),political,economic,0.00217988548615143,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,drought_pdsi_mean,"Household Broadband Share (t-1, %)",Palmer Drought Severity Index (PDSI),economic,environmental,0.002177979015925137,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,physical_inactivity_pct_lag1,"Age 65+ Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0021649959360101174,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,broadband_adoption_pct_lag1,"Physical Inactivity Rate (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0021605948548213665,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,land_use_reg_index,"Natural Res. Spending (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.00213826629830609,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,drought_pdsi_mean,FAA Air Enplanements/Capita (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0021279385064157065,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,natural_res_exp_real_pc_lag1,Median Age (t-1),"Natural Res. Spending (t-1, real $/pc)",social,political,0.0021106952015014194,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,broadband_adoption_pct_lag1,"Age 65+ Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0021091775478800463,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,fhwa_vmt_pc_lag1,FAA Air Enplanements Growth (%),Highway VMT/Capita (t-1),economic,economic,0.002102380678830245,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,cdd_annual,"Age 65+ Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0020926271901010873,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,poor_air_quality_days,Heating Degree Days (HDD),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.002089706668206914,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,fhfa_hpi_yoy_pct_lag1,"Bachelor's Degree+ (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.002084983583878387,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,obesity_prevalence_pct_lag1,"Age 25–44 Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0020774049262135205,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,drought_pdsi_mean,"FHFA House Price Growth (t-1, %)",Palmer Drought Severity Index (PDSI),economic,environmental,0.0020756320622008803,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,state_local_tax_burden_pct_lag1,Median Age (t-1),"State & Local Tax Burden (t-1, %)",social,political,0.0020600087485614827,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,winter_temp_anomaly_f,"Age 25–44 Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0020547987230450167,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,real_pc_personal_income_lag1,"LWCF Grants (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.002048247607361356,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,natural_res_exp_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.002044774678969671,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,broadband_adoption_pct_lag1,Unemployment Rate (%),"Household Broadband Share (t-1, %)",economic,economic,0.002042258930292023,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,lwcf_apportionment_real_pc_lag1,"Population Growth (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0020346775233999574,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,pm25_annual_mean,"Real Per-Capita Income (t-1, $)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.0020145453624850645,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,cdd_annual,"Adult Obesity Rate (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.002012402782407166,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,poor_air_quality_days,Regional Price Parity: All Items (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.002008389568337324,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,real_pc_personal_income_lag1,Median Age (t-1),"Real Per-Capita Income (t-1, $)",social,economic,0.00199922999097246,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,water_area_share_pct,Regional Price Parity: Housing (t-1),Water Area Share (%),economic,environmental,0.0019865999635525935,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,precip_anomaly_pct,Regional Price Parity: All Items (t-1),Precipitation Anomaly (%),economic,environmental,0.001977341856479391,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,winter_temp_anomaly_f,"LWCF Grants (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0019769148047039794,False
+orsa_real_va_yoy_pct_nocovid,precip_anomaly_pct,pm25_annual_mean,Precipitation Anomaly (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0019645466981455684,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,poor_air_quality_days,Cooling Degree Days (CDD),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0019533906535600014,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,poor_air_quality_days,"Age 65+ Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0019305486422804693,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,hdd_annual,Regional Price Parity: All Items (t-1),Heating Degree Days (HDD),economic,environmental,0.001930468700170009,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,broadband_adoption_pct_lag1,"Age 25–44 Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0019289989648810164,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,hdd_annual,"Household Broadband Share (t-1, %)",Heating Degree Days (HDD),economic,environmental,0.0019096384615510363,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,temp_anomaly_f,FAA Air Enplanements/Capita (t-1),Annual Temp Anomaly (°F),economic,environmental,0.001900839768958659,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,rpp_housing_lag1,"Population Growth (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0018930044273888183,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,net_domestic_migration_rate_lag1,"Population Growth (t-1, %)","Net Domestic Migration (t-1, /1k)",social,social,0.001883290777041111,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,usdm_severe_drought_pct,Cooling Degree Days (CDD),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0018740627166963268,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,state_local_tax_burden_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.001873579338928473,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,rpp_all_items_lag1,"Remote Work / WFH Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0018680302584702573,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,broadband_adoption_pct_lag1,Urban Population Share (%),"Household Broadband Share (t-1, %)",social,economic,0.0018629006985363297,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,hdd_annual,Unemployment Rate (%),Heating Degree Days (HDD),economic,environmental,0.0018534482973204419,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,usdm_severe_drought_pct,"Bachelor's Degree+ (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.001851420298917219,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,hdd_annual,FAA Air Enplanements/Capita (t-1),Heating Degree Days (HDD),economic,environmental,0.001849362893507615,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,real_pc_personal_income_lag1,"Age 25–44 Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0018468415912833403,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,land_use_reg_index,State Population (log),Land-Use Regulatory Index (WRLURI),social,political,0.0018380403659962626,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,faa_enplanements_pc_lag1,Urban Population Share (%),FAA Air Enplanements/Capita (t-1),social,economic,0.001836518733246273,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Remote Work / WFH Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.001806880950514989,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,pct_bachelors_plus_lag1,Median Age (t-1),"Bachelor's Degree+ (t-1, %)",social,social,0.0018055466511974704,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,fhfa_hpi_yoy_pct_lag1,Unemployment Rate (%),"FHFA House Price Growth (t-1, %)",economic,economic,0.0017970845636393112,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,rpp_all_items_lag1,"Adult Obesity Rate (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.00179555224662181,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,temp_anomaly_f,"Remote Work / WFH Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0017923567899825602,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,parks_rec_exp_real_pc_lag1,Median Age (t-1),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.0017817704861888407,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,fhwa_vmt_pc_lag1,Non-ORSA Real GDP Growth (%),Highway VMT/Capita (t-1),economic,economic,0.001779118225809229,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,unemployment_rate_pct,"Age 25–44 Share (t-1, %)",Unemployment Rate (%),social,economic,0.001749873561731709,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,lwcf_apportionment_real_pc_lag1,"Age 25–44 Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0017482402160583826,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,pm25_annual_mean,"Age 25–44 Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.001745080701763403,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,fhwa_vmt_pc_lag1,"Net Domestic Migration (t-1, /1k)",Highway VMT/Capita (t-1),social,economic,0.0017444050048520282,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,rtp_apportionment_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.0017319280762140724,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,hdd_annual,Median Age (t-1),Heating Degree Days (HDD),social,environmental,0.001728040162071755,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,rtp_apportionment_real_pc_lag1,"Natural Res. Spending (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.0017232833479912104,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,hdd_annual,"LWCF Grants (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0017186940146017482,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,unemployment_rate_pct,State Population (log),Unemployment Rate (%),social,economic,0.0017030204884411599,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,temp_mean_f,"Net Domestic Migration (t-1, /1k)",Annual Mean Temp (°F),social,environmental,0.0016995845413872634,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,poor_air_quality_days,"Remote Work / WFH Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0016947445010869573,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,log1p_wildfire_acres_burned_per_1000sqmi,Unemployment Rate (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0016922951189917513,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,rpp_all_items_lag1,"State & Local Tax Burden (t-1, %)",Regional Price Parity: All Items (t-1),political,economic,0.001684956556895155,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,temp_anomaly_f,"Household Broadband Share (t-1, %)",Annual Temp Anomaly (°F),economic,environmental,0.0016733081044036557,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,pm25_annual_mean,Regional Price Parity: All Items (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0016658204040934585,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"RTP Trail Grants (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.001664312649042007,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,winter_temp_anomaly_f,Highway VMT/Capita (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0016526023285405244,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,hdd_annual,"Remote Work / WFH Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0016464569500319406,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,natural_res_exp_real_pc_lag1,"Age 65+ Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0016328872101042757,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,obesity_prevalence_pct_lag1,Urban Population Share (%),"Adult Obesity Rate (t-1, %)",social,social,0.0016309527252319227,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,pm25_annual_mean,Annual Mean Temp (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.001630075967725795,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,rpp_housing_lag1,"Physical Inactivity Rate (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0016274304445885884,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,temp_anomaly_f,"State & Local Tax Burden (t-1, %)",Annual Temp Anomaly (°F),political,environmental,0.0016263400660682236,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,obesity_prevalence_pct_lag1,"Age 65+ Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0016208298909689554,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,rpp_housing_lag1,Unemployment Rate (%),Regional Price Parity: Housing (t-1),economic,economic,0.0016166769368150696,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,drought_pdsi_mean,Unemployment Rate (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.001608860180236992,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,drought_pdsi_mean,Public Protected Land Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0015944115577307954,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,drought_pdsi_mean,Water Area Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0015929691649084403,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,drought_pdsi_mean,Highway VMT/Capita (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.001587860343226401,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,nps_usfs_land_share_pct,"Physical Inactivity Rate (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0015670450728661803,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,broadband_adoption_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.0015585745715493845,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,broadband_adoption_pct_lag1,Land-Use Regulatory Index (WRLURI),"Household Broadband Share (t-1, %)",political,economic,0.001554961256386543,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,broadband_adoption_pct_lag1,"State & Local Tax Burden (t-1, %)","Household Broadband Share (t-1, %)",political,economic,0.0015513905689162626,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,urbanization_rate_pct,"Bachelor's Degree+ (t-1, %)",Urban Population Share (%),social,social,0.0015405648862096397,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,unemployment_rate_pct,"State & Local Tax Burden (t-1, %)",Unemployment Rate (%),political,economic,0.0015062802197818117,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,fhwa_vmt_pc_lag1,"Population Growth (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0014921501032817601,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,pm25_annual_mean,Highway VMT/Capita (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0014862706378864295,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,real_pc_personal_income_lag1,"Age 65+ Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0014841324011318979,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,natural_res_exp_real_pc_lag1,"Adult Obesity Rate (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0014807797892188485,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,faa_enplanements_pc_yoy_pct,Land-Use Regulatory Index (WRLURI),FAA Air Enplanements Growth (%),political,economic,0.0014804701478516853,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,cdd_annual,"Household Broadband Share (t-1, %)",Cooling Degree Days (CDD),economic,environmental,0.0014792594410722483,False
+orsa_real_va_yoy_pct_nocovid,usdm_severe_drought_pct,pm25_annual_mean,"Severe Drought Area (USDM D2–D4, %)",Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0014737250535240905,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,faa_enplanements_pc_lag1,"Adult Obesity Rate (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0014731252449564636,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,usdm_severe_drought_pct,"LWCF Grants (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0014715281803033906,False
+orsa_real_va_yoy_pct_nocovid,drought_pdsi_mean,usdm_severe_drought_pct,Palmer Drought Severity Index (PDSI),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0014610831431028518,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,pct_bachelors_plus_lag1,"Net Domestic Migration (t-1, /1k)","Bachelor's Degree+ (t-1, %)",social,social,0.0014590974917518906,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,state_local_tax_burden_pct_lag1,"Age 65+ Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0014565955220049629,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,cdd_annual,"Parks & Rec Spending (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0014542815984565425,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,hdd_annual,Non-ORSA Real GDP Growth (%),Heating Degree Days (HDD),economic,environmental,0.0014538533334482716,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,hdd_annual,Public Protected Land Share (%),Heating Degree Days (HDD),environmental,environmental,0.0014429285686293786,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,median_age_lag1,State Population (log),Median Age (t-1),social,social,0.0014395327724262394,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,wfh_share_pct_lag1,"Age 25–44 Share (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0014393625429577448,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,fhwa_vmt_pc_lag1,"State & Local Tax Burden (t-1, %)",Highway VMT/Capita (t-1),political,economic,0.0014235733542591333,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,fhwa_vmt_pc_lag1,"FHFA House Price Growth (t-1, %)",Highway VMT/Capita (t-1),economic,economic,0.0014234366746280682,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,hdd_annual,Annual Temp Anomaly (°F),Heating Degree Days (HDD),environmental,environmental,0.0013942270385715265,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,share_age_25_44_pct_lag1,"Net Domestic Migration (t-1, /1k)","Age 25–44 Share (t-1, %)",social,social,0.0013824478383387693,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,nps_usfs_land_share_pct,Public Protected Land Share (%),NPS & USFS Land Share (%),environmental,environmental,0.0013742425350937993,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,rtp_apportionment_real_pc_lag1,"Population Growth (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0013741664322019047,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,hdd_annual,"Parks & Rec Spending (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0013739379720540124,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,real_pc_personal_income_lag1,"Parks & Rec Spending (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0013728019380836154,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,broadband_adoption_pct_lag1,Median Age (t-1),"Household Broadband Share (t-1, %)",social,economic,0.00137114403298421,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,water_area_share_pct,State Population (log),Water Area Share (%),social,environmental,0.00136869919819715,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,temp_mean_f,Regional Price Parity: All Items (t-1),Annual Mean Temp (°F),economic,environmental,0.0013650469161273742,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,faa_enplanements_pc_lag1,"Natural Res. Spending (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.0013643416614187035,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,drought_pdsi_mean,"Bachelor's Degree+ (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0013505731868578797,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Highway VMT/Capita (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0013494273838428356,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,poor_air_quality_days,Water Area Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0013482948861995034,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,drought_pdsi_mean,"Physical Inactivity Rate (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.001342109068976821,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,rpp_housing_lag1,Urban Population Share (%),Regional Price Parity: Housing (t-1),social,economic,0.0013324955402111466,False
+orsa_real_va_yoy_pct_nocovid,drought_pdsi_mean,poor_air_quality_days,Palmer Drought Severity Index (PDSI),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0013318168625052998,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,lwcf_apportionment_real_pc_lag1,State Population (log),"LWCF Grants (t-1, real $/pc)",social,political,0.0013266137131722644,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,unemployment_rate_pct,"Population Growth (t-1, %)",Unemployment Rate (%),social,economic,0.001306707356654277,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,land_use_reg_index,"Bachelor's Degree+ (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.001299018805253912,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,net_domestic_migration_rate_lag1,State Population (log),"Net Domestic Migration (t-1, /1k)",social,social,0.0012942050404804336,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,unemployment_rate_pct,Non-ORSA Real GDP Growth (%),Unemployment Rate (%),economic,economic,0.0012901518407373012,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,rpp_housing_lag1,"RTP Trail Grants (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0012849390767620539,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,faa_enplanements_pc_lag1,"Bachelor's Degree+ (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0012687218099811368,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,parks_rec_exp_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.001256624815022488,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,winter_temp_anomaly_f,NPS & USFS Land Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.0012518959185531871,True
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,hdd_annual,"State & Local Tax Burden (t-1, %)",Heating Degree Days (HDD),political,environmental,0.0012456973452142186,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,temp_anomaly_f,"Age 25–44 Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0012436854984314942,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,temp_mean_f,"Real Per-Capita Income (t-1, $)",Annual Mean Temp (°F),economic,environmental,0.0012410242325065404,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,faa_enplanements_pc_lag1,Median Age (t-1),FAA Air Enplanements/Capita (t-1),social,economic,0.0012398159690730443,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,unemployment_rate_pct,"Net Domestic Migration (t-1, /1k)",Unemployment Rate (%),social,economic,0.0012378178017785433,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,poor_air_quality_days,Land-Use Regulatory Index (WRLURI),Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0012331036664016376,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,rtp_apportionment_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","RTP Trail Grants (t-1, real $/pc)",social,political,0.001226600417152936,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Population Growth (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0012232824072072452,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,broadband_adoption_pct_lag1,"Population Growth (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0012210856964917514,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,temp_anomaly_f,Annual Mean Temp (°F),Annual Temp Anomaly (°F),environmental,environmental,0.0012183035566968928,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,cdd_annual,Annual Mean Temp (°F),Cooling Degree Days (CDD),environmental,environmental,0.0012177113773478513,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,usdm_severe_drought_pct,State Population (log),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0012150362503333865,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,winter_temp_anomaly_f,Median Age (t-1),Winter Temp Anomaly (°F),social,environmental,0.0012068035736658865,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,usdm_severe_drought_pct,"Adult Obesity Rate (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0012044606960526752,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,temp_mean_f,"Physical Inactivity Rate (t-1, %)",Annual Mean Temp (°F),social,environmental,0.001200809064427052,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,precip_anomaly_pct,"Age 65+ Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0011898974025759592,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,usdm_severe_drought_pct,"Household Broadband Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.001188937790469605,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,hdd_annual,Land-Use Regulatory Index (WRLURI),Heating Degree Days (HDD),political,environmental,0.0011848747935040262,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,share_age_65_plus_pct_lag1,"Age 25–44 Share (t-1, %)","Age 65+ Share (t-1, %)",social,social,0.001184148849173322,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,lwcf_apportionment_real_pc_lag1,"Age 65+ Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0011762924069030718,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,unemployment_rate_pct,"Physical Inactivity Rate (t-1, %)",Unemployment Rate (%),social,economic,0.0011707139687760818,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,unemployment_rate_pct,"RTP Trail Grants (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.0011607699505243958,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,faa_enplanements_pc_lag1,Land-Use Regulatory Index (WRLURI),FAA Air Enplanements/Capita (t-1),political,economic,0.0011508371559532614,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,share_age_65_plus_pct_lag1,Median Age (t-1),"Age 65+ Share (t-1, %)",social,social,0.0011497094139816578,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,faa_enplanements_pc_yoy_pct,"Age 25–44 Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0011469428623306819,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,pm25_annual_mean,Regional Price Parity: Housing (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0011466820196206259,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,obesity_prevalence_pct_lag1,State Population (log),"Adult Obesity Rate (t-1, %)",social,social,0.001140657678704222,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,cdd_annual,Public Protected Land Share (%),Cooling Degree Days (CDD),environmental,environmental,0.001133058913870958,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,temp_mean_f,"Adult Obesity Rate (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0011291639604446987,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,real_pc_personal_income_lag1,"State & Local Tax Burden (t-1, %)","Real Per-Capita Income (t-1, $)",political,economic,0.0011268469642064618,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,cdd_annual,Median Age (t-1),Cooling Degree Days (CDD),social,environmental,0.0011238459866250525,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,fhwa_vmt_pc_lag1,"Age 65+ Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0011208604618658765,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,cdd_annual,"LWCF Grants (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0011134859066541222,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,nps_usfs_land_share_pct,"Net Domestic Migration (t-1, /1k)",NPS & USFS Land Share (%),social,environmental,0.0011087777852927419,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,temp_anomaly_f,Unemployment Rate (%),Annual Temp Anomaly (°F),economic,environmental,0.0010927860437103928,False
+orsa_real_va_yoy_pct_nocovid,log1p_wildfire_acres_burned_per_1000sqmi,poor_air_quality_days,Wildfire Acres Burned/1k sq mi (log),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.00107809087859509,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,lwcf_apportionment_real_pc_lag1,Urban Population Share (%),"LWCF Grants (t-1, real $/pc)",social,political,0.0010745816734958101,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"State & Local Tax Burden (t-1, %)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0010726653657548012,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,winter_temp_anomaly_f,"Real Per-Capita Income (t-1, $)",Winter Temp Anomaly (°F),economic,environmental,0.0010697122999541039,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,land_use_reg_index,"Net Domestic Migration (t-1, /1k)",Land-Use Regulatory Index (WRLURI),social,political,0.0010566917835438455,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,water_area_share_pct,Unemployment Rate Change (pp),Water Area Share (%),economic,environmental,0.0010553899205247449,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,usdm_severe_drought_pct,"Physical Inactivity Rate (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0010510177753167227,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,usdm_severe_drought_pct,"Parks & Rec Spending (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0010486608544438654,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,physical_inactivity_pct_lag1,Median Age (t-1),"Physical Inactivity Rate (t-1, %)",social,social,0.0010247314711821012,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,temp_anomaly_f,"RTP Trail Grants (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.0010038974956577558,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,temp_mean_f,FAA Air Enplanements/Capita (t-1),Annual Mean Temp (°F),economic,environmental,0.001003489889500832,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,faa_enplanements_pc_lag1,Regional Price Parity: Housing (t-1),FAA Air Enplanements/Capita (t-1),economic,economic,0.0009973925806910054,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,broadband_adoption_pct_lag1,"Net Domestic Migration (t-1, /1k)","Household Broadband Share (t-1, %)",social,economic,0.0009911948686931282,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,usdm_severe_drought_pct,Land-Use Regulatory Index (WRLURI),"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0009863195002121343,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,cdd_annual,Heating Degree Days (HDD),Cooling Degree Days (CDD),environmental,environmental,0.0009856317774128084,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,cdd_annual,FAA Air Enplanements/Capita (t-1),Cooling Degree Days (CDD),economic,environmental,0.00098098654096413,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Real Per-Capita Income (t-1, $)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0009781621358971196,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,urbanization_rate_pct,"Net Domestic Migration (t-1, /1k)",Urban Population Share (%),social,social,0.0009744700011321004,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,real_pc_personal_income_lag1,"Physical Inactivity Rate (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0009741845365021039,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,precip_anomaly_pct,"FHFA House Price Growth (t-1, %)",Precipitation Anomaly (%),economic,environmental,0.0009723387770248916,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,share_age_25_44_pct_lag1,State Population (log),"Age 25–44 Share (t-1, %)",social,social,0.0009654339214003729,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,rtp_apportionment_real_pc_lag1,Median Age (t-1),"RTP Trail Grants (t-1, real $/pc)",social,political,0.0009474888339702209,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,nps_usfs_land_share_pct,FAA Air Enplanements Growth (%),NPS & USFS Land Share (%),economic,environmental,0.0009451472434871406,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,pm25_annual_mean,"Natural Res. Spending (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0009379777231052602,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,rpp_all_items_lag1,"RTP Trail Grants (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0009346816433191469,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,rpp_housing_lag1,"LWCF Grants (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0009342266919504089,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,rpp_housing_lag1,"Remote Work / WFH Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0009258900738892738,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,lwcf_apportionment_real_pc_lag1,Median Age (t-1),"LWCF Grants (t-1, real $/pc)",social,political,0.0009165992463452064,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,natural_res_exp_real_pc_lag1,"Age 25–44 Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.000908778039897284,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0009078838422746313,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,share_age_65_plus_pct_lag1,State Population (log),"Age 65+ Share (t-1, %)",social,social,0.0008998600645414131,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,precip_anomaly_pct,"Real Per-Capita Income (t-1, $)",Precipitation Anomaly (%),economic,environmental,0.0008997206877260892,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,public_land_share_pct,Median Age (t-1),Public Protected Land Share (%),social,environmental,0.0008990712271241301,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0008899645320806568,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,poor_air_quality_days,Highway VMT/Capita (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0008880348166911228,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,cdd_annual,"RTP Trail Grants (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0008743269774872302,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,poor_air_quality_days,Public Protected Land Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0008664667219669685,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,drought_pdsi_mean,"Net Domestic Migration (t-1, /1k)",Palmer Drought Severity Index (PDSI),social,environmental,0.0008572191646089777,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,water_area_share_pct,"RTP Trail Grants (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0008513542518035551,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,precip_anomaly_pct,Regional Price Parity: Housing (t-1),Precipitation Anomaly (%),economic,environmental,0.0008426792107903483,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,winter_temp_anomaly_f,Land-Use Regulatory Index (WRLURI),Winter Temp Anomaly (°F),political,environmental,0.0008389119998636571,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,faa_enplanements_pc_lag1,State Population (log),FAA Air Enplanements/Capita (t-1),social,economic,0.0008381104261537654,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,nps_usfs_land_share_pct,"Parks & Rec Spending (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0008341543715902265,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,nps_usfs_land_share_pct,Urban Population Share (%),NPS & USFS Land Share (%),social,environmental,0.0008253921180519021,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,pm25_annual_mean,Land-Use Regulatory Index (WRLURI),Annual Mean PM2.5 (µg/m³),political,environmental,0.0008242402549314482,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,winter_temp_anomaly_f,Water Area Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.0008180533346339045,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,winter_temp_anomaly_f,"Population Growth (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0008119141264945608,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,water_area_share_pct,FAA Air Enplanements Growth (%),Water Area Share (%),economic,environmental,0.0008115597215311771,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Age 25–44 Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0008112044839336622,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,usdm_severe_drought_pct,"Real Per-Capita Income (t-1, $)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0008004091564825185,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,cdd_annual,State Population (log),Cooling Degree Days (CDD),social,environmental,0.0007947029303018512,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,drought_pdsi_mean,Cooling Degree Days (CDD),Palmer Drought Severity Index (PDSI),environmental,environmental,0.000787899250902807,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,public_land_share_pct,"Bachelor's Degree+ (t-1, %)",Public Protected Land Share (%),social,environmental,0.0007871243219018321,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,land_use_reg_index,"Parks & Rec Spending (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0007868215733271262,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,temp_mean_f,"Natural Res. Spending (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0007553178528773556,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,poor_air_quality_days,"Real Per-Capita Income (t-1, $)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0007542896437172947,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,land_use_reg_index,"Physical Inactivity Rate (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0007469163464636288,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,state_local_tax_burden_pct_lag1,Urban Population Share (%),"State & Local Tax Burden (t-1, %)",social,political,0.000740232435826494,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,temp_mean_f,"Parks & Rec Spending (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0007366919790398573,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Population Growth (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0007362413149200041,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,rpp_all_items_lag1,"Population Growth (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.000732713532210751,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,cdd_annual,"Remote Work / WFH Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0007266735212628688,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,fhwa_vmt_pc_lag1,"Remote Work / WFH Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0007258115454566326,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,hdd_annual,NPS & USFS Land Share (%),Heating Degree Days (HDD),environmental,environmental,0.0007230550499463624,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,physical_inactivity_pct_lag1,State Population (log),"Physical Inactivity Rate (t-1, %)",social,social,0.0007228769145546142,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,cdd_annual,"Bachelor's Degree+ (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0007220590572052805,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,winter_temp_anomaly_f,"Bachelor's Degree+ (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0007218956721639684,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,fhwa_vmt_pc_lag1,Urban Population Share (%),Highway VMT/Capita (t-1),social,economic,0.0007170149661727589,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,poor_air_quality_days,"Age 25–44 Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0007156705638309094,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,cdd_annual,"Natural Res. Spending (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0007136628397380595,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,wfh_share_pct_lag1,"Net Domestic Migration (t-1, /1k)","Remote Work / WFH Share (t-1, %)",social,social,0.000712074111850763,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,state_local_tax_burden_pct_lag1,State Population (log),"State & Local Tax Burden (t-1, %)",social,political,0.0007079568798177537,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,cdd_annual,"Net Domestic Migration (t-1, /1k)",Cooling Degree Days (CDD),social,environmental,0.0007056581153830683,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,unemployment_rate_pct,Land-Use Regulatory Index (WRLURI),Unemployment Rate (%),political,economic,0.0006994404518892142,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,water_area_share_pct,"Physical Inactivity Rate (t-1, %)",Water Area Share (%),social,environmental,0.0006942656725666232,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,real_pc_personal_income_lag1,"Remote Work / WFH Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0006931147001358278,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,poor_air_quality_days,Unemployment Rate (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0006916967668538828,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,fhwa_vmt_pc_lag1,FAA Air Enplanements/Capita (t-1),Highway VMT/Capita (t-1),economic,economic,0.0006851749760641145,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,usdm_severe_drought_pct,Water Area Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0006832836411194876,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,usdm_severe_drought_pct,NPS & USFS Land Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0006458155526938341,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Regional Price Parity: Housing (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0006420963396191259,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,precip_anomaly_pct,"Age 25–44 Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0006239254427121275,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,water_area_share_pct,"Net Domestic Migration (t-1, /1k)",Water Area Share (%),social,environmental,0.0006227595734261823,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,hdd_annual,"Age 65+ Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0006139562725862065,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,pm25_annual_mean,FAA Air Enplanements/Capita (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0006102127439722112,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,hdd_annual,State Population (log),Heating Degree Days (HDD),social,environmental,0.0006066084013648585,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,fhfa_hpi_yoy_pct_lag1,State Population (log),"FHFA House Price Growth (t-1, %)",social,economic,0.0006031367644688791,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,water_area_share_pct,FAA Air Enplanements/Capita (t-1),Water Area Share (%),economic,environmental,0.0005985566725509919,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,urbanization_rate_pct,"Population Growth (t-1, %)",Urban Population Share (%),social,social,0.0005836581544082781,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,hdd_annual,"Real Per-Capita Income (t-1, $)",Heating Degree Days (HDD),economic,environmental,0.0005796494286517952,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,nps_usfs_land_share_pct,"FHFA House Price Growth (t-1, %)",NPS & USFS Land Share (%),economic,environmental,0.0005795644962662747,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,state_local_tax_burden_pct_lag1,"Bachelor's Degree+ (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0005793409113539383,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,obesity_prevalence_pct_lag1,"Bachelor's Degree+ (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0005740932407736016,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,broadband_adoption_pct_lag1,Highway VMT/Capita (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.0005664809930418745,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,cdd_annual,Regional Price Parity: Housing (t-1),Cooling Degree Days (CDD),economic,environmental,0.0005629452380923216,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,rpp_housing_lag1,"State & Local Tax Burden (t-1, %)",Regional Price Parity: Housing (t-1),political,economic,0.0005566938256643797,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,usdm_severe_drought_pct,"State & Local Tax Burden (t-1, %)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0005517111892847672,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,precip_anomaly_pct,Median Age (t-1),Precipitation Anomaly (%),social,environmental,0.000546619858346689,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,hdd_annual,"Bachelor's Degree+ (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0005314890093028556,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,natural_res_exp_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0005287128605149602,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,pm25_annual_mean,"LWCF Grants (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0005211680936521258,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,state_local_tax_burden_pct_lag1,"Remote Work / WFH Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0005162166806787189,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,temp_anomaly_f,"Real Per-Capita Income (t-1, $)",Annual Temp Anomaly (°F),economic,environmental,0.0005160737112270329,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,rtp_apportionment_real_pc_lag1,State Population (log),"RTP Trail Grants (t-1, real $/pc)",social,political,0.0005130115407519043,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,fhwa_vmt_pc_lag1,Median Age (t-1),Highway VMT/Capita (t-1),social,economic,0.0005120186288893985,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,nps_usfs_land_share_pct,"Natural Res. Spending (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0005119360505275174,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,cdd_annual,"Age 25–44 Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0005055107882997783,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,usdm_severe_drought_pct,"Remote Work / WFH Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0005049865219255232,False
+orsa_real_va_yoy_pct_nocovid,cdd_annual,log1p_wildfire_acres_burned_per_1000sqmi,Cooling Degree Days (CDD),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0004972030394657684,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,poor_air_quality_days,"Population Growth (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0004950740571538601,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,temp_anomaly_f,Highway VMT/Capita (t-1),Annual Temp Anomaly (°F),economic,environmental,0.00048638915944717486,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,hdd_annual,"Natural Res. Spending (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.00048410999187829226,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,temp_anomaly_f,Public Protected Land Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.00048168730945855547,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,cdd_annual,Highway VMT/Capita (t-1),Cooling Degree Days (CDD),economic,environmental,0.00047890922691625414,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,state_local_tax_burden_pct_lag1,"Population Growth (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0004617700315529047,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,water_area_share_pct,Unemployment Rate (%),Water Area Share (%),economic,environmental,0.0004609775191056542,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,land_use_reg_index,"Remote Work / WFH Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.00044990196959009734,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,poor_air_quality_days,"Bachelor's Degree+ (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.00044452711237351073,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,usdm_severe_drought_pct,"Age 25–44 Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0004437740292103792,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,usdm_severe_drought_pct,"Age 65+ Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0004396686701048483,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,real_pc_personal_income_lag1,"RTP Trail Grants (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0004186306742882483,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,usdm_severe_drought_pct,Median Age (t-1),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.00041252642473078925,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,precip_anomaly_pct,FAA Air Enplanements/Capita (t-1),Precipitation Anomaly (%),economic,environmental,0.00041198428536021804,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,poor_air_quality_days,State Population (log),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.00041121242419070436,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,unemployment_rate_pct,"Natural Res. Spending (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.00041021999024616726,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,urbanization_rate_pct,State Population (log),Urban Population Share (%),social,social,0.00040704877756070346,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,faa_enplanements_pc_lag1,"RTP Trail Grants (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.0004061843588318549,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,water_area_share_pct,"State & Local Tax Burden (t-1, %)",Water Area Share (%),political,environmental,0.00040255534572431563,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,usdm_severe_drought_pct,"FHFA House Price Growth (t-1, %)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.00039739257383520125,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,land_use_reg_index,Urban Population Share (%),Land-Use Regulatory Index (WRLURI),social,political,0.00039561185295249084,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,Public Protected Land Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.000381656004385811,True
+orsa_real_va_yoy_pct_nocovid,hdd_annual,usdm_severe_drought_pct,Heating Degree Days (HDD),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0003785070430206939,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,pm25_annual_mean,Unemployment Rate (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0003768402249790432,False
+orsa_real_va_yoy_pct_nocovid,precip_anomaly_pct,poor_air_quality_days,Precipitation Anomaly (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0003706114235154184,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,usdm_severe_drought_pct,"Natural Res. Spending (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.00035373267295653934,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,usdm_severe_drought_pct,Annual Mean Temp (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.00034926317059382037,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,precip_anomaly_pct,"State & Local Tax Burden (t-1, %)",Precipitation Anomaly (%),political,environmental,0.00034671774286834986,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,unemployment_rate_pct,Median Age (t-1),Unemployment Rate (%),social,economic,0.00034617416622164787,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,poor_air_quality_days,Urban Population Share (%),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0003333984416134296,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,drought_pdsi_mean,"Population Growth (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0003069601821665525,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,cdd_annual,"Physical Inactivity Rate (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.00030594744378587083,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,water_area_share_pct,Median Age (t-1),Water Area Share (%),social,environmental,0.00030148616116176444,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,temp_mean_f,State Population (log),Annual Mean Temp (°F),social,environmental,0.000298946331749903,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,water_area_share_pct,"Real Per-Capita Income (t-1, $)",Water Area Share (%),economic,environmental,0.00029430272352659484,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,Water Area Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.00026462078898145013,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,hdd_annual,"Adult Obesity Rate (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0002580251535982825,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,precip_anomaly_pct,Annual Mean Temp (°F),Precipitation Anomaly (%),environmental,environmental,0.0002575580837318822,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,cdd_annual,Unemployment Rate (%),Cooling Degree Days (CDD),economic,environmental,0.00024906845387621696,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,hdd_annual,Regional Price Parity: Housing (t-1),Heating Degree Days (HDD),economic,environmental,0.00024403450985449704,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,temp_mean_f,Highway VMT/Capita (t-1),Annual Mean Temp (°F),economic,environmental,0.0002403431992702694,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,hdd_annual,"Age 25–44 Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0002384260165788212,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,poor_air_quality_days,Annual Mean Temp (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.00021202731962231074,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,rtp_apportionment_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.00019927101509396877,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,temp_mean_f,Unemployment Rate (%),Annual Mean Temp (°F),economic,environmental,0.00018858787581186996,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,rtp_apportionment_real_pc_lag1,Urban Population Share (%),"RTP Trail Grants (t-1, real $/pc)",social,political,0.00018375404019025155,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,nps_usfs_land_share_pct,"State & Local Tax Burden (t-1, %)",NPS & USFS Land Share (%),political,environmental,0.00017677035023966296,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,hdd_annual,"RTP Trail Grants (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0001741932594913206,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,usdm_severe_drought_pct,"RTP Trail Grants (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0001694788272487296,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,temp_mean_f,"RTP Trail Grants (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.00016013071694363713,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,poor_air_quality_days,Regional Price Parity: Housing (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.00014740573767498558,False
+orsa_real_va_yoy_pct_nocovid,precip_anomaly_pct,log1p_wildfire_acres_burned_per_1000sqmi,Precipitation Anomaly (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,temp_anomaly_f,Water Area Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,has_ocean_or_great_lakes_coast,Regional Price Parity: All Items (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_wildfire_acres_burned_per_1000sqmi,pm25_annual_mean,Wildfire Acres Burned/1k sq mi (log),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,precip_anomaly_pct,Water Area Share (%),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,cdd_annual,Water Area Share (%),Cooling Degree Days (CDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,hdd_annual,Water Area Share (%),Heating Degree Days (HDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,pm25_annual_mean,Ocean / Great Lakes Coast,Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,temp_anomaly_f,Regional Price Parity: All Items (t-1),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,temp_mean_f,Water Area Share (%),Annual Mean Temp (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,has_ocean_or_great_lakes_coast,Highway VMT/Capita (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,has_ocean_or_great_lakes_coast,Water Area Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,pm25_annual_mean,NPS & USFS Land Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,poor_air_quality_days,NPS & USFS Land Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,NPS & USFS Land Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,usdm_severe_drought_pct,log1p_wildfire_acres_burned_per_1000sqmi,"Severe Drought Area (USDM D2–D4, %)",Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,drought_pdsi_mean,NPS & USFS Land Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,precip_anomaly_pct,NPS & USFS Land Share (%),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,water_area_share_pct,Regional Price Parity: All Items (t-1),Water Area Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,poor_air_quality_days,Ocean / Great Lakes Coast,Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,water_area_share_pct,pm25_annual_mean,Water Area Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,log1p_wildfire_acres_burned_per_1000sqmi,Ocean / Great Lakes Coast,Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,has_ocean_or_great_lakes_coast,"FHFA House Price Growth (t-1, %)",Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,cdd_annual,Ocean / Great Lakes Coast,Cooling Degree Days (CDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,hdd_annual,"FHFA House Price Growth (t-1, %)",Heating Degree Days (HDD),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,hdd_annual,Ocean / Great Lakes Coast,Heating Degree Days (HDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,cdd_annual,"FHFA House Price Growth (t-1, %)",Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,winter_temp_anomaly_f,Ocean / Great Lakes Coast,Winter Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,hdd_annual,precip_anomaly_pct,Heating Degree Days (HDD),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,temp_anomaly_f,Ocean / Great Lakes Coast,Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,temp_mean_f,Ocean / Great Lakes Coast,Annual Mean Temp (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,precip_anomaly_pct,Ocean / Great Lakes Coast,Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,water_area_share_pct,"FHFA House Price Growth (t-1, %)",Water Area Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,drought_pdsi_mean,Ocean / Great Lakes Coast,Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,fhwa_vmt_pc_lag1,Regional Price Parity: All Items (t-1),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_ocean_or_great_lakes_coast,usdm_severe_drought_pct,Ocean / Great Lakes Coast,"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,nps_usfs_land_share_pct,Regional Price Parity: All Items (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,cdd_annual,NPS & USFS Land Share (%),Cooling Degree Days (CDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,winter_temp_anomaly_f,Regional Price Parity: All Items (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,drought_pdsi_mean,pm25_annual_mean,Palmer Drought Severity Index (PDSI),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,log1p_wildfire_acres_burned_per_1000sqmi,Annual Mean Temp (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct_chg_pp,has_ocean_or_great_lakes_coast,Unemployment Rate Change (pp),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,drought_pdsi_mean,Regional Price Parity: Housing (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,usdm_severe_drought_pct,Regional Price Parity: Housing (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,has_ocean_or_great_lakes_coast,"Household Broadband Share (t-1, %)",Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,nps_usfs_land_share_pct,FAA Air Enplanements/Capita (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhfa_hpi_yoy_pct_lag1,temp_mean_f,"FHFA House Price Growth (t-1, %)",Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,nps_usfs_land_share_pct,"Household Broadband Share (t-1, %)",NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_lag1,has_ocean_or_great_lakes_coast,FAA Air Enplanements/Capita (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,temp_anomaly_f,precip_anomaly_pct,Annual Temp Anomaly (°F),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,faa_enplanements_pc_yoy_pct,has_ocean_or_great_lakes_coast,FAA Air Enplanements Growth (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,usdm_severe_drought_pct,Highway VMT/Capita (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,public_land_share_pct,Highway VMT/Capita (t-1),Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,nps_usfs_land_share_pct,Highway VMT/Capita (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,water_area_share_pct,Highway VMT/Capita (t-1),Water Area Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,fhwa_vmt_pc_lag1,precip_anomaly_pct,Highway VMT/Capita (t-1),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,winter_temp_anomaly_f,Regional Price Parity: Housing (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,temp_anomaly_f,Regional Price Parity: Housing (t-1),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,temp_anomaly_f,NPS & USFS Land Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,drought_pdsi_mean,Annual Mean Temp (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,temp_mean_f,NPS & USFS Land Share (%),Annual Mean Temp (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,has_ocean_or_great_lakes_coast,NPS & USFS Land Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,nps_usfs_land_share_pct,water_area_share_pct,NPS & USFS Land Share (%),Water Area Share (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,cdd_annual,Regional Price Parity: All Items (t-1),Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_all_items_lag1,drought_pdsi_mean,Regional Price Parity: All Items (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,fhwa_vmt_pc_lag1,Regional Price Parity: Housing (t-1),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,winter_temp_anomaly_f,Annual Mean Temp (°F),Winter Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,public_land_share_pct,Regional Price Parity: Housing (t-1),Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,temp_mean_f,Public Protected Land Share (%),Annual Mean Temp (°F),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,has_ocean_or_great_lakes_coast,Public Protected Land Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,public_land_share_pct,water_area_share_pct,Public Protected Land Share (%),Water Area Share (%),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,nps_usfs_land_share_pct,Regional Price Parity: Housing (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,temp_mean_f,hdd_annual,Annual Mean Temp (°F),Heating Degree Days (HDD),environmental,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,has_ocean_or_great_lakes_coast,Regional Price Parity: Housing (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rpp_housing_lag1,temp_mean_f,Regional Price Parity: Housing (t-1),Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,broadband_adoption_pct_lag1,water_area_share_pct,"Household Broadband Share (t-1, %)",Water Area Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,pop_growth_yoy_pct_lag1,State Population (log),"Population Growth (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,precip_anomaly_pct,Unemployment Rate (%),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,broadband_adoption_pct_lag1,"Bachelor's Degree+ (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,natural_res_exp_real_pc_lag1,Urban Population Share (%),"Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,oor_years_since_est,Urban Population Share (%),Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,has_state_oor,Urban Population Share (%),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,physical_inactivity_pct_lag1,Urban Population Share (%),"Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,wfh_share_pct_lag1,Urban Population Share (%),"Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,pm25_annual_mean,"Bachelor's Degree+ (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Bachelor's Degree+ (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,precip_anomaly_pct,"Bachelor's Degree+ (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,temp_anomaly_f,"Bachelor's Degree+ (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,temp_mean_f,"Bachelor's Degree+ (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,has_ocean_or_great_lakes_coast,"Bachelor's Degree+ (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,water_area_share_pct,"Bachelor's Degree+ (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,nps_usfs_land_share_pct,"Bachelor's Degree+ (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,fhwa_vmt_pc_lag1,"Bachelor's Degree+ (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Age 25–44 Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,rpp_housing_lag1,"Bachelor's Degree+ (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,real_pc_personal_income_lag1,"Bachelor's Degree+ (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,oor_years_since_est,"Bachelor's Degree+ (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,has_state_oor,"Bachelor's Degree+ (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pct_bachelors_plus_lag1,wfh_share_pct_lag1,"Bachelor's Degree+ (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,pm25_annual_mean,"Age 65+ Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,temp_mean_f,"Age 65+ Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,has_ocean_or_great_lakes_coast,"Age 65+ Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,water_area_share_pct,"Age 65+ Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,nps_usfs_land_share_pct,"Age 65+ Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Age 65+ Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,parks_rec_exp_real_pc_lag1,"Age 65+ Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,oor_years_since_est,"Age 65+ Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,real_pc_personal_income_lag1,Urban Population Share (%),"Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,unemployment_rate_pct,Urban Population Share (%),Unemployment Rate (%),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,rpp_all_items_lag1,Urban Population Share (%),Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,water_area_share_pct,Urban Population Share (%),Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,has_ocean_or_great_lakes_coast,"Physical Inactivity Rate (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,fhwa_vmt_pc_lag1,"Physical Inactivity Rate (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,rpp_all_items_lag1,"Physical Inactivity Rate (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,oor_years_since_est,"Physical Inactivity Rate (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,has_state_oor,"Physical Inactivity Rate (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,pm25_annual_mean,"Remote Work / WFH Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,precip_anomaly_pct,"Remote Work / WFH Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,has_ocean_or_great_lakes_coast,"Remote Work / WFH Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,water_area_share_pct,"Remote Work / WFH Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,nps_usfs_land_share_pct,"Remote Work / WFH Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,public_land_share_pct,"Remote Work / WFH Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,True
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,unemployment_rate_pct,"Remote Work / WFH Share (t-1, %)",Unemployment Rate (%),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,rtp_apportionment_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,natural_res_exp_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,parks_rec_exp_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,oor_years_since_est,"Remote Work / WFH Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,wfh_share_pct_lag1,has_state_oor,"Remote Work / WFH Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,pm25_annual_mean,Urban Population Share (%),Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,log1p_wildfire_acres_burned_per_1000sqmi,Urban Population Share (%),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,usdm_severe_drought_pct,Urban Population Share (%),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,precip_anomaly_pct,Urban Population Share (%),Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,cdd_annual,Urban Population Share (%),Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,hdd_annual,Urban Population Share (%),Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,winter_temp_anomaly_f,Urban Population Share (%),Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,temp_anomaly_f,Urban Population Share (%),Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,temp_mean_f,Urban Population Share (%),Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,urbanization_rate_pct,has_ocean_or_great_lakes_coast,Urban Population Share (%),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_65_plus_pct_lag1,has_state_oor,"Age 65+ Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,drought_pdsi_mean,"Age 25–44 Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,has_state_oor,"Adult Obesity Rate (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,has_state_oor,"Population Growth (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,has_state_oor,"Net Domestic Migration (t-1, /1k)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,pm25_annual_mean,"Population Growth (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,usdm_severe_drought_pct,"Population Growth (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,temp_mean_f,"Population Growth (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,has_ocean_or_great_lakes_coast,"Population Growth (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,water_area_share_pct,"Population Growth (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,nps_usfs_land_share_pct,"Population Growth (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,public_land_share_pct,"Population Growth (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,faa_enplanements_pc_lag1,"Population Growth (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,real_pc_personal_income_lag1,"Population Growth (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,land_use_reg_index,"Population Growth (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,natural_res_exp_real_pc_lag1,"Population Growth (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,oor_years_since_est,"Population Growth (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,wfh_share_pct_lag1,"Population Growth (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,temp_mean_f,"Age 25–44 Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,pct_bachelors_plus_lag1,"Population Growth (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,pop_growth_yoy_pct_lag1,share_age_25_44_pct_lag1,"Population Growth (t-1, %)","Age 25–44 Share (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,log1p_wildfire_acres_burned_per_1000sqmi,State Population (log),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,has_ocean_or_great_lakes_coast,State Population (log),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,nps_usfs_land_share_pct,State Population (log),NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,public_land_share_pct,State Population (log),Public Protected Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,fhwa_vmt_pc_lag1,State Population (log),Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,rpp_all_items_lag1,State Population (log),Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,real_pc_personal_income_lag1,State Population (log),"Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,natural_res_exp_real_pc_lag1,State Population (log),"Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,parks_rec_exp_real_pc_lag1,State Population (log),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,oor_years_since_est,State Population (log),Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,log1p_population,has_state_oor,State Population (log),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,oor_years_since_est,"Net Domestic Migration (t-1, /1k)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,has_ocean_or_great_lakes_coast,"Net Domestic Migration (t-1, /1k)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,net_domestic_migration_rate_lag1,precip_anomaly_pct,"Net Domestic Migration (t-1, /1k)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,share_age_25_44_pct_lag1,Median Age (t-1),"Age 25–44 Share (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,has_ocean_or_great_lakes_coast,"Age 25–44 Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,water_area_share_pct,"Age 25–44 Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,nps_usfs_land_share_pct,"Age 25–44 Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,public_land_share_pct,"Age 25–44 Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,rpp_housing_lag1,"Age 25–44 Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,rpp_all_items_lag1,"Age 25–44 Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,land_use_reg_index,"Age 25–44 Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,state_local_tax_burden_pct_lag1,"Age 25–44 Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,rtp_apportionment_real_pc_lag1,"Age 25–44 Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,parks_rec_exp_real_pc_lag1,"Age 25–44 Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,oor_years_since_est,"Age 25–44 Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,has_state_oor,"Age 25–44 Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,physical_inactivity_pct_lag1,"Age 25–44 Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,urbanization_rate_pct,"Age 25–44 Share (t-1, %)",Urban Population Share (%),social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,share_age_25_44_pct_lag1,pct_bachelors_plus_lag1,"Age 25–44 Share (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,pm25_annual_mean,Median Age (t-1),Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Median Age (t-1),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,temp_mean_f,Median Age (t-1),Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,has_ocean_or_great_lakes_coast,Median Age (t-1),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,nps_usfs_land_share_pct,Median Age (t-1),NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,rpp_housing_lag1,Median Age (t-1),Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,rpp_all_items_lag1,Median Age (t-1),Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,fhfa_hpi_yoy_pct_lag1,Median Age (t-1),"FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,land_use_reg_index,Median Age (t-1),Land-Use Regulatory Index (WRLURI),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,oor_years_since_est,Median Age (t-1),Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,has_state_oor,Median Age (t-1),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,median_age_lag1,obesity_prevalence_pct_lag1,Median Age (t-1),"Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_real_va_yoy_pct_nocovid,physical_inactivity_pct_lag1,hdd_annual,"Physical Inactivity Rate (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,oor_years_since_est,"Adult Obesity Rate (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,has_ocean_or_great_lakes_coast,Unemployment Rate (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,water_area_share_pct,"Natural Res. Spending (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,public_land_share_pct,"RTP Trail Grants (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,fhwa_vmt_pc_lag1,"RTP Trail Grants (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,land_use_reg_index,"RTP Trail Grants (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,precip_anomaly_pct,"LWCF Grants (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,has_ocean_or_great_lakes_coast,"LWCF Grants (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,water_area_share_pct,"LWCF Grants (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,nps_usfs_land_share_pct,"LWCF Grants (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,public_land_share_pct,"LWCF Grants (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,land_use_reg_index,"LWCF Grants (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,lwcf_apportionment_real_pc_lag1,rtp_apportionment_real_pc_lag1,"LWCF Grants (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,winter_temp_anomaly_f,"Natural Res. Spending (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,temp_anomaly_f,"Natural Res. Spending (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,has_ocean_or_great_lakes_coast,"Natural Res. Spending (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,public_land_share_pct,"Natural Res. Spending (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,hdd_annual,Years Since State OOR Est.,Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,fhwa_vmt_pc_lag1,"Natural Res. Spending (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,rpp_housing_lag1,"Natural Res. Spending (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,natural_res_exp_real_pc_lag1,real_pc_personal_income_lag1,"Natural Res. Spending (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,has_ocean_or_great_lakes_coast,"Parks & Rec Spending (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,public_land_share_pct,"Parks & Rec Spending (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,rpp_all_items_lag1,"Parks & Rec Spending (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,unemployment_rate_pct,"Parks & Rec Spending (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,pm25_annual_mean,Years Since State OOR Est.,Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,poor_air_quality_days,Years Since State OOR Est.,Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,log1p_wildfire_acres_burned_per_1000sqmi,Years Since State OOR Est.,Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,usdm_severe_drought_pct,Years Since State OOR Est.,"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,drought_pdsi_mean,Years Since State OOR Est.,Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,precip_anomaly_pct,Years Since State OOR Est.,Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,nps_usfs_land_share_pct,"RTP Trail Grants (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,has_ocean_or_great_lakes_coast,"RTP Trail Grants (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,rtp_apportionment_real_pc_lag1,precip_anomaly_pct,"RTP Trail Grants (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,land_use_reg_index,"State & Local Tax Burden (t-1, %)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,nps_usfs_land_share_pct,Unemployment Rate (%),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,public_land_share_pct,Unemployment Rate (%),Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,fhwa_vmt_pc_lag1,Unemployment Rate (%),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,unemployment_rate_pct,rpp_all_items_lag1,Unemployment Rate (%),Regional Price Parity: All Items (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,non_orsa_real_gdp_yoy_pct,has_ocean_or_great_lakes_coast,Non-ORSA Real GDP Growth (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,drought_pdsi_mean,"Real Per-Capita Income (t-1, $)",Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,has_ocean_or_great_lakes_coast,"Real Per-Capita Income (t-1, $)",Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,nps_usfs_land_share_pct,"Real Per-Capita Income (t-1, $)",NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,public_land_share_pct,"Real Per-Capita Income (t-1, $)",Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,fhwa_vmt_pc_lag1,"Real Per-Capita Income (t-1, $)",Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,faa_enplanements_pc_lag1,"Real Per-Capita Income (t-1, $)",FAA Air Enplanements/Capita (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,rpp_housing_lag1,"Real Per-Capita Income (t-1, $)",Regional Price Parity: Housing (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,rpp_all_items_lag1,"Real Per-Capita Income (t-1, $)",Regional Price Parity: All Items (t-1),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,real_pc_personal_income_lag1,unemployment_rate_pct,"Real Per-Capita Income (t-1, $)",Unemployment Rate (%),economic,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,log1p_wildfire_acres_burned_per_1000sqmi,Land-Use Regulatory Index (WRLURI),Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,precip_anomaly_pct,Land-Use Regulatory Index (WRLURI),Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,cdd_annual,Land-Use Regulatory Index (WRLURI),Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,temp_anomaly_f,Land-Use Regulatory Index (WRLURI),Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,temp_mean_f,Land-Use Regulatory Index (WRLURI),Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,has_ocean_or_great_lakes_coast,Land-Use Regulatory Index (WRLURI),Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,water_area_share_pct,Land-Use Regulatory Index (WRLURI),Water Area Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,nps_usfs_land_share_pct,Land-Use Regulatory Index (WRLURI),NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,public_land_share_pct,Land-Use Regulatory Index (WRLURI),Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,fhwa_vmt_pc_lag1,Land-Use Regulatory Index (WRLURI),Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,rpp_housing_lag1,Land-Use Regulatory Index (WRLURI),Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,land_use_reg_index,fhfa_hpi_yoy_pct_lag1,Land-Use Regulatory Index (WRLURI),"FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,state_local_tax_burden_pct_lag1,has_ocean_or_great_lakes_coast,"State & Local Tax Burden (t-1, %)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,cdd_annual,Years Since State OOR Est.,Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,winter_temp_anomaly_f,Years Since State OOR Est.,Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,real_pc_personal_income_lag1,"Adult Obesity Rate (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,unemployment_rate_pct_chg_pp,State Office of Outdoor Rec (OOR),Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,temp_anomaly_f,State Office of Outdoor Rec (OOR),Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,temp_mean_f,State Office of Outdoor Rec (OOR),Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,has_ocean_or_great_lakes_coast,State Office of Outdoor Rec (OOR),Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,water_area_share_pct,State Office of Outdoor Rec (OOR),Water Area Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,nps_usfs_land_share_pct,State Office of Outdoor Rec (OOR),NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,public_land_share_pct,State Office of Outdoor Rec (OOR),Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,broadband_adoption_pct_lag1,State Office of Outdoor Rec (OOR),"Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,fhwa_vmt_pc_lag1,State Office of Outdoor Rec (OOR),Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,faa_enplanements_pc_yoy_pct,State Office of Outdoor Rec (OOR),FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,faa_enplanements_pc_lag1,State Office of Outdoor Rec (OOR),FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,rpp_housing_lag1,State Office of Outdoor Rec (OOR),Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,rpp_all_items_lag1,State Office of Outdoor Rec (OOR),Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,fhfa_hpi_yoy_pct_lag1,State Office of Outdoor Rec (OOR),"FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,unemployment_rate_pct,State Office of Outdoor Rec (OOR),Unemployment Rate (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,temp_anomaly_f,Years Since State OOR Est.,Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,non_orsa_real_gdp_yoy_pct,State Office of Outdoor Rec (OOR),Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,real_pc_personal_income_lag1,State Office of Outdoor Rec (OOR),"Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,land_use_reg_index,State Office of Outdoor Rec (OOR),Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,state_local_tax_burden_pct_lag1,State Office of Outdoor Rec (OOR),"State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,rtp_apportionment_real_pc_lag1,State Office of Outdoor Rec (OOR),"RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,lwcf_apportionment_real_pc_lag1,State Office of Outdoor Rec (OOR),"LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,natural_res_exp_real_pc_lag1,State Office of Outdoor Rec (OOR),"Natural Res. Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,parks_rec_exp_real_pc_lag1,State Office of Outdoor Rec (OOR),"Parks & Rec Spending (t-1, real $/pc)",political,political,0.0,True
+orsa_real_va_yoy_pct_nocovid,has_state_oor,oor_years_since_est,State Office of Outdoor Rec (OOR),Years Since State OOR Est.,political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Adult Obesity Rate (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,has_ocean_or_great_lakes_coast,"Adult Obesity Rate (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,water_area_share_pct,"Adult Obesity Rate (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,obesity_prevalence_pct_lag1,fhwa_vmt_pc_lag1,"Adult Obesity Rate (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,winter_temp_anomaly_f,State Office of Outdoor Rec (OOR),Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,hdd_annual,State Office of Outdoor Rec (OOR),Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,cdd_annual,State Office of Outdoor Rec (OOR),Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,precip_anomaly_pct,State Office of Outdoor Rec (OOR),Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,temp_mean_f,Years Since State OOR Est.,Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,has_ocean_or_great_lakes_coast,Years Since State OOR Est.,Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,water_area_share_pct,Years Since State OOR Est.,Water Area Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,nps_usfs_land_share_pct,Years Since State OOR Est.,NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,public_land_share_pct,Years Since State OOR Est.,Public Protected Land Share (%),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,broadband_adoption_pct_lag1,Years Since State OOR Est.,"Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,fhwa_vmt_pc_lag1,Years Since State OOR Est.,Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,faa_enplanements_pc_yoy_pct,Years Since State OOR Est.,FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,faa_enplanements_pc_lag1,Years Since State OOR Est.,FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,rpp_housing_lag1,Years Since State OOR Est.,Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,rpp_all_items_lag1,Years Since State OOR Est.,Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,fhfa_hpi_yoy_pct_lag1,Years Since State OOR Est.,"FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,unemployment_rate_pct_chg_pp,Years Since State OOR Est.,Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,unemployment_rate_pct,Years Since State OOR Est.,Unemployment Rate (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,non_orsa_real_gdp_yoy_pct,Years Since State OOR Est.,Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,real_pc_personal_income_lag1,Years Since State OOR Est.,"Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,land_use_reg_index,Years Since State OOR Est.,Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,state_local_tax_burden_pct_lag1,Years Since State OOR Est.,"State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,rtp_apportionment_real_pc_lag1,Years Since State OOR Est.,"RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,lwcf_apportionment_real_pc_lag1,Years Since State OOR Est.,"LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,natural_res_exp_real_pc_lag1,Years Since State OOR Est.,"Natural Res. Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,oor_years_since_est,parks_rec_exp_real_pc_lag1,Years Since State OOR Est.,"Parks & Rec Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,pm25_annual_mean,State Office of Outdoor Rec (OOR),Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,poor_air_quality_days,State Office of Outdoor Rec (OOR),Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,log1p_wildfire_acres_burned_per_1000sqmi,State Office of Outdoor Rec (OOR),Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,usdm_severe_drought_pct,State Office of Outdoor Rec (OOR),"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,has_state_oor,drought_pdsi_mean,State Office of Outdoor Rec (OOR),Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_real_va_yoy_pct_nocovid,parks_rec_exp_real_pc_lag1,lwcf_apportionment_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","LWCF Grants (t-1, real $/pc)",political,political,0.0,False

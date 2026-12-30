@@ -1,0 +1,375 @@
+{
+  "best_tree_by_spec": {
+    "orsa_real_va_yoy_pct": "catboost",
+    "orsa_real_va_yoy_pct_nocovid": "xgboost",
+    "orsa_gdp_share_chg_pp": "catboost",
+    "orsa_emp_yoy_pct": "catboost",
+    "orsa_real_comp_per_worker_yoy_pct": "xgboost",
+    "orsa_real_va_pc": "xgboost",
+    "orsa_gdp_share_pct": "lightgbm",
+    "orsa_conv_real_va_yoy_pct": "xgboost",
+    "orsa_supp_real_va_yoy_pct": "catboost"
+  },
+  "params": {
+    "orsa_real_va_yoy_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.015389079413302616,
+        "l1_ratio": 0.8949309150747536
+      },
+      "random_forest": {
+        "n_estimators": 400,
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "max_features": 0.546554863590707
+      },
+      "xgboost": {
+        "n_estimators": 200,
+        "learning_rate": 0.09682465040337793,
+        "max_depth": 4,
+        "min_child_weight": 5.448981301447108,
+        "subsample": 0.7980630048827461,
+        "colsample_bytree": 0.8492765233735967,
+        "reg_alpha": 0.020786344834986994,
+        "reg_lambda": 12.948708643564233
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.025696654111121542,
+        "num_leaves": 8,
+        "min_child_samples": 10,
+        "subsample": 0.7111091298775883,
+        "colsample_bytree": 0.6349451942461989,
+        "reg_alpha": 0.14005230210831301,
+        "reg_lambda": 15.804264816651184
+      },
+      "catboost": {
+        "iterations": 500,
+        "learning_rate": 0.08991019430313058,
+        "depth": 3,
+        "l2_leaf_reg": 5.638923890443864,
+        "subsample": 0.7031965660617303
+      }
+    },
+    "orsa_real_va_yoy_pct_nocovid": {
+      "elastic_net_fe": {
+        "alpha": 0.03148911647956861,
+        "l1_ratio": 0.9056428757689244
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 9,
+        "max_features": 0.6056937753654447
+      },
+      "xgboost": {
+        "n_estimators": 350,
+        "learning_rate": 0.014156289736229781,
+        "max_depth": 4,
+        "min_child_weight": 28.81164256785095,
+        "subsample": 0.8880992603707382,
+        "colsample_bytree": 0.800389398105062,
+        "reg_alpha": 0.272852542904854,
+        "reg_lambda": 8.851630311619044
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 200,
+        "learning_rate": 0.04091220574443785,
+        "num_leaves": 5,
+        "min_child_samples": 19,
+        "subsample": 0.7099085529881075,
+        "colsample_bytree": 0.6824279936868144,
+        "reg_alpha": 2.2673986523780396,
+        "reg_lambda": 1.0919676461591488
+      },
+      "catboost": {
+        "iterations": 400,
+        "learning_rate": 0.03562310596255333,
+        "depth": 4,
+        "l2_leaf_reg": 18.451956722966916,
+        "subsample": 0.7753072615742035
+      }
+    },
+    "orsa_gdp_share_chg_pp": {
+      "elastic_net_fe": {
+        "alpha": 0.013132044637317632,
+        "l1_ratio": 0.41867562761871413
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "max_features": 0.44338924960885906
+      },
+      "xgboost": {
+        "n_estimators": 200,
+        "learning_rate": 0.06273482284225394,
+        "max_depth": 4,
+        "min_child_weight": 24.9193241146049,
+        "subsample": 0.7737067207544417,
+        "colsample_bytree": 0.5527965016973019,
+        "reg_alpha": 1.6107974160149963,
+        "reg_lambda": 2.4494223708457197
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.012260057359187526,
+        "num_leaves": 6,
+        "min_child_samples": 11,
+        "subsample": 0.6975990992289793,
+        "colsample_bytree": 0.6554709158757928,
+        "reg_alpha": 0.06516990611177176,
+        "reg_lambda": 12.792934427967126
+      },
+      "catboost": {
+        "iterations": 400,
+        "learning_rate": 0.06312452148583626,
+        "depth": 3,
+        "l2_leaf_reg": 8.921719732712205,
+        "subsample": 0.8088353410074963
+      }
+    },
+    "orsa_emp_yoy_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.002670412764362365,
+        "l1_ratio": 0.8936220076173236
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 9,
+        "max_features": 0.6056937753654447
+      },
+      "xgboost": {
+        "n_estimators": 250,
+        "learning_rate": 0.09115232896296069,
+        "max_depth": 3,
+        "min_child_weight": 23.544330194327884,
+        "subsample": 0.6141467730300735,
+        "colsample_bytree": 0.5821520200274707,
+        "reg_alpha": 0.142997603128425,
+        "reg_lambda": 4.678933680691411
+      },
+      "lightgbm": {
+        "max_depth": 4,
+        "n_estimators": 100,
+        "learning_rate": 0.09330606024425668,
+        "num_leaves": 13,
+        "min_child_samples": 16,
+        "subsample": 0.6545474901621302,
+        "colsample_bytree": 0.5733618039413735,
+        "reg_alpha": 0.08179499475211674,
+        "reg_lambda": 3.8950715631381185
+      },
+      "catboost": {
+        "iterations": 400,
+        "learning_rate": 0.05813459704395204,
+        "depth": 3,
+        "l2_leaf_reg": 8.85251857142,
+        "subsample": 0.7852363418979063
+      }
+    },
+    "orsa_real_comp_per_worker_yoy_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.015389079413302616,
+        "l1_ratio": 0.8949309150747536
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "max_features": 0.44338924960885906
+      },
+      "xgboost": {
+        "n_estimators": 350,
+        "learning_rate": 0.029392637774329614,
+        "max_depth": 4,
+        "min_child_weight": 10.616223512852445,
+        "subsample": 0.7736417991827319,
+        "colsample_bytree": 0.5359844202305059,
+        "reg_alpha": 0.01988959020488251,
+        "reg_lambda": 1.031413447536427
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 450,
+        "learning_rate": 0.028488006231488693,
+        "num_leaves": 8,
+        "min_child_samples": 10,
+        "subsample": 0.7111091298775883,
+        "colsample_bytree": 0.6328025228141511,
+        "reg_alpha": 0.07054462112712749,
+        "reg_lambda": 15.08644432130199
+      },
+      "catboost": {
+        "iterations": 250,
+        "learning_rate": 0.07040713530842212,
+        "depth": 4,
+        "l2_leaf_reg": 4.1399719277448,
+        "subsample": 0.6585344337160239
+      }
+    },
+    "orsa_real_va_pc": {
+      "elastic_net_fe": {
+        "alpha": 0.847180141881998,
+        "l1_ratio": 0.5887926357773329
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 9,
+        "max_features": 0.6056937753654447
+      },
+      "xgboost": {
+        "n_estimators": 350,
+        "learning_rate": 0.043699054291674096,
+        "max_depth": 2,
+        "min_child_weight": 13.775847428862116,
+        "subsample": 0.785184619717748,
+        "colsample_bytree": 0.5470266122377457,
+        "reg_alpha": 8.731318029789051,
+        "reg_lambda": 1.3214455498388462
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.05395030966670229,
+        "num_leaves": 11,
+        "min_child_samples": 14,
+        "subsample": 0.6467983561008608,
+        "colsample_bytree": 0.5232334448672797,
+        "reg_alpha": 3.9676050770529874,
+        "reg_lambda": 5.251052718372139
+      },
+      "catboost": {
+        "iterations": 250,
+        "learning_rate": 0.038665472437163444,
+        "depth": 3,
+        "l2_leaf_reg": 3.8383010501380115,
+        "subsample": 0.621289982782373
+      }
+    },
+    "orsa_gdp_share_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.09630110882728979,
+        "l1_ratio": 0.21594320777308604
+      },
+      "random_forest": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 8,
+        "max_features": 0.420130076047006
+      },
+      "xgboost": {
+        "n_estimators": 450,
+        "learning_rate": 0.08254420044461724,
+        "max_depth": 2,
+        "min_child_weight": 17.705666861528886,
+        "subsample": 0.8315862127959133,
+        "colsample_bytree": 0.5713152343532498,
+        "reg_alpha": 0.05521648191849253,
+        "reg_lambda": 1.0196958908279197
+      },
+      "lightgbm": {
+        "max_depth": 2,
+        "n_estimators": 450,
+        "learning_rate": 0.06214670865541163,
+        "num_leaves": 14,
+        "min_child_samples": 37,
+        "subsample": 0.6593927569023288,
+        "colsample_bytree": 0.5166217011894946,
+        "reg_alpha": 0.01951401177346849,
+        "reg_lambda": 24.412625427190914
+      },
+      "catboost": {
+        "iterations": 350,
+        "learning_rate": 0.0856626295282865,
+        "depth": 3,
+        "l2_leaf_reg": 11.110210367763791,
+        "subsample": 0.8206914425418579
+      }
+    },
+    "orsa_conv_real_va_yoy_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.04058860069169447,
+        "l1_ratio": 0.9469428352353082
+      },
+      "random_forest": {
+        "n_estimators": 350,
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "max_features": 0.7703740759876408
+      },
+      "xgboost": {
+        "n_estimators": 200,
+        "learning_rate": 0.07660736602830559,
+        "max_depth": 4,
+        "min_child_weight": 8.85912305254437,
+        "subsample": 0.8181566511795265,
+        "colsample_bytree": 0.6535157112674503,
+        "reg_alpha": 0.03088261501237203,
+        "reg_lambda": 15.793758152023756
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.05142191652493439,
+        "num_leaves": 9,
+        "min_child_samples": 16,
+        "subsample": 0.7167177655785911,
+        "colsample_bytree": 0.5452306244827186,
+        "reg_alpha": 4.011461852918635,
+        "reg_lambda": 8.82001667774571
+      },
+      "catboost": {
+        "iterations": 500,
+        "learning_rate": 0.09789420083956774,
+        "depth": 4,
+        "l2_leaf_reg": 8.247800617333851,
+        "subsample": 0.6197798350057862
+      }
+    },
+    "orsa_supp_real_va_yoy_pct": {
+      "elastic_net_fe": {
+        "alpha": 0.011629095468594764,
+        "l1_ratio": 0.8128369919908357
+      },
+      "random_forest": {
+        "n_estimators": 350,
+        "max_depth": 4,
+        "min_samples_leaf": 5,
+        "max_features": 0.48739118664477254
+      },
+      "xgboost": {
+        "n_estimators": 100,
+        "learning_rate": 0.03761896043737063,
+        "max_depth": 4,
+        "min_child_weight": 5.367616191315775,
+        "subsample": 0.7514791023635692,
+        "colsample_bytree": 0.6594736296684705,
+        "reg_alpha": 0.020393291245005617,
+        "reg_lambda": 1.5026093077860228
+      },
+      "lightgbm": {
+        "max_depth": 3,
+        "n_estimators": 500,
+        "learning_rate": 0.02506820001238135,
+        "num_leaves": 6,
+        "min_child_samples": 15,
+        "subsample": 0.7558857378454399,
+        "colsample_bytree": 0.6147727403134948,
+        "reg_alpha": 0.21164428764549745,
+        "reg_lambda": 14.76506554563781
+      },
+      "catboost": {
+        "iterations": 500,
+        "learning_rate": 0.05702579944682833,
+        "depth": 4,
+        "l2_leaf_reg": 22.809351397035552,
+        "subsample": 0.6914853459779025
+      }
+    }
+  }
+}

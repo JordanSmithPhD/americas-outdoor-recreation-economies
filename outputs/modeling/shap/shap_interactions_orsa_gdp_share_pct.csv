@@ -1,0 +1,991 @@
+spec_key,feature_1,feature_2,label_1,label_2,domain_1,domain_2,mean_abs_interaction,is_theoretical_pair
+orsa_gdp_share_pct,log1p_population,nps_usfs_land_share_pct,State Population (log),NPS & USFS Land Share (%),social,environmental,0.07021957663437806,False
+orsa_gdp_share_pct,urbanization_rate_pct,public_land_share_pct,Urban Population Share (%),Public Protected Land Share (%),social,environmental,0.03331768227903679,False
+orsa_gdp_share_pct,unemployment_rate_pct,public_land_share_pct,Unemployment Rate (%),Public Protected Land Share (%),economic,environmental,0.021805930222912336,False
+orsa_gdp_share_pct,log1p_population,physical_inactivity_pct_lag1,State Population (log),"Physical Inactivity Rate (t-1, %)",social,social,0.02156921841336975,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,pm25_annual_mean,NPS & USFS Land Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.020869086430566574,False
+orsa_gdp_share_pct,public_land_share_pct,poor_air_quality_days,Public Protected Land Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.019737301592584026,False
+orsa_gdp_share_pct,public_land_share_pct,cdd_annual,Public Protected Land Share (%),Cooling Degree Days (CDD),environmental,environmental,0.014940341772675805,False
+orsa_gdp_share_pct,log1p_population,net_domestic_migration_rate_lag1,State Population (log),"Net Domestic Migration (t-1, /1k)",social,social,0.013306664367977127,False
+orsa_gdp_share_pct,median_age_lag1,unemployment_rate_pct,Median Age (t-1),Unemployment Rate (%),social,economic,0.011244261645599482,False
+orsa_gdp_share_pct,log1p_population,obesity_prevalence_pct_lag1,State Population (log),"Adult Obesity Rate (t-1, %)",social,social,0.011152238173108812,False
+orsa_gdp_share_pct,log1p_population,public_land_share_pct,State Population (log),Public Protected Land Share (%),social,environmental,0.010855897953950013,False
+orsa_gdp_share_pct,public_land_share_pct,nps_usfs_land_share_pct,Public Protected Land Share (%),NPS & USFS Land Share (%),environmental,environmental,0.009861489924686375,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,unemployment_rate_pct,"Age 65+ Share (t-1, %)",Unemployment Rate (%),social,economic,0.0077749712335892064,False
+orsa_gdp_share_pct,public_land_share_pct,pm25_annual_mean,Public Protected Land Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.007626412507084156,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,rpp_all_items_lag1,"Real Per-Capita Income (t-1, $)",Regional Price Parity: All Items (t-1),economic,economic,0.006643276433872985,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,real_pc_personal_income_lag1,"Remote Work / WFH Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.006022424013071173,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,cdd_annual,NPS & USFS Land Share (%),Cooling Degree Days (CDD),environmental,environmental,0.006018362341234394,False
+orsa_gdp_share_pct,land_use_reg_index,public_land_share_pct,Land-Use Regulatory Index (WRLURI),Public Protected Land Share (%),political,environmental,0.00591745329370994,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,nps_usfs_land_share_pct,"Natural Res. Spending (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.005863847206967452,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,unemployment_rate_pct,"Real Per-Capita Income (t-1, $)",Unemployment Rate (%),economic,economic,0.0056354402387710665,False
+orsa_gdp_share_pct,public_land_share_pct,hdd_annual,Public Protected Land Share (%),Heating Degree Days (HDD),environmental,environmental,0.005388061348520327,False
+orsa_gdp_share_pct,urbanization_rate_pct,nps_usfs_land_share_pct,Urban Population Share (%),NPS & USFS Land Share (%),social,environmental,0.00527236397442208,False
+orsa_gdp_share_pct,land_use_reg_index,unemployment_rate_pct,Land-Use Regulatory Index (WRLURI),Unemployment Rate (%),political,economic,0.005052159348675467,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,land_use_reg_index,"Population Growth (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.004905785983330261,False
+orsa_gdp_share_pct,land_use_reg_index,cdd_annual,Land-Use Regulatory Index (WRLURI),Cooling Degree Days (CDD),political,environmental,0.004623215587563324,False
+orsa_gdp_share_pct,log1p_population,unemployment_rate_pct,State Population (log),Unemployment Rate (%),social,economic,0.004589665918129729,False
+orsa_gdp_share_pct,median_age_lag1,temp_mean_f,Median Age (t-1),Annual Mean Temp (°F),social,environmental,0.004495271307267562,False
+orsa_gdp_share_pct,land_use_reg_index,pm25_annual_mean,Land-Use Regulatory Index (WRLURI),Annual Mean PM2.5 (µg/m³),political,environmental,0.004435016896631957,False
+orsa_gdp_share_pct,log1p_population,land_use_reg_index,State Population (log),Land-Use Regulatory Index (WRLURI),social,political,0.004351295139916253,False
+orsa_gdp_share_pct,rpp_housing_lag1,cdd_annual,Regional Price Parity: Housing (t-1),Cooling Degree Days (CDD),economic,environmental,0.004340390907980784,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,nps_usfs_land_share_pct,Highway VMT/Capita (t-1),NPS & USFS Land Share (%),economic,environmental,0.004327816685240139,False
+orsa_gdp_share_pct,water_area_share_pct,temp_mean_f,Water Area Share (%),Annual Mean Temp (°F),environmental,environmental,0.00418989726530275,False
+orsa_gdp_share_pct,public_land_share_pct,temp_mean_f,Public Protected Land Share (%),Annual Mean Temp (°F),environmental,environmental,0.0041600811257354155,False
+orsa_gdp_share_pct,log1p_population,rpp_all_items_lag1,State Population (log),Regional Price Parity: All Items (t-1),social,economic,0.004115527300956827,False
+orsa_gdp_share_pct,log1p_population,state_local_tax_burden_pct_lag1,State Population (log),"State & Local Tax Burden (t-1, %)",social,political,0.0039034250464203045,False
+orsa_gdp_share_pct,log1p_population,pop_growth_yoy_pct_lag1,State Population (log),"Population Growth (t-1, %)",social,social,0.0038132982119482546,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,hdd_annual,NPS & USFS Land Share (%),Heating Degree Days (HDD),environmental,environmental,0.003752309868276863,False
+orsa_gdp_share_pct,median_age_lag1,faa_enplanements_pc_lag1,Median Age (t-1),FAA Air Enplanements/Capita (t-1),social,economic,0.0036458034587759022,False
+orsa_gdp_share_pct,land_use_reg_index,real_pc_personal_income_lag1,Land-Use Regulatory Index (WRLURI),"Real Per-Capita Income (t-1, $)",political,economic,0.003639323563555585,False
+orsa_gdp_share_pct,temp_anomaly_f,hdd_annual,Annual Temp Anomaly (°F),Heating Degree Days (HDD),environmental,environmental,0.0035472827247071416,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,fhwa_vmt_pc_lag1,FAA Air Enplanements/Capita (t-1),Highway VMT/Capita (t-1),economic,economic,0.003007708167967835,False
+orsa_gdp_share_pct,land_use_reg_index,rpp_housing_lag1,Land-Use Regulatory Index (WRLURI),Regional Price Parity: Housing (t-1),political,economic,0.002933302408200198,False
+orsa_gdp_share_pct,urbanization_rate_pct,rpp_housing_lag1,Urban Population Share (%),Regional Price Parity: Housing (t-1),social,economic,0.0029279813282821823,False
+orsa_gdp_share_pct,rpp_all_items_lag1,public_land_share_pct,Regional Price Parity: All Items (t-1),Public Protected Land Share (%),economic,environmental,0.0028589411828978378,False
+orsa_gdp_share_pct,log1p_population,cdd_annual,State Population (log),Cooling Degree Days (CDD),social,environmental,0.0028424371363954186,False
+orsa_gdp_share_pct,temp_mean_f,temp_anomaly_f,Annual Mean Temp (°F),Annual Temp Anomaly (°F),environmental,environmental,0.0028248109042613616,False
+orsa_gdp_share_pct,unemployment_rate_pct,water_area_share_pct,Unemployment Rate (%),Water Area Share (%),economic,environmental,0.002805858068209314,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,land_use_reg_index,"Adult Obesity Rate (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0027444991785805757,False
+orsa_gdp_share_pct,urbanization_rate_pct,land_use_reg_index,Urban Population Share (%),Land-Use Regulatory Index (WRLURI),social,political,0.0026576821060869792,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,broadband_adoption_pct_lag1,"Real Per-Capita Income (t-1, $)","Household Broadband Share (t-1, %)",economic,economic,0.0024963404412838767,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,temp_mean_f,FAA Air Enplanements/Capita (t-1),Annual Mean Temp (°F),economic,environmental,0.0024452680868736376,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,cdd_annual,FAA Air Enplanements/Capita (t-1),Cooling Degree Days (CDD),economic,environmental,0.0024412419715199776,False
+orsa_gdp_share_pct,rpp_all_items_lag1,cdd_annual,Regional Price Parity: All Items (t-1),Cooling Degree Days (CDD),economic,environmental,0.002436028651783066,False
+orsa_gdp_share_pct,urbanization_rate_pct,fhfa_hpi_yoy_pct_lag1,Urban Population Share (%),"FHFA House Price Growth (t-1, %)",social,economic,0.002408850084568088,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,public_land_share_pct,"Adult Obesity Rate (t-1, %)",Public Protected Land Share (%),social,environmental,0.0023783021370077304,False
+orsa_gdp_share_pct,urbanization_rate_pct,wfh_share_pct_lag1,Urban Population Share (%),"Remote Work / WFH Share (t-1, %)",social,social,0.002340974598988244,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,public_land_share_pct,FAA Air Enplanements/Capita (t-1),Public Protected Land Share (%),economic,environmental,0.0023096641763061224,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,water_area_share_pct,NPS & USFS Land Share (%),Water Area Share (%),environmental,environmental,0.002304476316935393,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,land_use_reg_index,"Remote Work / WFH Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0022910643844958637,False
+orsa_gdp_share_pct,log1p_population,urbanization_rate_pct,State Population (log),Urban Population Share (%),social,social,0.002279750757977848,False
+orsa_gdp_share_pct,unemployment_rate_pct,temp_mean_f,Unemployment Rate (%),Annual Mean Temp (°F),economic,environmental,0.002279445970105678,False
+orsa_gdp_share_pct,urbanization_rate_pct,obesity_prevalence_pct_lag1,Urban Population Share (%),"Adult Obesity Rate (t-1, %)",social,social,0.002262894775506852,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,fhfa_hpi_yoy_pct_lag1,"Real Per-Capita Income (t-1, $)","FHFA House Price Growth (t-1, %)",economic,economic,0.0022547625548577704,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,unemployment_rate_pct,"Bachelor's Degree+ (t-1, %)",Unemployment Rate (%),social,economic,0.002233560803504099,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,drought_pdsi_mean,"Adult Obesity Rate (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0022133045218442546,False
+orsa_gdp_share_pct,hdd_annual,cdd_annual,Heating Degree Days (HDD),Cooling Degree Days (CDD),environmental,environmental,0.002173446141666347,False
+orsa_gdp_share_pct,temp_mean_f,cdd_annual,Annual Mean Temp (°F),Cooling Degree Days (CDD),environmental,environmental,0.0021345317930431848,False
+orsa_gdp_share_pct,unemployment_rate_pct,faa_enplanements_pc_yoy_pct,Unemployment Rate (%),FAA Air Enplanements Growth (%),economic,economic,0.0020925448932800016,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,temp_mean_f,"Remote Work / WFH Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0020647962783026156,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,nps_usfs_land_share_pct,FAA Air Enplanements Growth (%),NPS & USFS Land Share (%),economic,environmental,0.0019940627922340136,False
+orsa_gdp_share_pct,median_age_lag1,public_land_share_pct,Median Age (t-1),Public Protected Land Share (%),social,environmental,0.0019937203895365905,False
+orsa_gdp_share_pct,temp_anomaly_f,cdd_annual,Annual Temp Anomaly (°F),Cooling Degree Days (CDD),environmental,environmental,0.001992298674406323,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,unemployment_rate_pct,"Adult Obesity Rate (t-1, %)",Unemployment Rate (%),social,economic,0.0019816315950225835,False
+orsa_gdp_share_pct,rpp_all_items_lag1,water_area_share_pct,Regional Price Parity: All Items (t-1),Water Area Share (%),economic,environmental,0.0019761288745368836,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,water_area_share_pct,"Real Per-Capita Income (t-1, $)",Water Area Share (%),economic,environmental,0.0019756360050182014,False
+orsa_gdp_share_pct,urbanization_rate_pct,hdd_annual,Urban Population Share (%),Heating Degree Days (HDD),social,environmental,0.0019737988571778544,False
+orsa_gdp_share_pct,land_use_reg_index,winter_temp_anomaly_f,Land-Use Regulatory Index (WRLURI),Winter Temp Anomaly (°F),political,environmental,0.0019433295481809053,False
+orsa_gdp_share_pct,log1p_population,non_orsa_real_gdp_yoy_pct,State Population (log),Non-ORSA Real GDP Growth (%),social,economic,0.0019316432927836752,False
+orsa_gdp_share_pct,temp_mean_f,hdd_annual,Annual Mean Temp (°F),Heating Degree Days (HDD),environmental,environmental,0.0018794114362907046,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,real_pc_personal_income_lag1,"Parks & Rec Spending (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0018736844087565156,False
+orsa_gdp_share_pct,unemployment_rate_pct,rpp_all_items_lag1,Unemployment Rate (%),Regional Price Parity: All Items (t-1),economic,economic,0.001863905783463533,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,median_age_lag1,"Population Growth (t-1, %)",Median Age (t-1),social,social,0.0018292214397923423,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,real_pc_personal_income_lag1,"Adult Obesity Rate (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.001801944654179498,False
+orsa_gdp_share_pct,unemployment_rate_pct,cdd_annual,Unemployment Rate (%),Cooling Degree Days (CDD),economic,environmental,0.0017863846685744473,False
+orsa_gdp_share_pct,land_use_reg_index,fhfa_hpi_yoy_pct_lag1,Land-Use Regulatory Index (WRLURI),"FHFA House Price Growth (t-1, %)",political,economic,0.0017805469288851184,False
+orsa_gdp_share_pct,temp_mean_f,pm25_annual_mean,Annual Mean Temp (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0017536538349524884,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0016788891271436017,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,rtp_apportionment_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0016734092212461321,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,rpp_all_items_lag1,"RTP Trail Grants (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0016458145837511956,False
+orsa_gdp_share_pct,unemployment_rate_pct,unemployment_rate_pct_chg_pp,Unemployment Rate (%),Unemployment Rate Change (pp),economic,economic,0.001643692972536115,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,water_area_share_pct,FAA Air Enplanements Growth (%),Water Area Share (%),economic,environmental,0.001642074933282549,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,broadband_adoption_pct_lag1,"Population Growth (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0016298674388824474,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,has_ocean_or_great_lakes_coast,"Real Per-Capita Income (t-1, $)",Ocean / Great Lakes Coast,economic,environmental,0.0016210903477489418,False
+orsa_gdp_share_pct,land_use_reg_index,temp_anomaly_f,Land-Use Regulatory Index (WRLURI),Annual Temp Anomaly (°F),political,environmental,0.0016133982881813738,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,public_land_share_pct,"Physical Inactivity Rate (t-1, %)",Public Protected Land Share (%),social,environmental,0.001600621709683184,False
+orsa_gdp_share_pct,log1p_population,temp_mean_f,State Population (log),Annual Mean Temp (°F),social,environmental,0.0015968746885828098,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,lwcf_apportionment_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.001595080523869722,False
+orsa_gdp_share_pct,rpp_housing_lag1,hdd_annual,Regional Price Parity: Housing (t-1),Heating Degree Days (HDD),economic,environmental,0.001583546934078302,False
+orsa_gdp_share_pct,urbanization_rate_pct,temp_mean_f,Urban Population Share (%),Annual Mean Temp (°F),social,environmental,0.001563136833001045,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,cdd_annual,"Adult Obesity Rate (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0015419105101319986,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,faa_enplanements_pc_yoy_pct,"Remote Work / WFH Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0015374646430766474,False
+orsa_gdp_share_pct,unemployment_rate_pct,nps_usfs_land_share_pct,Unemployment Rate (%),NPS & USFS Land Share (%),economic,environmental,0.0015261334262611568,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,faa_enplanements_pc_yoy_pct,Unemployment Rate Change (pp),FAA Air Enplanements Growth (%),economic,economic,0.0014896836749101272,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,rpp_all_items_lag1,Non-ORSA Real GDP Growth (%),Regional Price Parity: All Items (t-1),economic,economic,0.001486244284870303,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,share_age_25_44_pct_lag1,"Population Growth (t-1, %)","Age 25–44 Share (t-1, %)",social,social,0.0014810816530038994,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,land_use_reg_index,"LWCF Grants (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.001480282029025548,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"LWCF Grants (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.001464253820330342,False
+orsa_gdp_share_pct,urbanization_rate_pct,rtp_apportionment_real_pc_lag1,Urban Population Share (%),"RTP Trail Grants (t-1, real $/pc)",social,political,0.0014490244408695123,False
+orsa_gdp_share_pct,log1p_population,faa_enplanements_pc_yoy_pct,State Population (log),FAA Air Enplanements Growth (%),social,economic,0.0014250956645042768,False
+orsa_gdp_share_pct,unemployment_rate_pct,winter_temp_anomaly_f,Unemployment Rate (%),Winter Temp Anomaly (°F),economic,environmental,0.0014239207480716068,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,unemployment_rate_pct,"Physical Inactivity Rate (t-1, %)",Unemployment Rate (%),social,economic,0.0014080997522623242,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,lwcf_apportionment_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.001369895975352431,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,water_area_share_pct,"Physical Inactivity Rate (t-1, %)",Water Area Share (%),social,environmental,0.0013658103583023822,False
+orsa_gdp_share_pct,median_age_lag1,water_area_share_pct,Median Age (t-1),Water Area Share (%),social,environmental,0.0013607513119412616,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,pm25_annual_mean,Highway VMT/Capita (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.00134937305905691,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,unemployment_rate_pct,"RTP Trail Grants (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.001346140993454462,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,public_land_share_pct,FAA Air Enplanements Growth (%),Public Protected Land Share (%),economic,environmental,0.0013002938482272479,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,faa_enplanements_pc_yoy_pct,FAA Air Enplanements/Capita (t-1),FAA Air Enplanements Growth (%),economic,economic,0.0012909747797651239,False
+orsa_gdp_share_pct,log1p_population,wfh_share_pct_lag1,State Population (log),"Remote Work / WFH Share (t-1, %)",social,social,0.0012899016518174377,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,has_ocean_or_great_lakes_coast,"Bachelor's Degree+ (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0012874881451275103,False
+orsa_gdp_share_pct,urbanization_rate_pct,cdd_annual,Urban Population Share (%),Cooling Degree Days (CDD),social,environmental,0.0012772324943009742,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,temp_mean_f,FAA Air Enplanements Growth (%),Annual Mean Temp (°F),economic,environmental,0.0012760535871358823,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,faa_enplanements_pc_lag1,"Population Growth (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.001267684473290767,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,rpp_housing_lag1,"Adult Obesity Rate (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0012670110027136483,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,real_pc_personal_income_lag1,"RTP Trail Grants (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0012653950644041724,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,rpp_housing_lag1,"Physical Inactivity Rate (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0012220104812204547,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,obesity_prevalence_pct_lag1,"Age 25–44 Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0012169638994007212,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,unemployment_rate_pct,"Parks & Rec Spending (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.001194205735021513,False
+orsa_gdp_share_pct,urbanization_rate_pct,pm25_annual_mean,Urban Population Share (%),Annual Mean PM2.5 (µg/m³),social,environmental,0.0011756284704817026,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,pm25_annual_mean,FAA Air Enplanements Growth (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0011726338304003715,False
+orsa_gdp_share_pct,temp_anomaly_f,winter_temp_anomaly_f,Annual Temp Anomaly (°F),Winter Temp Anomaly (°F),environmental,environmental,0.0011714799320794408,False
+orsa_gdp_share_pct,log1p_population,faa_enplanements_pc_lag1,State Population (log),FAA Air Enplanements/Capita (t-1),social,economic,0.0011713992473522086,False
+orsa_gdp_share_pct,land_use_reg_index,hdd_annual,Land-Use Regulatory Index (WRLURI),Heating Degree Days (HDD),political,environmental,0.001167627209026984,False
+orsa_gdp_share_pct,unemployment_rate_pct,hdd_annual,Unemployment Rate (%),Heating Degree Days (HDD),economic,environmental,0.0011637647003129336,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,cdd_annual,"Bachelor's Degree+ (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0011379424745358543,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,temp_anomaly_f,FAA Air Enplanements Growth (%),Annual Temp Anomaly (°F),economic,environmental,0.0011308837955390618,False
+orsa_gdp_share_pct,land_use_reg_index,broadband_adoption_pct_lag1,Land-Use Regulatory Index (WRLURI),"Household Broadband Share (t-1, %)",political,economic,0.0011276844376263693,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,land_use_reg_index,"Bachelor's Degree+ (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0011264693020929144,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,unemployment_rate_pct,"Remote Work / WFH Share (t-1, %)",Unemployment Rate (%),social,economic,0.0011109508586971506,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,rpp_housing_lag1,"LWCF Grants (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.001108527464620711,False
+orsa_gdp_share_pct,log1p_population,fhfa_hpi_yoy_pct_lag1,State Population (log),"FHFA House Price Growth (t-1, %)",social,economic,0.0010974903528300866,False
+orsa_gdp_share_pct,median_age_lag1,cdd_annual,Median Age (t-1),Cooling Degree Days (CDD),social,environmental,0.0010970539463459469,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,state_local_tax_burden_pct_lag1,"Physical Inactivity Rate (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0010906002876090708,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,temp_anomaly_f,"Real Per-Capita Income (t-1, $)",Annual Temp Anomaly (°F),economic,environmental,0.0010824883762634659,False
+orsa_gdp_share_pct,unemployment_rate_pct,fhwa_vmt_pc_lag1,Unemployment Rate (%),Highway VMT/Capita (t-1),economic,economic,0.0010692370669981091,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,water_area_share_pct,"Parks & Rec Spending (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0010623950431080619,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,nps_usfs_land_share_pct,"Adult Obesity Rate (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0010442061401755719,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,unemployment_rate_pct,Non-ORSA Real GDP Growth (%),Unemployment Rate (%),economic,economic,0.0010248526407962814,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,land_use_reg_index,"Age 65+ Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0010165213175581474,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,water_area_share_pct,"FHFA House Price Growth (t-1, %)",Water Area Share (%),economic,environmental,0.0010135098310122194,False
+orsa_gdp_share_pct,log1p_population,median_age_lag1,State Population (log),Median Age (t-1),social,social,0.001003072303172734,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,real_pc_personal_income_lag1,"Bachelor's Degree+ (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0009997157948151538,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,physical_inactivity_pct_lag1,"Population Growth (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0009983561986238304,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,water_area_share_pct,"RTP Trail Grants (t-1, real $/pc)",Water Area Share (%),political,environmental,0.000997591690703903,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,rpp_housing_lag1,"Real Per-Capita Income (t-1, $)",Regional Price Parity: Housing (t-1),economic,economic,0.0009936399194908094,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,cdd_annual,"FHFA House Price Growth (t-1, %)",Cooling Degree Days (CDD),economic,environmental,0.0009831212996481969,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,real_pc_personal_income_lag1,"LWCF Grants (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0009784083979135977,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,fhwa_vmt_pc_lag1,"Physical Inactivity Rate (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0009695300226328298,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,faa_enplanements_pc_lag1,Non-ORSA Real GDP Growth (%),FAA Air Enplanements/Capita (t-1),economic,economic,0.0009620514915593989,False
+orsa_gdp_share_pct,unemployment_rate_pct,rpp_housing_lag1,Unemployment Rate (%),Regional Price Parity: Housing (t-1),economic,economic,0.0009567869302984328,False
+orsa_gdp_share_pct,log1p_population,drought_pdsi_mean,State Population (log),Palmer Drought Severity Index (PDSI),social,environmental,0.0009478171509345331,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,has_ocean_or_great_lakes_coast,Highway VMT/Capita (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0009418795192864655,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,temp_mean_f,"Household Broadband Share (t-1, %)",Annual Mean Temp (°F),economic,environmental,0.000939719947978311,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,unemployment_rate_pct,"LWCF Grants (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.0009034590770839312,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,unemployment_rate_pct_chg_pp,"Population Growth (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0009005922583628699,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,natural_res_exp_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0008993153360424462,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,lwcf_apportionment_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0008817726195132709,False
+orsa_gdp_share_pct,urbanization_rate_pct,real_pc_personal_income_lag1,Urban Population Share (%),"Real Per-Capita Income (t-1, $)",social,economic,0.0008775838735346741,False
+orsa_gdp_share_pct,land_use_reg_index,log1p_wildfire_acres_burned_per_1000sqmi,Land-Use Regulatory Index (WRLURI),Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0008759853585780433,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,public_land_share_pct,"State & Local Tax Burden (t-1, %)",Public Protected Land Share (%),political,environmental,0.0008748545304913535,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,temp_mean_f,"LWCF Grants (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0008566529422601097,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,unemployment_rate_pct,"State & Local Tax Burden (t-1, %)",Unemployment Rate (%),political,economic,0.0008507448384825902,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,temp_mean_f,NPS & USFS Land Share (%),Annual Mean Temp (°F),environmental,environmental,0.0008469006277764436,False
+orsa_gdp_share_pct,urbanization_rate_pct,faa_enplanements_pc_lag1,Urban Population Share (%),FAA Air Enplanements/Capita (t-1),social,economic,0.0008460905903094117,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,natural_res_exp_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0008392780560086829,False
+orsa_gdp_share_pct,log1p_population,log1p_wildfire_acres_burned_per_1000sqmi,State Population (log),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0008350840773012173,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,real_pc_personal_income_lag1,"Population Growth (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0008332047087313387,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,rtp_apportionment_real_pc_lag1,"Population Growth (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0008148633431252231,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,drought_pdsi_mean,FAA Air Enplanements Growth (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.0008047500304119344,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,precip_anomaly_pct,"Real Per-Capita Income (t-1, $)",Precipitation Anomaly (%),economic,environmental,0.0008034408385713181,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,real_pc_personal_income_lag1,"Age 65+ Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0007914092115366282,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,usdm_severe_drought_pct,NPS & USFS Land Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.000791296895214038,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,rpp_housing_lag1,"Population Growth (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0007879920595092988,False
+orsa_gdp_share_pct,log1p_population,winter_temp_anomaly_f,State Population (log),Winter Temp Anomaly (°F),social,environmental,0.000774667675793443,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,hdd_annual,FAA Air Enplanements Growth (%),Heating Degree Days (HDD),economic,environmental,0.0007673958674802061,False
+orsa_gdp_share_pct,cdd_annual,precip_anomaly_pct,Cooling Degree Days (CDD),Precipitation Anomaly (%),environmental,environmental,0.0007344600956396027,False
+orsa_gdp_share_pct,cdd_annual,drought_pdsi_mean,Cooling Degree Days (CDD),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0007334188376029889,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,fhwa_vmt_pc_lag1,"RTP Trail Grants (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.0007300428747346453,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,temp_mean_f,Highway VMT/Capita (t-1),Annual Mean Temp (°F),economic,environmental,0.0007245933163783116,False
+orsa_gdp_share_pct,urbanization_rate_pct,fhwa_vmt_pc_lag1,Urban Population Share (%),Highway VMT/Capita (t-1),social,economic,0.0007245558194700664,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,land_use_reg_index,"Physical Inactivity Rate (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0007244656591075113,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,drought_pdsi_mean,Non-ORSA Real GDP Growth (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.0007186754346844964,False
+orsa_gdp_share_pct,unemployment_rate_pct,faa_enplanements_pc_lag1,Unemployment Rate (%),FAA Air Enplanements/Capita (t-1),economic,economic,0.0007186540596293318,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,hdd_annual,"Household Broadband Share (t-1, %)",Heating Degree Days (HDD),economic,environmental,0.000708499938739874,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,rpp_housing_lag1,"Remote Work / WFH Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0007006728171535778,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,cdd_annual,"Household Broadband Share (t-1, %)",Cooling Degree Days (CDD),economic,environmental,0.0006983079016720842,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,fhfa_hpi_yoy_pct_lag1,Non-ORSA Real GDP Growth (%),"FHFA House Price Growth (t-1, %)",economic,economic,0.00069508995256722,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,hdd_annual,Winter Temp Anomaly (°F),Heating Degree Days (HDD),environmental,environmental,0.0006920207072864133,False
+orsa_gdp_share_pct,land_use_reg_index,faa_enplanements_pc_lag1,Land-Use Regulatory Index (WRLURI),FAA Air Enplanements/Capita (t-1),political,economic,0.0006899779404047503,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,poor_air_quality_days,"Real Per-Capita Income (t-1, $)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0006892725645119181,False
+orsa_gdp_share_pct,rpp_housing_lag1,broadband_adoption_pct_lag1,Regional Price Parity: Housing (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.0006846199922787592,False
+orsa_gdp_share_pct,log1p_population,usdm_severe_drought_pct,State Population (log),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0006828765198006779,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,pm25_annual_mean,"Household Broadband Share (t-1, %)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.0006815150127513275,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,log1p_wildfire_acres_burned_per_1000sqmi,Non-ORSA Real GDP Growth (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0006759548071987862,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,temp_anomaly_f,Non-ORSA Real GDP Growth (%),Annual Temp Anomaly (°F),economic,environmental,0.0006752009746348144,False
+orsa_gdp_share_pct,rpp_all_items_lag1,rpp_housing_lag1,Regional Price Parity: All Items (t-1),Regional Price Parity: Housing (t-1),economic,economic,0.0006701042227901485,False
+orsa_gdp_share_pct,land_use_reg_index,precip_anomaly_pct,Land-Use Regulatory Index (WRLURI),Precipitation Anomaly (%),political,environmental,0.0006661021593649145,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,rpp_all_items_lag1,"State & Local Tax Burden (t-1, %)",Regional Price Parity: All Items (t-1),political,economic,0.0006648234153036085,False
+orsa_gdp_share_pct,water_area_share_pct,hdd_annual,Water Area Share (%),Heating Degree Days (HDD),environmental,environmental,0.0006640182074761334,False
+orsa_gdp_share_pct,rpp_all_items_lag1,drought_pdsi_mean,Regional Price Parity: All Items (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.000657168128429058,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,winter_temp_anomaly_f,"LWCF Grants (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0006531920866769405,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,rpp_all_items_lag1,"Net Domestic Migration (t-1, /1k)",Regional Price Parity: All Items (t-1),social,economic,0.0006528216862523319,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,nps_usfs_land_share_pct,"Age 25–44 Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0006486985413047614,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,drought_pdsi_mean,Winter Temp Anomaly (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0006424510570345363,False
+orsa_gdp_share_pct,land_use_reg_index,fhwa_vmt_pc_lag1,Land-Use Regulatory Index (WRLURI),Highway VMT/Capita (t-1),political,economic,0.0006362432924377295,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,urbanization_rate_pct,"Age 25–44 Share (t-1, %)",Urban Population Share (%),social,social,0.000633127890257386,False
+orsa_gdp_share_pct,temp_anomaly_f,pm25_annual_mean,Annual Temp Anomaly (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0006305335445153493,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,drought_pdsi_mean,"Real Per-Capita Income (t-1, $)",Palmer Drought Severity Index (PDSI),economic,environmental,0.0006268466997062398,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,faa_enplanements_pc_yoy_pct,"Age 25–44 Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0006263926150235457,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,faa_enplanements_pc_lag1,Unemployment Rate Change (pp),FAA Air Enplanements/Capita (t-1),economic,economic,0.0006255474610805768,False
+orsa_gdp_share_pct,rpp_housing_lag1,fhwa_vmt_pc_lag1,Regional Price Parity: Housing (t-1),Highway VMT/Capita (t-1),economic,economic,0.0006212377137596158,False
+orsa_gdp_share_pct,public_land_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,Public Protected Land Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0006172386286060403,True
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,usdm_severe_drought_pct,"Physical Inactivity Rate (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0006155265705368586,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,winter_temp_anomaly_f,"Real Per-Capita Income (t-1, $)",Winter Temp Anomaly (°F),economic,environmental,0.0006153675889287235,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,hdd_annual,"Age 65+ Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0006070787654963141,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,hdd_annual,Non-ORSA Real GDP Growth (%),Heating Degree Days (HDD),economic,environmental,0.0006057757021623864,False
+orsa_gdp_share_pct,log1p_population,unemployment_rate_pct_chg_pp,State Population (log),Unemployment Rate Change (pp),social,economic,0.0005879524624330875,False
+orsa_gdp_share_pct,public_land_share_pct,water_area_share_pct,Public Protected Land Share (%),Water Area Share (%),environmental,environmental,0.0005865597593178971,False
+orsa_gdp_share_pct,rpp_housing_lag1,faa_enplanements_pc_lag1,Regional Price Parity: Housing (t-1),FAA Air Enplanements/Capita (t-1),economic,economic,0.0005819410467723001,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,public_land_share_pct,Highway VMT/Capita (t-1),Public Protected Land Share (%),economic,environmental,0.0005785065446660339,False
+orsa_gdp_share_pct,log1p_population,share_age_25_44_pct_lag1,State Population (log),"Age 25–44 Share (t-1, %)",social,social,0.000573922944388633,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,lwcf_apportionment_real_pc_lag1,"Age 25–44 Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0005658091582898899,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,has_ocean_or_great_lakes_coast,"Physical Inactivity Rate (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0005612710946114997,False
+orsa_gdp_share_pct,urbanization_rate_pct,physical_inactivity_pct_lag1,Urban Population Share (%),"Physical Inactivity Rate (t-1, %)",social,social,0.0005571683268612689,False
+orsa_gdp_share_pct,log1p_population,water_area_share_pct,State Population (log),Water Area Share (%),social,environmental,0.0005565690689800346,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,non_orsa_real_gdp_yoy_pct,"Adult Obesity Rate (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.000549916051578067,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,hdd_annual,"FHFA House Price Growth (t-1, %)",Heating Degree Days (HDD),economic,environmental,0.000543368006308409,False
+orsa_gdp_share_pct,log1p_population,broadband_adoption_pct_lag1,State Population (log),"Household Broadband Share (t-1, %)",social,economic,0.00054087590515702,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,water_area_share_pct,"Adult Obesity Rate (t-1, %)",Water Area Share (%),social,environmental,0.0005393323418787557,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,winter_temp_anomaly_f,"Net Domestic Migration (t-1, /1k)",Winter Temp Anomaly (°F),social,environmental,0.0005294473512588838,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,broadband_adoption_pct_lag1,"Remote Work / WFH Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.000525687765018253,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,rpp_housing_lag1,"State & Local Tax Burden (t-1, %)",Regional Price Parity: Housing (t-1),political,economic,0.0005242840103395619,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,drought_pdsi_mean,NPS & USFS Land Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0005236479292733244,False
+orsa_gdp_share_pct,median_age_lag1,faa_enplanements_pc_yoy_pct,Median Age (t-1),FAA Air Enplanements Growth (%),social,economic,0.0005219171728538628,False
+orsa_gdp_share_pct,land_use_reg_index,nps_usfs_land_share_pct,Land-Use Regulatory Index (WRLURI),NPS & USFS Land Share (%),political,environmental,0.0005129663791813829,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,rpp_all_items_lag1,"Natural Res. Spending (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0005105332567634656,False
+orsa_gdp_share_pct,water_area_share_pct,winter_temp_anomaly_f,Water Area Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.0005044488273723239,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,public_land_share_pct,"Parks & Rec Spending (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0005007720633753965,False
+orsa_gdp_share_pct,urbanization_rate_pct,log1p_wildfire_acres_burned_per_1000sqmi,Urban Population Share (%),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0004959401631005569,False
+orsa_gdp_share_pct,log1p_population,fhwa_vmt_pc_lag1,State Population (log),Highway VMT/Capita (t-1),social,economic,0.0004953908683716599,False
+orsa_gdp_share_pct,land_use_reg_index,water_area_share_pct,Land-Use Regulatory Index (WRLURI),Water Area Share (%),political,environmental,0.0004943855948589738,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,rtp_apportionment_real_pc_lag1,"Natural Res. Spending (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.0004916478507973457,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,nps_usfs_land_share_pct,Unemployment Rate Change (pp),NPS & USFS Land Share (%),economic,environmental,0.0004840324652674764,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,broadband_adoption_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.0004728640918927074,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,faa_enplanements_pc_lag1,"Age 65+ Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0004514838106541659,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,usdm_severe_drought_pct,Winter Temp Anomaly (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.00043566388379747914,False
+orsa_gdp_share_pct,log1p_population,rtp_apportionment_real_pc_lag1,State Population (log),"RTP Trail Grants (t-1, real $/pc)",social,political,0.00043553518848248154,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,faa_enplanements_pc_yoy_pct,"Natural Res. Spending (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.00043545735948825203,False
+orsa_gdp_share_pct,temp_mean_f,winter_temp_anomaly_f,Annual Mean Temp (°F),Winter Temp Anomaly (°F),environmental,environmental,0.0004273115580784434,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,broadband_adoption_pct_lag1,"Physical Inactivity Rate (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0004216383447684901,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,pm25_annual_mean,"RTP Trail Grants (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0004205292482188222,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,hdd_annual,"LWCF Grants (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.00041702672318398294,False
+orsa_gdp_share_pct,unemployment_rate_pct,drought_pdsi_mean,Unemployment Rate (%),Palmer Drought Severity Index (PDSI),economic,environmental,0.00041070632963543645,False
+orsa_gdp_share_pct,water_area_share_pct,poor_air_quality_days,Water Area Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0004048986098713367,False
+orsa_gdp_share_pct,rpp_housing_lag1,temp_mean_f,Regional Price Parity: Housing (t-1),Annual Mean Temp (°F),economic,environmental,0.00039625598361005997,False
+orsa_gdp_share_pct,median_age_lag1,drought_pdsi_mean,Median Age (t-1),Palmer Drought Severity Index (PDSI),social,environmental,0.00039585286656049386,False
+orsa_gdp_share_pct,median_age_lag1,nps_usfs_land_share_pct,Median Age (t-1),NPS & USFS Land Share (%),social,environmental,0.00038319382766675673,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Age 25–44 Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.000378199052983842,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,real_pc_personal_income_lag1,"Age 25–44 Share (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0003762995386211776,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,rpp_housing_lag1,"Parks & Rec Spending (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0003719997745368982,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,temp_mean_f,"RTP Trail Grants (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.00037085443247191033,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,non_orsa_real_gdp_yoy_pct,"Population Growth (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0003698543141140261,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,hdd_annual,Highway VMT/Capita (t-1),Heating Degree Days (HDD),economic,environmental,0.0003669732167500213,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,hdd_annual,Unemployment Rate Change (pp),Heating Degree Days (HDD),economic,environmental,0.0003621524593494772,False
+orsa_gdp_share_pct,water_area_share_pct,cdd_annual,Water Area Share (%),Cooling Degree Days (CDD),environmental,environmental,0.0003616734864565194,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,usdm_severe_drought_pct,"Population Growth (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.000355682894275911,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,parks_rec_exp_real_pc_lag1,"Population Growth (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0003415737054067115,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,public_land_share_pct,"RTP Trail Grants (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0003271667744539041,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,water_area_share_pct,Non-ORSA Real GDP Growth (%),Water Area Share (%),economic,environmental,0.0003254296423840881,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,pm25_annual_mean,"Parks & Rec Spending (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0003227541450143754,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Population Growth (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.00032082400636916175,False
+orsa_gdp_share_pct,water_area_share_pct,pm25_annual_mean,Water Area Share (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.00031858130754808207,False
+orsa_gdp_share_pct,median_age_lag1,land_use_reg_index,Median Age (t-1),Land-Use Regulatory Index (WRLURI),social,political,0.00031569380374759363,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,faa_enplanements_pc_lag1,"RTP Trail Grants (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.00031121936160173445,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,poor_air_quality_days,Winter Temp Anomaly (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.00030853996966765794,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,nps_usfs_land_share_pct,Non-ORSA Real GDP Growth (%),NPS & USFS Land Share (%),economic,environmental,0.0003009970495489181,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,cdd_annual,"Natural Res. Spending (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.00029587614286449913,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,temp_mean_f,Unemployment Rate Change (pp),Annual Mean Temp (°F),economic,environmental,0.00029537009072557255,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,land_use_reg_index,"RTP Trail Grants (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0002876836091553577,False
+orsa_gdp_share_pct,rpp_housing_lag1,pm25_annual_mean,Regional Price Parity: Housing (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0002793188367356408,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,fhwa_vmt_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.00027737691316810756,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,broadband_adoption_pct_lag1,Non-ORSA Real GDP Growth (%),"Household Broadband Share (t-1, %)",economic,economic,0.00027581048379922375,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,pm25_annual_mean,"LWCF Grants (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.00027545256406571843,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,pm25_annual_mean,"Population Growth (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.00026952679379018806,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,cdd_annual,"Remote Work / WFH Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0002681398777097206,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,public_land_share_pct,Non-ORSA Real GDP Growth (%),Public Protected Land Share (%),economic,environmental,0.00026802019011555383,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,water_area_share_pct,FAA Air Enplanements/Capita (t-1),Water Area Share (%),economic,environmental,0.00024353001167914818,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,hdd_annual,FAA Air Enplanements/Capita (t-1),Heating Degree Days (HDD),economic,environmental,0.00022867642123070215,False
+orsa_gdp_share_pct,unemployment_rate_pct,usdm_severe_drought_pct,Unemployment Rate (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.00022030405177182134,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,temp_mean_f,"Age 25–44 Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.00021934773559535923,False
+orsa_gdp_share_pct,median_age_lag1,natural_res_exp_real_pc_lag1,Median Age (t-1),"Natural Res. Spending (t-1, real $/pc)",social,political,0.00021684628135880624,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,state_local_tax_burden_pct_lag1,"Population Growth (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.00021528733165382012,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,temp_anomaly_f,"Natural Res. Spending (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.00020885545050958486,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,nps_usfs_land_share_pct,"RTP Trail Grants (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0002035994367047816,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,faa_enplanements_pc_yoy_pct,"Real Per-Capita Income (t-1, $)",FAA Air Enplanements Growth (%),economic,economic,0.00020313274571830183,False
+orsa_gdp_share_pct,urbanization_rate_pct,poor_air_quality_days,Urban Population Share (%),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.00020175314082732256,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,rtp_apportionment_real_pc_lag1,"LWCF Grants (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.00019993292462276713,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,non_orsa_real_gdp_yoy_pct,"Remote Work / WFH Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.00019860498534324188,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,faa_enplanements_pc_yoy_pct,"Population Growth (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.00019198579702796287,False
+orsa_gdp_share_pct,urbanization_rate_pct,faa_enplanements_pc_yoy_pct,Urban Population Share (%),FAA Air Enplanements Growth (%),social,economic,0.00019044478167084904,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,broadband_adoption_pct_lag1,Highway VMT/Capita (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.0001792722608115663,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,fhwa_vmt_pc_lag1,Unemployment Rate Change (pp),Highway VMT/Capita (t-1),economic,economic,0.00017851375944386334,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,natural_res_exp_real_pc_lag1,"Population Growth (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.000177145121632477,False
+orsa_gdp_share_pct,median_age_lag1,parks_rec_exp_real_pc_lag1,Median Age (t-1),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.0001669700691045216,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,urbanization_rate_pct,"Net Domestic Migration (t-1, /1k)",Urban Population Share (%),social,social,0.00014289820968057057,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,fhwa_vmt_pc_lag1,"Remote Work / WFH Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.00014121753678851258,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,poor_air_quality_days,"Natural Res. Spending (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.00012972503605075604,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,fhwa_vmt_pc_lag1,"LWCF Grants (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.00012846983976593543,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,temp_anomaly_f,FAA Air Enplanements/Capita (t-1),Annual Temp Anomaly (°F),economic,environmental,0.00011657727588109952,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,unemployment_rate_pct_chg_pp,"State & Local Tax Burden (t-1, %)",Unemployment Rate Change (pp),political,economic,0.00011577997976557139,False
+orsa_gdp_share_pct,urbanization_rate_pct,lwcf_apportionment_real_pc_lag1,Urban Population Share (%),"LWCF Grants (t-1, real $/pc)",social,political,0.00011544295041044545,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,drought_pdsi_mean,"LWCF Grants (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,temp_mean_f,Non-ORSA Real GDP Growth (%),Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,fhfa_hpi_yoy_pct_lag1,Unemployment Rate (%),"FHFA House Price Growth (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,cdd_annual,Non-ORSA Real GDP Growth (%),Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,cdd_annual,"LWCF Grants (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,precip_anomaly_pct,"LWCF Grants (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,precip_anomaly_pct,Non-ORSA Real GDP Growth (%),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,poor_air_quality_days,"LWCF Grants (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,winter_temp_anomaly_f,Non-ORSA Real GDP Growth (%),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,usdm_severe_drought_pct,"LWCF Grants (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"LWCF Grants (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,has_ocean_or_great_lakes_coast,Non-ORSA Real GDP Growth (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,state_local_tax_burden_pct_lag1,"RTP Trail Grants (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,usdm_severe_drought_pct,Non-ORSA Real GDP Growth (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,poor_air_quality_days,Non-ORSA Real GDP Growth (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,pm25_annual_mean,Non-ORSA Real GDP Growth (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,fhwa_vmt_pc_lag1,"State & Local Tax Burden (t-1, %)",Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"RTP Trail Grants (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,fhwa_vmt_pc_lag1,Non-ORSA Real GDP Growth (%),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,poor_air_quality_days,"RTP Trail Grants (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,temp_mean_f,Land-Use Regulatory Index (WRLURI),Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,has_ocean_or_great_lakes_coast,Land-Use Regulatory Index (WRLURI),Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,land_use_reg_index,"State & Local Tax Burden (t-1, %)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,faa_enplanements_pc_yoy_pct,Land-Use Regulatory Index (WRLURI),FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,real_pc_personal_income_lag1,"State & Local Tax Burden (t-1, %)","Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,non_orsa_real_gdp_yoy_pct,"State & Local Tax Burden (t-1, %)",Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,rpp_all_items_lag1,Land-Use Regulatory Index (WRLURI),Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,fhfa_hpi_yoy_pct_lag1,"State & Local Tax Burden (t-1, %)","FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,unemployment_rate_pct_chg_pp,Land-Use Regulatory Index (WRLURI),Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,non_orsa_real_gdp_yoy_pct,Land-Use Regulatory Index (WRLURI),Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,pm25_annual_mean,"State & Local Tax Burden (t-1, %)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,poor_air_quality_days,"State & Local Tax Burden (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"State & Local Tax Burden (t-1, %)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,usdm_severe_drought_pct,"State & Local Tax Burden (t-1, %)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,drought_pdsi_mean,"State & Local Tax Burden (t-1, %)",Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,precip_anomaly_pct,"State & Local Tax Burden (t-1, %)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,cdd_annual,"State & Local Tax Burden (t-1, %)",Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,hdd_annual,"State & Local Tax Burden (t-1, %)",Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,winter_temp_anomaly_f,"State & Local Tax Burden (t-1, %)",Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,temp_anomaly_f,"State & Local Tax Burden (t-1, %)",Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,temp_mean_f,"State & Local Tax Burden (t-1, %)",Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,has_ocean_or_great_lakes_coast,"State & Local Tax Burden (t-1, %)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,faa_enplanements_pc_lag1,"State & Local Tax Burden (t-1, %)",FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,water_area_share_pct,"State & Local Tax Burden (t-1, %)",Water Area Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,nps_usfs_land_share_pct,"State & Local Tax Burden (t-1, %)",NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,broadband_adoption_pct_lag1,"State & Local Tax Burden (t-1, %)","Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"RTP Trail Grants (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,usdm_severe_drought_pct,"RTP Trail Grants (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,drought_pdsi_mean,"RTP Trail Grants (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,state_local_tax_burden_pct_lag1,faa_enplanements_pc_yoy_pct,"State & Local Tax Burden (t-1, %)",FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,faa_enplanements_pc_yoy_pct,Non-ORSA Real GDP Growth (%),FAA Air Enplanements Growth (%),economic,economic,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,rpp_housing_lag1,Non-ORSA Real GDP Growth (%),Regional Price Parity: Housing (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,unemployment_rate_pct_chg_pp,"RTP Trail Grants (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,non_orsa_real_gdp_yoy_pct,unemployment_rate_pct_chg_pp,Non-ORSA Real GDP Growth (%),Unemployment Rate Change (pp),economic,economic,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,pm25_annual_mean,"Real Per-Capita Income (t-1, $)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,rpp_housing_lag1,"RTP Trail Grants (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Real Per-Capita Income (t-1, $)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,usdm_severe_drought_pct,"Real Per-Capita Income (t-1, $)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,cdd_annual,"Real Per-Capita Income (t-1, $)",Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,hdd_annual,"Real Per-Capita Income (t-1, $)",Heating Degree Days (HDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,faa_enplanements_pc_yoy_pct,"RTP Trail Grants (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,temp_mean_f,"Real Per-Capita Income (t-1, $)",Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,public_land_share_pct,"Real Per-Capita Income (t-1, $)",Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,drought_pdsi_mean,Land-Use Regulatory Index (WRLURI),Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,fhwa_vmt_pc_lag1,"Real Per-Capita Income (t-1, $)",Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,faa_enplanements_pc_lag1,"Real Per-Capita Income (t-1, $)",FAA Air Enplanements/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,has_ocean_or_great_lakes_coast,"RTP Trail Grants (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,unemployment_rate_pct_chg_pp,"Real Per-Capita Income (t-1, $)",Unemployment Rate Change (pp),economic,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,temp_anomaly_f,"RTP Trail Grants (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,winter_temp_anomaly_f,"RTP Trail Grants (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,hdd_annual,"RTP Trail Grants (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,non_orsa_real_gdp_yoy_pct,"Real Per-Capita Income (t-1, $)",Non-ORSA Real GDP Growth (%),economic,economic,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,cdd_annual,"RTP Trail Grants (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,rtp_apportionment_real_pc_lag1,precip_anomaly_pct,"RTP Trail Grants (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,poor_air_quality_days,Land-Use Regulatory Index (WRLURI),Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,land_use_reg_index,usdm_severe_drought_pct,Land-Use Regulatory Index (WRLURI),"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,real_pc_personal_income_lag1,nps_usfs_land_share_pct,"Real Per-Capita Income (t-1, $)",NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,nps_usfs_land_share_pct,Regional Price Parity: All Items (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,broadband_adoption_pct_lag1,Unemployment Rate (%),"Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,temp_anomaly_f,Water Area Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,usdm_severe_drought_pct,Public Protected Land Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,has_ocean_or_great_lakes_coast,NPS & USFS Land Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,temp_anomaly_f,NPS & USFS Land Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,winter_temp_anomaly_f,NPS & USFS Land Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.0,True
+orsa_gdp_share_pct,nps_usfs_land_share_pct,precip_anomaly_pct,NPS & USFS Land Share (%),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,NPS & USFS Land Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,nps_usfs_land_share_pct,poor_air_quality_days,NPS & USFS Land Share (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,has_ocean_or_great_lakes_coast,Water Area Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,precip_anomaly_pct,Water Area Share (%),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,precip_anomaly_pct,Public Protected Land Share (%),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,drought_pdsi_mean,Water Area Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,usdm_severe_drought_pct,Water Area Share (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,water_area_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,Water Area Share (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,temp_mean_f,Ocean / Great Lakes Coast,Annual Mean Temp (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,temp_anomaly_f,Ocean / Great Lakes Coast,Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,winter_temp_anomaly_f,Ocean / Great Lakes Coast,Winter Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,hdd_annual,Ocean / Great Lakes Coast,Heating Degree Days (HDD),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,cdd_annual,Ocean / Great Lakes Coast,Cooling Degree Days (CDD),environmental,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,drought_pdsi_mean,Public Protected Land Share (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,winter_temp_anomaly_f,Public Protected Land Share (%),Winter Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,drought_pdsi_mean,Ocean / Great Lakes Coast,Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,water_area_share_pct,"Household Broadband Share (t-1, %)",Water Area Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,cdd_annual,Highway VMT/Capita (t-1),Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,precip_anomaly_pct,Highway VMT/Capita (t-1),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,drought_pdsi_mean,Highway VMT/Capita (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,usdm_severe_drought_pct,Highway VMT/Capita (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Highway VMT/Capita (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,poor_air_quality_days,Highway VMT/Capita (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,public_land_share_pct,"Household Broadband Share (t-1, %)",Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,nps_usfs_land_share_pct,"Household Broadband Share (t-1, %)",NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,has_ocean_or_great_lakes_coast,"Household Broadband Share (t-1, %)",Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,temp_anomaly_f,Public Protected Land Share (%),Annual Temp Anomaly (°F),environmental,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,temp_anomaly_f,"Household Broadband Share (t-1, %)",Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,winter_temp_anomaly_f,"Household Broadband Share (t-1, %)",Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,precip_anomaly_pct,"Household Broadband Share (t-1, %)",Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,drought_pdsi_mean,"Household Broadband Share (t-1, %)",Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,usdm_severe_drought_pct,"Household Broadband Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Household Broadband Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,broadband_adoption_pct_lag1,poor_air_quality_days,"Household Broadband Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,public_land_share_pct,has_ocean_or_great_lakes_coast,Public Protected Land Share (%),Ocean / Great Lakes Coast,environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,precip_anomaly_pct,Ocean / Great Lakes Coast,Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,usdm_severe_drought_pct,Ocean / Great Lakes Coast,"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,has_ocean_or_great_lakes_coast,Unemployment Rate (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,precip_anomaly_pct,pm25_annual_mean,Precipitation Anomaly (%),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,cdd_annual,usdm_severe_drought_pct,Cooling Degree Days (CDD),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,cdd_annual,log1p_wildfire_acres_burned_per_1000sqmi,Cooling Degree Days (CDD),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,cdd_annual,poor_air_quality_days,Cooling Degree Days (CDD),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,cdd_annual,pm25_annual_mean,Cooling Degree Days (CDD),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,precip_anomaly_pct,drought_pdsi_mean,Precipitation Anomaly (%),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,precip_anomaly_pct,usdm_severe_drought_pct,Precipitation Anomaly (%),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,precip_anomaly_pct,log1p_wildfire_acres_burned_per_1000sqmi,Precipitation Anomaly (%),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,precip_anomaly_pct,poor_air_quality_days,Precipitation Anomaly (%),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,drought_pdsi_mean,usdm_severe_drought_pct,Palmer Drought Severity Index (PDSI),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,poor_air_quality_days,Heating Degree Days (HDD),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,drought_pdsi_mean,log1p_wildfire_acres_burned_per_1000sqmi,Palmer Drought Severity Index (PDSI),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,drought_pdsi_mean,poor_air_quality_days,Palmer Drought Severity Index (PDSI),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,drought_pdsi_mean,pm25_annual_mean,Palmer Drought Severity Index (PDSI),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,usdm_severe_drought_pct,log1p_wildfire_acres_burned_per_1000sqmi,"Severe Drought Area (USDM D2–D4, %)",Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,usdm_severe_drought_pct,poor_air_quality_days,"Severe Drought Area (USDM D2–D4, %)",Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,usdm_severe_drought_pct,pm25_annual_mean,"Severe Drought Area (USDM D2–D4, %)",Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,poor_air_quality_days,Wildfire Acres Burned/1k sq mi (log),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,log1p_wildfire_acres_burned_per_1000sqmi,pm25_annual_mean,Wildfire Acres Burned/1k sq mi (log),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,pm25_annual_mean,Heating Degree Days (HDD),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,log1p_wildfire_acres_burned_per_1000sqmi,Heating Degree Days (HDD),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,log1p_wildfire_acres_burned_per_1000sqmi,Ocean / Great Lakes Coast,Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_anomaly_f,drought_pdsi_mean,Annual Temp Anomaly (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,poor_air_quality_days,Ocean / Great Lakes Coast,Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,has_ocean_or_great_lakes_coast,pm25_annual_mean,Ocean / Great Lakes Coast,Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_mean_f,precip_anomaly_pct,Annual Mean Temp (°F),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_mean_f,drought_pdsi_mean,Annual Mean Temp (°F),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_mean_f,usdm_severe_drought_pct,Annual Mean Temp (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_mean_f,log1p_wildfire_acres_burned_per_1000sqmi,Annual Mean Temp (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_mean_f,poor_air_quality_days,Annual Mean Temp (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_anomaly_f,precip_anomaly_pct,Annual Temp Anomaly (°F),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_anomaly_f,usdm_severe_drought_pct,Annual Temp Anomaly (°F),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,usdm_severe_drought_pct,Heating Degree Days (HDD),"Severe Drought Area (USDM D2–D4, %)",environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_anomaly_f,log1p_wildfire_acres_burned_per_1000sqmi,Annual Temp Anomaly (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,temp_anomaly_f,poor_air_quality_days,Annual Temp Anomaly (°F),Poor Air Quality / Smoke Days (AQI>100),environmental,environmental,0.0,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,cdd_annual,Winter Temp Anomaly (°F),Cooling Degree Days (CDD),environmental,environmental,0.0,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,precip_anomaly_pct,Winter Temp Anomaly (°F),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,log1p_wildfire_acres_burned_per_1000sqmi,Winter Temp Anomaly (°F),Wildfire Acres Burned/1k sq mi (log),environmental,environmental,0.0,False
+orsa_gdp_share_pct,winter_temp_anomaly_f,pm25_annual_mean,Winter Temp Anomaly (°F),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,precip_anomaly_pct,Heating Degree Days (HDD),Precipitation Anomaly (%),environmental,environmental,0.0,False
+orsa_gdp_share_pct,hdd_annual,drought_pdsi_mean,Heating Degree Days (HDD),Palmer Drought Severity Index (PDSI),environmental,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,winter_temp_anomaly_f,Highway VMT/Capita (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,temp_anomaly_f,Highway VMT/Capita (t-1),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhwa_vmt_pc_lag1,water_area_share_pct,Highway VMT/Capita (t-1),Water Area Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,temp_mean_f,"FHFA House Price Growth (t-1, %)",Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,rpp_housing_lag1,"FHFA House Price Growth (t-1, %)",Regional Price Parity: Housing (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,faa_enplanements_pc_lag1,"FHFA House Price Growth (t-1, %)",FAA Air Enplanements/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,faa_enplanements_pc_yoy_pct,"FHFA House Price Growth (t-1, %)",FAA Air Enplanements Growth (%),economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,fhwa_vmt_pc_lag1,"FHFA House Price Growth (t-1, %)",Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,broadband_adoption_pct_lag1,"FHFA House Price Growth (t-1, %)","Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,public_land_share_pct,"FHFA House Price Growth (t-1, %)",Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,nps_usfs_land_share_pct,"FHFA House Price Growth (t-1, %)",NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,has_ocean_or_great_lakes_coast,"FHFA House Price Growth (t-1, %)",Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,temp_anomaly_f,"FHFA House Price Growth (t-1, %)",Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,pm25_annual_mean,Unemployment Rate Change (pp),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,winter_temp_anomaly_f,"FHFA House Price Growth (t-1, %)",Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,precip_anomaly_pct,"FHFA House Price Growth (t-1, %)",Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,drought_pdsi_mean,"FHFA House Price Growth (t-1, %)",Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,usdm_severe_drought_pct,"FHFA House Price Growth (t-1, %)","Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"FHFA House Price Growth (t-1, %)",Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,poor_air_quality_days,"FHFA House Price Growth (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,pm25_annual_mean,"FHFA House Price Growth (t-1, %)",Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,faa_enplanements_pc_lag1,Regional Price Parity: All Items (t-1),FAA Air Enplanements/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,fhfa_hpi_yoy_pct_lag1,rpp_all_items_lag1,"FHFA House Price Growth (t-1, %)",Regional Price Parity: All Items (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,poor_air_quality_days,Unemployment Rate Change (pp),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,poor_air_quality_days,FAA Air Enplanements Growth (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,broadband_adoption_pct_lag1,Unemployment Rate Change (pp),"Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,temp_anomaly_f,Unemployment Rate (%),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,precip_anomaly_pct,Unemployment Rate (%),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,log1p_wildfire_acres_burned_per_1000sqmi,Unemployment Rate (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,poor_air_quality_days,Unemployment Rate (%),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct,pm25_annual_mean,Unemployment Rate (%),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,fhfa_hpi_yoy_pct_lag1,Unemployment Rate Change (pp),"FHFA House Price Growth (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,rpp_all_items_lag1,Unemployment Rate Change (pp),Regional Price Parity: All Items (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,rpp_housing_lag1,Unemployment Rate Change (pp),Regional Price Parity: Housing (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,public_land_share_pct,Unemployment Rate Change (pp),Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,log1p_wildfire_acres_burned_per_1000sqmi,Unemployment Rate Change (pp),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,water_area_share_pct,Unemployment Rate Change (pp),Water Area Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,has_ocean_or_great_lakes_coast,Unemployment Rate Change (pp),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,temp_anomaly_f,Unemployment Rate Change (pp),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,winter_temp_anomaly_f,Unemployment Rate Change (pp),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,cdd_annual,Unemployment Rate Change (pp),Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,precip_anomaly_pct,Unemployment Rate Change (pp),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,drought_pdsi_mean,Unemployment Rate Change (pp),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,unemployment_rate_pct_chg_pp,usdm_severe_drought_pct,Unemployment Rate Change (pp),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,faa_enplanements_pc_yoy_pct,Regional Price Parity: All Items (t-1),FAA Air Enplanements Growth (%),economic,economic,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,fhwa_vmt_pc_lag1,Regional Price Parity: All Items (t-1),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,broadband_adoption_pct_lag1,Regional Price Parity: All Items (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,poor_air_quality_days,FAA Air Enplanements/Capita (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,broadband_adoption_pct_lag1,FAA Air Enplanements/Capita (t-1),"Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,nps_usfs_land_share_pct,FAA Air Enplanements/Capita (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,has_ocean_or_great_lakes_coast,FAA Air Enplanements/Capita (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,winter_temp_anomaly_f,FAA Air Enplanements/Capita (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,precip_anomaly_pct,FAA Air Enplanements/Capita (t-1),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,drought_pdsi_mean,FAA Air Enplanements/Capita (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,usdm_severe_drought_pct,FAA Air Enplanements/Capita (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,FAA Air Enplanements/Capita (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_lag1,pm25_annual_mean,FAA Air Enplanements/Capita (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,has_ocean_or_great_lakes_coast,Regional Price Parity: All Items (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,fhwa_vmt_pc_lag1,FAA Air Enplanements Growth (%),Highway VMT/Capita (t-1),economic,economic,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,broadband_adoption_pct_lag1,FAA Air Enplanements Growth (%),"Household Broadband Share (t-1, %)",economic,economic,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,has_ocean_or_great_lakes_coast,FAA Air Enplanements Growth (%),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,winter_temp_anomaly_f,FAA Air Enplanements Growth (%),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,cdd_annual,FAA Air Enplanements Growth (%),Cooling Degree Days (CDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,precip_anomaly_pct,FAA Air Enplanements Growth (%),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,usdm_severe_drought_pct,FAA Air Enplanements Growth (%),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,faa_enplanements_pc_yoy_pct,log1p_wildfire_acres_burned_per_1000sqmi,FAA Air Enplanements Growth (%),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,poor_air_quality_days,Regional Price Parity: Housing (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Regional Price Parity: Housing (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,usdm_severe_drought_pct,Regional Price Parity: Housing (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,drought_pdsi_mean,Regional Price Parity: Housing (t-1),Palmer Drought Severity Index (PDSI),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,temp_mean_f,Regional Price Parity: All Items (t-1),Annual Mean Temp (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,temp_anomaly_f,Regional Price Parity: All Items (t-1),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,winter_temp_anomaly_f,Regional Price Parity: All Items (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,hdd_annual,Regional Price Parity: All Items (t-1),Heating Degree Days (HDD),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,precip_anomaly_pct,Regional Price Parity: All Items (t-1),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,usdm_severe_drought_pct,Regional Price Parity: All Items (t-1),"Severe Drought Area (USDM D2–D4, %)",economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Regional Price Parity: All Items (t-1),Wildfire Acres Burned/1k sq mi (log),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,poor_air_quality_days,Regional Price Parity: All Items (t-1),Poor Air Quality / Smoke Days (AQI>100),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_all_items_lag1,pm25_annual_mean,Regional Price Parity: All Items (t-1),Annual Mean PM2.5 (µg/m³),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,faa_enplanements_pc_yoy_pct,Regional Price Parity: Housing (t-1),FAA Air Enplanements Growth (%),economic,economic,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,public_land_share_pct,Regional Price Parity: Housing (t-1),Public Protected Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,nps_usfs_land_share_pct,Regional Price Parity: Housing (t-1),NPS & USFS Land Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,water_area_share_pct,Regional Price Parity: Housing (t-1),Water Area Share (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,has_ocean_or_great_lakes_coast,Regional Price Parity: Housing (t-1),Ocean / Great Lakes Coast,economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,temp_anomaly_f,Regional Price Parity: Housing (t-1),Annual Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,winter_temp_anomaly_f,Regional Price Parity: Housing (t-1),Winter Temp Anomaly (°F),economic,environmental,0.0,False
+orsa_gdp_share_pct,rpp_housing_lag1,precip_anomaly_pct,Regional Price Parity: Housing (t-1),Precipitation Anomaly (%),economic,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,temp_anomaly_f,"LWCF Grants (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,lwcf_apportionment_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,has_ocean_or_great_lakes_coast,"LWCF Grants (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,water_area_share_pct,"LWCF Grants (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,winter_temp_anomaly_f,"Age 25–44 Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,hdd_annual,"Age 25–44 Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,cdd_annual,"Age 25–44 Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,precip_anomaly_pct,"Age 25–44 Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,drought_pdsi_mean,"Age 25–44 Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,usdm_severe_drought_pct,"Age 25–44 Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Age 25–44 Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,poor_air_quality_days,"Age 25–44 Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,pm25_annual_mean,"Age 25–44 Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,pct_bachelors_plus_lag1,"Age 65+ Share (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,urbanization_rate_pct,"Age 65+ Share (t-1, %)",Urban Population Share (%),social,social,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,wfh_share_pct_lag1,"Age 65+ Share (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,physical_inactivity_pct_lag1,"Age 65+ Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,obesity_prevalence_pct_lag1,"Age 65+ Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,has_state_oor,"Age 65+ Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,oor_years_since_est,"Age 65+ Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,parks_rec_exp_real_pc_lag1,"Age 65+ Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,natural_res_exp_real_pc_lag1,"Age 65+ Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,lwcf_apportionment_real_pc_lag1,"Age 65+ Share (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,rtp_apportionment_real_pc_lag1,"Age 65+ Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,state_local_tax_burden_pct_lag1,"Age 65+ Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,non_orsa_real_gdp_yoy_pct,"Age 65+ Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,unemployment_rate_pct_chg_pp,"Age 65+ Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,temp_anomaly_f,"Age 25–44 Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,has_ocean_or_great_lakes_coast,"Age 25–44 Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,water_area_share_pct,"Age 25–44 Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,natural_res_exp_real_pc_lag1,"Age 25–44 Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,log1p_wildfire_acres_burned_per_1000sqmi,Median Age (t-1),Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,poor_air_quality_days,Median Age (t-1),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,pm25_annual_mean,Median Age (t-1),Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,share_age_65_plus_pct_lag1,"Age 25–44 Share (t-1, %)","Age 65+ Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,pct_bachelors_plus_lag1,"Age 25–44 Share (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,wfh_share_pct_lag1,"Age 25–44 Share (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,physical_inactivity_pct_lag1,"Age 25–44 Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,has_state_oor,"Age 25–44 Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,oor_years_since_est,"Age 25–44 Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,parks_rec_exp_real_pc_lag1,"Age 25–44 Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,rtp_apportionment_real_pc_lag1,"Age 25–44 Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,public_land_share_pct,"Age 25–44 Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,state_local_tax_burden_pct_lag1,"Age 25–44 Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,land_use_reg_index,"Age 25–44 Share (t-1, %)",Land-Use Regulatory Index (WRLURI),social,political,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,non_orsa_real_gdp_yoy_pct,"Age 25–44 Share (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,unemployment_rate_pct,"Age 25–44 Share (t-1, %)",Unemployment Rate (%),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,unemployment_rate_pct_chg_pp,"Age 25–44 Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,rpp_all_items_lag1,"Age 25–44 Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,rpp_housing_lag1,"Age 25–44 Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,faa_enplanements_pc_lag1,"Age 25–44 Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,fhwa_vmt_pc_lag1,"Age 25–44 Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_25_44_pct_lag1,broadband_adoption_pct_lag1,"Age 25–44 Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Age 65+ Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,rpp_all_items_lag1,"Age 65+ Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,rpp_housing_lag1,"Age 65+ Share (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,temp_mean_f,"Bachelor's Degree+ (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,fhfa_hpi_yoy_pct_lag1,"Bachelor's Degree+ (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,rpp_all_items_lag1,"Bachelor's Degree+ (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,rpp_housing_lag1,"Bachelor's Degree+ (t-1, %)",Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,faa_enplanements_pc_lag1,"Bachelor's Degree+ (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,faa_enplanements_pc_yoy_pct,"Bachelor's Degree+ (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,fhwa_vmt_pc_lag1,"Bachelor's Degree+ (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,broadband_adoption_pct_lag1,"Bachelor's Degree+ (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,public_land_share_pct,"Bachelor's Degree+ (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,nps_usfs_land_share_pct,"Bachelor's Degree+ (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,water_area_share_pct,"Bachelor's Degree+ (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,temp_anomaly_f,"Bachelor's Degree+ (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,non_orsa_real_gdp_yoy_pct,"Bachelor's Degree+ (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,winter_temp_anomaly_f,"Bachelor's Degree+ (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,hdd_annual,"Bachelor's Degree+ (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,precip_anomaly_pct,"Bachelor's Degree+ (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,drought_pdsi_mean,"Bachelor's Degree+ (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,usdm_severe_drought_pct,"Bachelor's Degree+ (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Bachelor's Degree+ (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,poor_air_quality_days,"Bachelor's Degree+ (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,pm25_annual_mean,"Bachelor's Degree+ (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,has_state_oor,Urban Population Share (%),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,oor_years_since_est,Urban Population Share (%),Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,unemployment_rate_pct_chg_pp,"Bachelor's Degree+ (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,state_local_tax_burden_pct_lag1,"Bachelor's Degree+ (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,faa_enplanements_pc_yoy_pct,"Age 65+ Share (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,precip_anomaly_pct,"Age 65+ Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,fhwa_vmt_pc_lag1,"Age 65+ Share (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,broadband_adoption_pct_lag1,"Age 65+ Share (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,public_land_share_pct,"Age 65+ Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,nps_usfs_land_share_pct,"Age 65+ Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,water_area_share_pct,"Age 65+ Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,has_ocean_or_great_lakes_coast,"Age 65+ Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,temp_mean_f,"Age 65+ Share (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,temp_anomaly_f,"Age 65+ Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,winter_temp_anomaly_f,"Age 65+ Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,cdd_annual,"Age 65+ Share (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,drought_pdsi_mean,"Age 65+ Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,parks_rec_exp_real_pc_lag1,"Bachelor's Degree+ (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,usdm_severe_drought_pct,"Age 65+ Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Age 65+ Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,poor_air_quality_days,"Age 65+ Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,share_age_65_plus_pct_lag1,pm25_annual_mean,"Age 65+ Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,urbanization_rate_pct,"Bachelor's Degree+ (t-1, %)",Urban Population Share (%),social,social,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,wfh_share_pct_lag1,"Bachelor's Degree+ (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,physical_inactivity_pct_lag1,"Bachelor's Degree+ (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,obesity_prevalence_pct_lag1,"Bachelor's Degree+ (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,has_state_oor,"Bachelor's Degree+ (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,pct_bachelors_plus_lag1,oor_years_since_est,"Bachelor's Degree+ (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,usdm_severe_drought_pct,Median Age (t-1),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,precip_anomaly_pct,Median Age (t-1),Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,hdd_annual,Median Age (t-1),Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,cdd_annual,"Population Growth (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,rpp_all_items_lag1,"Population Growth (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,fhwa_vmt_pc_lag1,"Population Growth (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,public_land_share_pct,"Population Growth (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,nps_usfs_land_share_pct,"Population Growth (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,water_area_share_pct,"Population Growth (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,has_ocean_or_great_lakes_coast,"Population Growth (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,temp_mean_f,"Population Growth (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,temp_anomaly_f,"Population Growth (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,winter_temp_anomaly_f,"Population Growth (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,hdd_annual,"Population Growth (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,precip_anomaly_pct,"Population Growth (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,unemployment_rate_pct,"Population Growth (t-1, %)",Unemployment Rate (%),social,economic,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,drought_pdsi_mean,"Population Growth (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,poor_air_quality_days,"Population Growth (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,median_age_lag1,"Net Domestic Migration (t-1, /1k)",Median Age (t-1),social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,share_age_25_44_pct_lag1,"Net Domestic Migration (t-1, /1k)","Age 25–44 Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,share_age_65_plus_pct_lag1,"Net Domestic Migration (t-1, /1k)","Age 65+ Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,pct_bachelors_plus_lag1,"Net Domestic Migration (t-1, /1k)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,wfh_share_pct_lag1,"Net Domestic Migration (t-1, /1k)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,physical_inactivity_pct_lag1,"Net Domestic Migration (t-1, /1k)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,obesity_prevalence_pct_lag1,"Net Domestic Migration (t-1, /1k)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,has_state_oor,"Net Domestic Migration (t-1, /1k)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Population Growth (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,lwcf_apportionment_real_pc_lag1,"Population Growth (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,parks_rec_exp_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,temp_anomaly_f,State Population (log),Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,log1p_population,share_age_65_plus_pct_lag1,State Population (log),"Age 65+ Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,log1p_population,pct_bachelors_plus_lag1,State Population (log),"Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,log1p_population,has_state_oor,State Population (log),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,oor_years_since_est,State Population (log),Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,parks_rec_exp_real_pc_lag1,State Population (log),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,natural_res_exp_real_pc_lag1,State Population (log),"Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,lwcf_apportionment_real_pc_lag1,State Population (log),"LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,real_pc_personal_income_lag1,State Population (log),"Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_gdp_share_pct,log1p_population,rpp_housing_lag1,State Population (log),Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,log1p_population,has_ocean_or_great_lakes_coast,State Population (log),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,log1p_population,hdd_annual,State Population (log),Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,oor_years_since_est,"Population Growth (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,log1p_population,precip_anomaly_pct,State Population (log),Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,log1p_population,poor_air_quality_days,State Population (log),Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,log1p_population,pm25_annual_mean,State Population (log),Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,net_domestic_migration_rate_lag1,"Population Growth (t-1, %)","Net Domestic Migration (t-1, /1k)",social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,share_age_65_plus_pct_lag1,"Population Growth (t-1, %)","Age 65+ Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,pct_bachelors_plus_lag1,"Population Growth (t-1, %)","Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,urbanization_rate_pct,"Population Growth (t-1, %)",Urban Population Share (%),social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,wfh_share_pct_lag1,"Population Growth (t-1, %)","Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,obesity_prevalence_pct_lag1,"Population Growth (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,pop_growth_yoy_pct_lag1,has_state_oor,"Population Growth (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,oor_years_since_est,"Net Domestic Migration (t-1, /1k)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,lwcf_apportionment_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,winter_temp_anomaly_f,Median Age (t-1),Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,rtp_apportionment_real_pc_lag1,Median Age (t-1),"RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,share_age_25_44_pct_lag1,Median Age (t-1),"Age 25–44 Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,share_age_65_plus_pct_lag1,Median Age (t-1),"Age 65+ Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,pct_bachelors_plus_lag1,Median Age (t-1),"Bachelor's Degree+ (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,urbanization_rate_pct,Median Age (t-1),Urban Population Share (%),social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,wfh_share_pct_lag1,Median Age (t-1),"Remote Work / WFH Share (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,physical_inactivity_pct_lag1,Median Age (t-1),"Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,obesity_prevalence_pct_lag1,Median Age (t-1),"Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,median_age_lag1,has_state_oor,Median Age (t-1),State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,oor_years_since_est,Median Age (t-1),Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,lwcf_apportionment_real_pc_lag1,Median Age (t-1),"LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,median_age_lag1,state_local_tax_burden_pct_lag1,Median Age (t-1),"State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,poor_air_quality_days,"Net Domestic Migration (t-1, /1k)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,real_pc_personal_income_lag1,Median Age (t-1),"Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,non_orsa_real_gdp_yoy_pct,Median Age (t-1),Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,unemployment_rate_pct_chg_pp,Median Age (t-1),Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,fhfa_hpi_yoy_pct_lag1,Median Age (t-1),"FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,rpp_all_items_lag1,Median Age (t-1),Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,rpp_housing_lag1,Median Age (t-1),Regional Price Parity: Housing (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,fhwa_vmt_pc_lag1,Median Age (t-1),Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,broadband_adoption_pct_lag1,Median Age (t-1),"Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,median_age_lag1,has_ocean_or_great_lakes_coast,Median Age (t-1),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,median_age_lag1,temp_anomaly_f,Median Age (t-1),Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,pm25_annual_mean,"Net Domestic Migration (t-1, /1k)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Net Domestic Migration (t-1, /1k)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,rtp_apportionment_real_pc_lag1,"Net Domestic Migration (t-1, /1k)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,fhwa_vmt_pc_lag1,"Net Domestic Migration (t-1, /1k)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,state_local_tax_burden_pct_lag1,"Net Domestic Migration (t-1, /1k)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,land_use_reg_index,"Net Domestic Migration (t-1, /1k)",Land-Use Regulatory Index (WRLURI),social,political,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,real_pc_personal_income_lag1,"Net Domestic Migration (t-1, /1k)","Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,non_orsa_real_gdp_yoy_pct,"Net Domestic Migration (t-1, /1k)",Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,unemployment_rate_pct,"Net Domestic Migration (t-1, /1k)",Unemployment Rate (%),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,unemployment_rate_pct_chg_pp,"Net Domestic Migration (t-1, /1k)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,fhfa_hpi_yoy_pct_lag1,"Net Domestic Migration (t-1, /1k)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,rpp_housing_lag1,"Net Domestic Migration (t-1, /1k)",Regional Price Parity: Housing (t-1),social,economic,0.0,True
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,faa_enplanements_pc_lag1,"Net Domestic Migration (t-1, /1k)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,faa_enplanements_pc_yoy_pct,"Net Domestic Migration (t-1, /1k)",FAA Air Enplanements Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,broadband_adoption_pct_lag1,"Net Domestic Migration (t-1, /1k)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,usdm_severe_drought_pct,"Net Domestic Migration (t-1, /1k)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,public_land_share_pct,"Net Domestic Migration (t-1, /1k)",Public Protected Land Share (%),social,environmental,0.0,True
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,nps_usfs_land_share_pct,"Net Domestic Migration (t-1, /1k)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,water_area_share_pct,"Net Domestic Migration (t-1, /1k)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,has_ocean_or_great_lakes_coast,"Net Domestic Migration (t-1, /1k)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,temp_mean_f,"Net Domestic Migration (t-1, /1k)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,temp_anomaly_f,"Net Domestic Migration (t-1, /1k)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,hdd_annual,"Net Domestic Migration (t-1, /1k)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,cdd_annual,"Net Domestic Migration (t-1, /1k)",Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,precip_anomaly_pct,"Net Domestic Migration (t-1, /1k)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,net_domestic_migration_rate_lag1,drought_pdsi_mean,"Net Domestic Migration (t-1, /1k)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,parks_rec_exp_real_pc_lag1,Urban Population Share (%),"Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,natural_res_exp_real_pc_lag1,Urban Population Share (%),"Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,state_local_tax_burden_pct_lag1,Urban Population Share (%),"State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,winter_temp_anomaly_f,Years Since State OOR Est.,Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,faa_enplanements_pc_lag1,Years Since State OOR Est.,FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,faa_enplanements_pc_yoy_pct,Years Since State OOR Est.,FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,fhwa_vmt_pc_lag1,Years Since State OOR Est.,Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,broadband_adoption_pct_lag1,Years Since State OOR Est.,"Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,public_land_share_pct,Years Since State OOR Est.,Public Protected Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,nps_usfs_land_share_pct,Years Since State OOR Est.,NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,water_area_share_pct,Years Since State OOR Est.,Water Area Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,has_ocean_or_great_lakes_coast,Years Since State OOR Est.,Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,temp_mean_f,Years Since State OOR Est.,Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,temp_anomaly_f,Years Since State OOR Est.,Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,hdd_annual,Years Since State OOR Est.,Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,rpp_all_items_lag1,Years Since State OOR Est.,Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,cdd_annual,Years Since State OOR Est.,Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,precip_anomaly_pct,Years Since State OOR Est.,Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,drought_pdsi_mean,Years Since State OOR Est.,Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,usdm_severe_drought_pct,Years Since State OOR Est.,"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,log1p_wildfire_acres_burned_per_1000sqmi,Years Since State OOR Est.,Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,poor_air_quality_days,Years Since State OOR Est.,Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,pm25_annual_mean,Years Since State OOR Est.,Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,natural_res_exp_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","Natural Res. Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,rtp_apportionment_real_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)","RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,state_local_tax_burden_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,rpp_housing_lag1,Years Since State OOR Est.,Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,fhfa_hpi_yoy_pct_lag1,Years Since State OOR Est.,"FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"Parks & Rec Spending (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,log1p_wildfire_acres_burned_per_1000sqmi,State Office of Outdoor Rec (OOR),Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,water_area_share_pct,State Office of Outdoor Rec (OOR),Water Area Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,has_ocean_or_great_lakes_coast,State Office of Outdoor Rec (OOR),Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,temp_mean_f,State Office of Outdoor Rec (OOR),Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,temp_anomaly_f,State Office of Outdoor Rec (OOR),Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,winter_temp_anomaly_f,State Office of Outdoor Rec (OOR),Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,hdd_annual,State Office of Outdoor Rec (OOR),Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,cdd_annual,State Office of Outdoor Rec (OOR),Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,precip_anomaly_pct,State Office of Outdoor Rec (OOR),Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,drought_pdsi_mean,State Office of Outdoor Rec (OOR),Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,usdm_severe_drought_pct,State Office of Outdoor Rec (OOR),"Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,poor_air_quality_days,State Office of Outdoor Rec (OOR),Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,unemployment_rate_pct_chg_pp,Years Since State OOR Est.,Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,pm25_annual_mean,State Office of Outdoor Rec (OOR),Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,parks_rec_exp_real_pc_lag1,Years Since State OOR Est.,"Parks & Rec Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,natural_res_exp_real_pc_lag1,Years Since State OOR Est.,"Natural Res. Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,lwcf_apportionment_real_pc_lag1,Years Since State OOR Est.,"LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,rtp_apportionment_real_pc_lag1,Years Since State OOR Est.,"RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,state_local_tax_burden_pct_lag1,Years Since State OOR Est.,"State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,land_use_reg_index,Years Since State OOR Est.,Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,real_pc_personal_income_lag1,Years Since State OOR Est.,"Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,non_orsa_real_gdp_yoy_pct,Years Since State OOR Est.,Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,oor_years_since_est,unemployment_rate_pct,Years Since State OOR Est.,Unemployment Rate (%),political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,land_use_reg_index,"Parks & Rec Spending (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,unemployment_rate_pct_chg_pp,"Parks & Rec Spending (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,public_land_share_pct,State Office of Outdoor Rec (OOR),Public Protected Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,usdm_severe_drought_pct,"Natural Res. Spending (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,fhwa_vmt_pc_lag1,"Natural Res. Spending (t-1, real $/pc)",Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,broadband_adoption_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,public_land_share_pct,"Natural Res. Spending (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,water_area_share_pct,"Natural Res. Spending (t-1, real $/pc)",Water Area Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,has_ocean_or_great_lakes_coast,"Natural Res. Spending (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,temp_mean_f,"Natural Res. Spending (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,winter_temp_anomaly_f,"Natural Res. Spending (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,hdd_annual,"Natural Res. Spending (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,precip_anomaly_pct,"Natural Res. Spending (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,drought_pdsi_mean,"Natural Res. Spending (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Natural Res. Spending (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,rpp_housing_lag1,"Natural Res. Spending (t-1, real $/pc)",Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,pm25_annual_mean,"Natural Res. Spending (t-1, real $/pc)",Annual Mean PM2.5 (µg/m³),political,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,state_local_tax_burden_pct_lag1,"LWCF Grants (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"LWCF Grants (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,unemployment_rate_pct_chg_pp,"LWCF Grants (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,rpp_all_items_lag1,"LWCF Grants (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,faa_enplanements_pc_lag1,"LWCF Grants (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,faa_enplanements_pc_yoy_pct,"LWCF Grants (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,broadband_adoption_pct_lag1,"LWCF Grants (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,public_land_share_pct,"LWCF Grants (t-1, real $/pc)",Public Protected Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,lwcf_apportionment_real_pc_lag1,nps_usfs_land_share_pct,"LWCF Grants (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,faa_enplanements_pc_lag1,"Natural Res. Spending (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,fhfa_hpi_yoy_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,cdd_annual,"Parks & Rec Spending (t-1, real $/pc)",Cooling Degree Days (CDD),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,rpp_all_items_lag1,"Parks & Rec Spending (t-1, real $/pc)",Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,faa_enplanements_pc_lag1,"Parks & Rec Spending (t-1, real $/pc)",FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,faa_enplanements_pc_yoy_pct,"Parks & Rec Spending (t-1, real $/pc)",FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,broadband_adoption_pct_lag1,"Parks & Rec Spending (t-1, real $/pc)","Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,nps_usfs_land_share_pct,"Parks & Rec Spending (t-1, real $/pc)",NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,has_ocean_or_great_lakes_coast,"Parks & Rec Spending (t-1, real $/pc)",Ocean / Great Lakes Coast,political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,temp_mean_f,"Parks & Rec Spending (t-1, real $/pc)",Annual Mean Temp (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,temp_anomaly_f,"Parks & Rec Spending (t-1, real $/pc)",Annual Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,winter_temp_anomaly_f,"Parks & Rec Spending (t-1, real $/pc)",Winter Temp Anomaly (°F),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,hdd_annual,"Parks & Rec Spending (t-1, real $/pc)",Heating Degree Days (HDD),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,precip_anomaly_pct,"Parks & Rec Spending (t-1, real $/pc)",Precipitation Anomaly (%),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,unemployment_rate_pct_chg_pp,"Natural Res. Spending (t-1, real $/pc)",Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,drought_pdsi_mean,"Parks & Rec Spending (t-1, real $/pc)",Palmer Drought Severity Index (PDSI),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,usdm_severe_drought_pct,"Parks & Rec Spending (t-1, real $/pc)","Severe Drought Area (USDM D2–D4, %)",political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Parks & Rec Spending (t-1, real $/pc)",Wildfire Acres Burned/1k sq mi (log),political,environmental,0.0,False
+orsa_gdp_share_pct,parks_rec_exp_real_pc_lag1,poor_air_quality_days,"Parks & Rec Spending (t-1, real $/pc)",Poor Air Quality / Smoke Days (AQI>100),political,environmental,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,lwcf_apportionment_real_pc_lag1,"Natural Res. Spending (t-1, real $/pc)","LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,state_local_tax_burden_pct_lag1,"Natural Res. Spending (t-1, real $/pc)","State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,land_use_reg_index,"Natural Res. Spending (t-1, real $/pc)",Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,real_pc_personal_income_lag1,"Natural Res. Spending (t-1, real $/pc)","Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,non_orsa_real_gdp_yoy_pct,"Natural Res. Spending (t-1, real $/pc)",Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,natural_res_exp_real_pc_lag1,unemployment_rate_pct,"Natural Res. Spending (t-1, real $/pc)",Unemployment Rate (%),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,nps_usfs_land_share_pct,State Office of Outdoor Rec (OOR),NPS & USFS Land Share (%),political,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,broadband_adoption_pct_lag1,State Office of Outdoor Rec (OOR),"Household Broadband Share (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,non_orsa_real_gdp_yoy_pct,Urban Population Share (%),Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,obesity_prevalence_pct_lag1,"Physical Inactivity Rate (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,has_ocean_or_great_lakes_coast,"Remote Work / WFH Share (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,temp_anomaly_f,"Remote Work / WFH Share (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,winter_temp_anomaly_f,"Remote Work / WFH Share (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,hdd_annual,"Remote Work / WFH Share (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,precip_anomaly_pct,"Remote Work / WFH Share (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,drought_pdsi_mean,"Remote Work / WFH Share (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,usdm_severe_drought_pct,"Remote Work / WFH Share (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Remote Work / WFH Share (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,poor_air_quality_days,"Remote Work / WFH Share (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,pm25_annual_mean,"Remote Work / WFH Share (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,has_state_oor,"Physical Inactivity Rate (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,nps_usfs_land_share_pct,"Remote Work / WFH Share (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,oor_years_since_est,"Physical Inactivity Rate (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,parks_rec_exp_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,natural_res_exp_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,rtp_apportionment_real_pc_lag1,"Physical Inactivity Rate (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,real_pc_personal_income_lag1,"Physical Inactivity Rate (t-1, %)","Real Per-Capita Income (t-1, $)",social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,non_orsa_real_gdp_yoy_pct,"Physical Inactivity Rate (t-1, %)",Non-ORSA Real GDP Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,unemployment_rate_pct_chg_pp,"Physical Inactivity Rate (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Physical Inactivity Rate (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,rpp_all_items_lag1,"Physical Inactivity Rate (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,faa_enplanements_pc_lag1,"Physical Inactivity Rate (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,water_area_share_pct,"Remote Work / WFH Share (t-1, %)",Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,public_land_share_pct,"Remote Work / WFH Share (t-1, %)",Public Protected Land Share (%),social,environmental,0.0,True
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,nps_usfs_land_share_pct,"Physical Inactivity Rate (t-1, %)",NPS & USFS Land Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,usdm_severe_drought_pct,Urban Population Share (%),"Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,unemployment_rate_pct,Urban Population Share (%),Unemployment Rate (%),social,economic,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,unemployment_rate_pct_chg_pp,Urban Population Share (%),Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,rpp_all_items_lag1,Urban Population Share (%),Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,broadband_adoption_pct_lag1,Urban Population Share (%),"Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,water_area_share_pct,Urban Population Share (%),Water Area Share (%),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,has_ocean_or_great_lakes_coast,Urban Population Share (%),Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,temp_anomaly_f,Urban Population Share (%),Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,winter_temp_anomaly_f,Urban Population Share (%),Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,precip_anomaly_pct,Urban Population Share (%),Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,urbanization_rate_pct,drought_pdsi_mean,Urban Population Share (%),Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,physical_inactivity_pct_lag1,"Remote Work / WFH Share (t-1, %)","Physical Inactivity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,faa_enplanements_pc_lag1,"Remote Work / WFH Share (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,obesity_prevalence_pct_lag1,"Remote Work / WFH Share (t-1, %)","Adult Obesity Rate (t-1, %)",social,social,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,has_state_oor,"Remote Work / WFH Share (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,oor_years_since_est,"Remote Work / WFH Share (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,parks_rec_exp_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,natural_res_exp_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,rtp_apportionment_real_pc_lag1,"Remote Work / WFH Share (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,state_local_tax_burden_pct_lag1,"Remote Work / WFH Share (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,unemployment_rate_pct_chg_pp,"Remote Work / WFH Share (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Remote Work / WFH Share (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,wfh_share_pct_lag1,rpp_all_items_lag1,"Remote Work / WFH Share (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,faa_enplanements_pc_yoy_pct,"Physical Inactivity Rate (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,temp_mean_f,"Physical Inactivity Rate (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,fhwa_vmt_pc_lag1,State Office of Outdoor Rec (OOR),Highway VMT/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,rtp_apportionment_real_pc_lag1,State Office of Outdoor Rec (OOR),"RTP Trail Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,hdd_annual,"Adult Obesity Rate (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,precip_anomaly_pct,"Adult Obesity Rate (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,usdm_severe_drought_pct,"Adult Obesity Rate (t-1, %)","Severe Drought Area (USDM D2–D4, %)",social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Adult Obesity Rate (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,poor_air_quality_days,"Adult Obesity Rate (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,pm25_annual_mean,"Adult Obesity Rate (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,oor_years_since_est,State Office of Outdoor Rec (OOR),Years Since State OOR Est.,political,political,0.0,False
+orsa_gdp_share_pct,has_state_oor,parks_rec_exp_real_pc_lag1,State Office of Outdoor Rec (OOR),"Parks & Rec Spending (t-1, real $/pc)",political,political,0.0,True
+orsa_gdp_share_pct,has_state_oor,natural_res_exp_real_pc_lag1,State Office of Outdoor Rec (OOR),"Natural Res. Spending (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,has_state_oor,lwcf_apportionment_real_pc_lag1,State Office of Outdoor Rec (OOR),"LWCF Grants (t-1, real $/pc)",political,political,0.0,False
+orsa_gdp_share_pct,has_state_oor,state_local_tax_burden_pct_lag1,State Office of Outdoor Rec (OOR),"State & Local Tax Burden (t-1, %)",political,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,temp_anomaly_f,"Adult Obesity Rate (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,has_state_oor,land_use_reg_index,State Office of Outdoor Rec (OOR),Land-Use Regulatory Index (WRLURI),political,political,0.0,False
+orsa_gdp_share_pct,has_state_oor,real_pc_personal_income_lag1,State Office of Outdoor Rec (OOR),"Real Per-Capita Income (t-1, $)",political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,non_orsa_real_gdp_yoy_pct,State Office of Outdoor Rec (OOR),Non-ORSA Real GDP Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,unemployment_rate_pct,State Office of Outdoor Rec (OOR),Unemployment Rate (%),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,unemployment_rate_pct_chg_pp,State Office of Outdoor Rec (OOR),Unemployment Rate Change (pp),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,fhfa_hpi_yoy_pct_lag1,State Office of Outdoor Rec (OOR),"FHFA House Price Growth (t-1, %)",political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,rpp_all_items_lag1,State Office of Outdoor Rec (OOR),Regional Price Parity: All Items (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,rpp_housing_lag1,State Office of Outdoor Rec (OOR),Regional Price Parity: Housing (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,faa_enplanements_pc_lag1,State Office of Outdoor Rec (OOR),FAA Air Enplanements/Capita (t-1),political,economic,0.0,False
+orsa_gdp_share_pct,has_state_oor,faa_enplanements_pc_yoy_pct,State Office of Outdoor Rec (OOR),FAA Air Enplanements Growth (%),political,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,winter_temp_anomaly_f,"Adult Obesity Rate (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,temp_mean_f,"Adult Obesity Rate (t-1, %)",Annual Mean Temp (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,temp_anomaly_f,"Physical Inactivity Rate (t-1, %)",Annual Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,parks_rec_exp_real_pc_lag1,"Adult Obesity Rate (t-1, %)","Parks & Rec Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,winter_temp_anomaly_f,"Physical Inactivity Rate (t-1, %)",Winter Temp Anomaly (°F),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,hdd_annual,"Physical Inactivity Rate (t-1, %)",Heating Degree Days (HDD),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,cdd_annual,"Physical Inactivity Rate (t-1, %)",Cooling Degree Days (CDD),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,precip_anomaly_pct,"Physical Inactivity Rate (t-1, %)",Precipitation Anomaly (%),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,drought_pdsi_mean,"Physical Inactivity Rate (t-1, %)",Palmer Drought Severity Index (PDSI),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,log1p_wildfire_acres_burned_per_1000sqmi,"Physical Inactivity Rate (t-1, %)",Wildfire Acres Burned/1k sq mi (log),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,poor_air_quality_days,"Physical Inactivity Rate (t-1, %)",Poor Air Quality / Smoke Days (AQI>100),social,environmental,0.0,False
+orsa_gdp_share_pct,physical_inactivity_pct_lag1,pm25_annual_mean,"Physical Inactivity Rate (t-1, %)",Annual Mean PM2.5 (µg/m³),social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,has_state_oor,"Adult Obesity Rate (t-1, %)",State Office of Outdoor Rec (OOR),social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,oor_years_since_est,"Adult Obesity Rate (t-1, %)",Years Since State OOR Est.,social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,natural_res_exp_real_pc_lag1,"Adult Obesity Rate (t-1, %)","Natural Res. Spending (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,has_ocean_or_great_lakes_coast,"Adult Obesity Rate (t-1, %)",Ocean / Great Lakes Coast,social,environmental,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,lwcf_apportionment_real_pc_lag1,"Adult Obesity Rate (t-1, %)","LWCF Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,rtp_apportionment_real_pc_lag1,"Adult Obesity Rate (t-1, %)","RTP Trail Grants (t-1, real $/pc)",social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,state_local_tax_burden_pct_lag1,"Adult Obesity Rate (t-1, %)","State & Local Tax Burden (t-1, %)",social,political,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,unemployment_rate_pct_chg_pp,"Adult Obesity Rate (t-1, %)",Unemployment Rate Change (pp),social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,fhfa_hpi_yoy_pct_lag1,"Adult Obesity Rate (t-1, %)","FHFA House Price Growth (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,rpp_all_items_lag1,"Adult Obesity Rate (t-1, %)",Regional Price Parity: All Items (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,faa_enplanements_pc_lag1,"Adult Obesity Rate (t-1, %)",FAA Air Enplanements/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,faa_enplanements_pc_yoy_pct,"Adult Obesity Rate (t-1, %)",FAA Air Enplanements Growth (%),social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,fhwa_vmt_pc_lag1,"Adult Obesity Rate (t-1, %)",Highway VMT/Capita (t-1),social,economic,0.0,False
+orsa_gdp_share_pct,obesity_prevalence_pct_lag1,broadband_adoption_pct_lag1,"Adult Obesity Rate (t-1, %)","Household Broadband Share (t-1, %)",social,economic,0.0,False
+orsa_gdp_share_pct,poor_air_quality_days,pm25_annual_mean,Poor Air Quality / Smoke Days (AQI>100),Annual Mean PM2.5 (µg/m³),environmental,environmental,0.0,False

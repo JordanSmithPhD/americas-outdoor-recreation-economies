@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "The Forces Driving America's Outdoor Recreation Economies"
+message: "If you use this code or dataset, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Jordan W.
+    family-names: Smith
+    email: jordan.smith@usu.edu
+    affiliation: "Department of Environment and Society and Institute of Outdoor Recreation and Tourism, Utah State University"
+    orcid: "https://orcid.org/0000-0001-7036-4887"
+repository-code: "https://github.com/JordanSmithPhD/americas-outdoor-recreation-economies"
+url: "https://extension.usu.edu/iort/research/drivers-of-americas-outdoor-recreation-economy"
+license: MIT
+keywords:
+  - outdoor recreation
+  - Bureau of Economic Analysis ORSA
+  - regional economics
+  - sustainability science
+  - TreeSHAP
+  - Double Machine Learning
+  - wildfire smoke
+  - public lands
+preferred-citation:
+  type: report
+  title: "What's Driving the Growth of the Outdoor Recreation Industry Across the United States? How Economic Vitality, Public Lands, Demographics, and State Policy Shape Outdoor Recreation's Economic Impact Across the Country (2012-2025)"
+  authors:
+    - given-names: Jordan W.
+      family-names: Smith
+      affiliation: "Institute of Outdoor Recreation and Tourism, Utah State University"
+      orcid: "https://orcid.org/0000-0001-7036-4887"
+  year: 2026
+  institution:
+    name: "Utah State University, Institute of Outdoor Recreation and Tourism"
+  url: "https://extension.usu.edu/iort/research/drivers-of-americas-outdoor-recreation-economy"

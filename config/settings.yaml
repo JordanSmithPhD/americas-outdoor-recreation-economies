@@ -1,0 +1,263 @@
+# ==============================================================================
+# Project Configuration: Drivers of U.S. Outdoor Recreation Industry Growth
+# Institute of Outdoor Recreation and Tourism (IORT), Utah State University
+# ==============================================================================
+# NOTE: Never place secret API keys in this file. All credentials are loaded at
+# runtime from environment variables (.env) via python-dotenv (see src/config.py).
+
+project:
+  name: "orsa-growth-drivers"
+  title: "What's Driving the Growth of the Outdoor Recreation Industry Across the U.S.?"
+  institution: "Institute of Outdoor Recreation and Tourism (IORT), Utah State University"
+  principal_investigator: "Dr. Jordan W. Smith"
+  version: "0.1.0"
+
+reproducibility:
+  seed: 42
+  n_jobs: -1
+  float_precision: 6
+
+panel:
+  start_year: 2012
+  end_year: 2025
+  yoy_start_year: 2013
+  n_states: 50
+  exclude_fips:
+    - "11"  # District of Columbia (excluded from 50-state core panel; retained optionally for sensitivity)
+    - "60"  # American Samoa
+    - "66"  # Guam
+    - "69"  # Northern Mariana Islands
+    - "72"  # Puerto Rico
+    - "78"  # U.S. Virgin Islands
+  covid_years: [2020, 2021]
+  deflation:
+    real_base_year: 2017  # Matches BEA chained 2017 dollar benchmark in ORSA & Regional GDP
+    deflator_series: "PCEPI"  # FRED PCE Price Index (annual average) for nominal non-BEA series
+    alt_deflator_series: "CPIAUCSL"  # CPI-U sensitivity check
+
+# ------------------------------------------------------------------------------
+# External Data Sources & API Configuration (env var references only)
+# ------------------------------------------------------------------------------
+apis:
+  timeout_seconds: 60
+  max_retries: 4
+  backoff_factor: 1.5
+  user_agent: "USU-IORT-ORSA-Research-Pipeline/0.1 (contact: iort@usu.edu)"
+
+  bea:
+    api_key_env: "BEA_API_KEY"
+    base_url: "https://apps.bea.gov/api/data"
+    orsa_portal_url: "https://www.bea.gov/data/special-topics/outdoor-recreation"
+    regional_zip_base_url: "https://apps.bea.gov/regional/zip"
+    orsa_state_zip_url: "https://apps.bea.gov/regional/zip/SAOR.zip"
+    orsa_va_activity_xlsx_url: "https://www.bea.gov/sites/default/files/2026-11/ores1126-VA-Activity.xlsx"
+    orsa_state_summary_xlsx_url: "https://www.bea.gov/sites/default/files/2026-11/ores1126-state.xlsx"
+    sagdp_zip_url: "https://apps.bea.gov/regional/zip/SAGDP.zip"
+    sainc_zip_url: "https://apps.bea.gov/regional/zip/SAINC.zip"
+    sarpp_zip_url: "https://apps.bea.gov/regional/zip/SARPP.zip"
+    regional_dataset: "Regional"
+    tables:
+      real_gdp_by_state: "SAGDP9N"       # Real GDP by state (chained 2017 dollars)
+      nominal_gdp_by_state: "SAGDP2N"    # Current-dollar GDP by state
+      personal_income: "SAINC1"          # Personal income summary (pop, per-capita income)
+      rpp: "SARPP"                       # Regional Price Parities by state
+
+  census:
+    api_key_env: "CENSUS_API_KEY"
+    base_url: "https://api.census.gov/data"
+    acs1_endpoint_template: "https://api.census.gov/data/{year}/acs/acs1"
+    acs1_profile_template: "https://api.census.gov/data/{year}/acs/acs1/profile"
+    acs1_subject_template: "https://api.census.gov/data/{year}/acs/acs1/subject"
+    pep_base_url: "https://api.census.gov/data/{year}/pep/components"
+    gov_finances_state_local_url: "https://api.census.gov/data/timeseries/govslocalfin"
+    gov_finances_state_url: "https://api.census.gov/data/timeseries/govsstatefin"
+
+  fred:
+    api_key_env: "FRED_API_KEY"
+    base_url: "https://api.stlouisfed.org/fred/series/observations"
+    rate_limit_per_minute: 100
+
+  bls:
+    api_key_env: "BLS_API_KEY"
+    base_url: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+    max_series_per_request: 50
+    max_years_per_request: 20
+
+  noaa:
+    climate_at_a_glance_template: "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/state/time-series/{state_code}/{parameter}/{timescale}/{month}/{start_year}-{end_year}/data.csv"
+    nclimdiv_bulk_url: "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/"
+    normal_period: [1991, 2020]
+
+  cdc:
+    brfss_socrata_url: "https://data.cdc.gov/resource/dttw-5yxu.json"
+    places_portal_url: "https://www.cdc.gov/places/"
+
+  fhfa:
+    hpi_state_csv_url: "https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv"
+
+  epa_aqs:
+    annual_aqi_by_county_template: "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_{year}.zip"
+    annual_conc_by_monitor_template: "https://aqs.epa.gov/aqsweb/airdata/annual_conc_by_monitor_{year}.zip"
+
+  nifc:
+    wildfire_stats_portal_url: "https://www.nifc.gov/fire-information/statistics"
+
+  usgs_padus:
+    portal_url: "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview"
+
+  faa:
+    enplanements_portal_url: "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger"
+
+  fhwa:
+    vmt_portal_url: "https://www.fhwa.dot.gov/policyinformation/statistics.cfm"
+    rtp_portal_url: "https://www.fhwa.dot.gov/environment/recreational_trails/funding/"
+
+  nps:
+    lwcf_portal_url: "https://www.nps.gov/subjects/lwcf/index.htm"
+
+# ------------------------------------------------------------------------------
+# Feature Processing & Missing Data Protocol
+# ------------------------------------------------------------------------------
+processing:
+  lag_orders: [1]
+  winsorize_quantiles: [0.005, 0.995]
+  imputation:
+    strategy: "iterative_within_fold"  # Strictly fit on training folds only to prevent leakage
+    add_missing_indicators: true
+    max_missing_fraction_drop: 0.35
+    acs_2020_experimental_handling: "interpolate_2019_2021_with_flag"
+
+# ------------------------------------------------------------------------------
+# Modeling, Cross-Validation & Causal Inference Specification
+# ------------------------------------------------------------------------------
+modeling:
+  primary_targets:
+    - "orsa_real_va_yoy_pct"
+    - "orsa_gdp_share_chg_pp"
+    - "orsa_emp_yoy_pct"
+    - "orsa_real_comp_per_worker_yoy_pct"
+    - "orsa_real_va_pc"
+    - "orsa_gdp_share_pct"
+
+  secondary_targets:
+    - "orsa_conv_real_va_yoy_pct"
+    - "orsa_supp_real_va_yoy_pct"
+
+  validation:
+    expanding_window:
+      initial_train_end_year: 2019
+      val_years: [2020, 2021, 2022, 2023, 2024, 2025]
+    spatial_block:
+      group_column: "bea_region"
+      n_splits: 8
+    loso:
+      group_column: "state_fips"
+      n_splits: 50
+    inner_cv_splits: 5
+
+  optuna:
+    n_trials: 60
+    timeout_seconds: 600
+    direction: "minimize"
+    metric: "rmse"
+    sampler_seed: 42
+
+  # Strictly regularized search spaces tailored for N*T ~ 650-700 state-year panels
+  hyperparameters:
+    elastic_net:
+      alpha: [0.001, 10.0]
+      l1_ratio: [0.05, 0.95]
+      include_state_fe: true
+      include_year_fe: true
+
+    random_forest:
+      n_estimators: [200, 600]
+      max_depth: [2, 4]
+      min_samples_leaf: [5, 25]
+      max_features: [0.4, 0.8]
+
+    xgboost:
+      n_estimators: [100, 500]
+      learning_rate: [0.01, 0.1]
+      max_depth: [2, 4]
+      min_child_weight: [5, 30]
+      subsample: [0.6, 0.9]
+      colsample_bytree: [0.5, 0.9]
+      reg_alpha: [0.01, 10.0]
+      reg_lambda: [0.5, 25.0]
+
+    lightgbm:
+      n_estimators: [100, 500]
+      learning_rate: [0.01, 0.1]
+      max_depth: [2, 4]
+      num_leaves: [4, 15]
+      min_child_samples: [10, 40]
+      subsample: [0.6, 0.9]
+      colsample_bytree: [0.5, 0.9]
+      reg_alpha: [0.01, 10.0]
+      reg_lambda: [0.5, 25.0]
+
+    catboost:
+      iterations: [150, 600]
+      learning_rate: [0.01, 0.1]
+      depth: [2, 4]
+      l2_leaf_reg: [3.0, 30.0]
+      subsample: [0.6, 0.9]
+
+  shap:
+    interaction_top_k_features: 10
+    waterfall_exemplar_high_growth_n: 3
+    waterfall_exemplar_lagging_n: 3
+
+  double_ml:
+    cv_folds: 5
+    cv_grouping: "state_fips"  # GroupKFold by state to respect panel correlation in nuisance models
+    mc_iters: 3
+    confidence_level: 0.95
+    treatments:
+      - name: "has_state_oor"
+        type: "discrete"
+        description: "Formal establishment of a State Office of Outdoor Recreation"
+      - name: "parks_rec_exp_real_pc_lag1"
+        type: "continuous"
+        description: "Lagged state & local real per-capita Parks & Recreation expenditures"
+      - name: "wildfire_acres_burned_per_1000sqmi"
+        type: "continuous"
+        description: "Contemporaneous wildfire acres burned per 1,000 sq. miles"
+      - name: "poor_air_quality_days"
+        type: "continuous"
+        description: "Annual poor air quality / wildfire smoke exposure days (AQI > 100)"
+    effect_modifiers:
+      - "public_land_share_pct"
+      - "wfh_share_pct"
+      - "net_domestic_migration_rate"
+      - "real_pc_personal_income"
+
+  twfe:
+    entity_effects: true
+    time_effects: true
+    cov_type_primary: "kernel"           # Driscoll-Kraay (Bartlett kernel) for cross-sectional + serial dependence
+    cov_type_robustness: "clustered"     # State-clustered standard errors
+    cluster_entity: true
+
+# ------------------------------------------------------------------------------
+# Editorial Visualization & Report Aesthetic (Economist / HBR Inspired)
+# ------------------------------------------------------------------------------
+visualization:
+  dpi_png: 300
+  vector_formats: ["pdf", "svg"]
+  font_family: "sans-serif"
+  font_sans_serif: ["DejaVu Sans", "Helvetica", "Arial"]
+  palette:
+    primary_navy: "#1B365D"
+    accent_red: "#C0392B"
+    slate_gray: "#5D6D7E"
+    light_grid: "#E5E8E8"
+    background: "#FFFFFF"
+    domains:
+      social: "#2E86AB"         # Steel Blue (colorblind-safe)
+      political: "#A23B72"      # Deep Berry
+      economic: "#F18F01"       # Amber Ochre
+      environmental: "#2D6A4F"  # Forest Green
+    diverging: "RdBu_r"
+    sequential: "YlGnBu"
